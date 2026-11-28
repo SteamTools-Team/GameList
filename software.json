@@ -4563,7 +4563,7 @@
     "appid": 1195270,
     "name": "iFAction游戏制作工具",
     "last_modified": 1678339047,
-    "price_change_number": 40954081
+    "price_change_number": 41602136
   },
   {
     "appid": 1197460,
@@ -6009,7 +6009,7 @@
     "appid": 1593790,
     "name": "iFVN - AVG文字游戏制作工具",
     "last_modified": 1678339280,
-    "price_change_number": 40954081
+    "price_change_number": 41602136
   },
   {
     "appid": 1599300,
@@ -9507,7 +9507,7 @@
     "appid": 2952530,
     "name": "PC Master Aim - Custom Crosshair Overlay",
     "last_modified": 1795879899,
-    "price_change_number": 41336062
+    "price_change_number": 41602136
   },
   {
     "appid": 2953860,
@@ -10150,6 +10150,12 @@
     "name": "nanDECK",
     "last_modified": 1792948998,
     "price_change_number": 40229977
+  },
+  {
+    "appid": 3266940,
+    "name": "Visual Novel Toolbar",
+    "last_modified": 1795888845,
+    "price_change_number": 0
   },
   {
     "appid": 3276060,
@@ -13485,7 +13491,7 @@
     "appid": 4484970,
     "name": "Wallpaper Animator",
     "last_modified": 1794672385,
-    "price_change_number": 40944316
+    "price_change_number": 41602190
   },
   {
     "appid": 4485590,
@@ -13624,6 +13630,12 @@
     "name": "Gloop: Liquid Physics",
     "last_modified": 1792767162,
     "price_change_number": 40306093
+  },
+  {
+    "appid": 4510220,
+    "name": "Virtual Desktop for Steam Frame",
+    "last_modified": 1795891492,
+    "price_change_number": 0
   },
   {
     "appid": 4510750,
@@ -13994,7 +14006,7 @@
   {
     "appid": 4603410,
     "name": "NeuralBeat Studio",
-    "last_modified": 1792544765,
+    "last_modified": 1795891895,
     "price_change_number": 40956689
   },
   {
@@ -14283,7 +14295,7 @@
     "appid": 4686350,
     "name": "Raw Video",
     "last_modified": 1789478761,
-    "price_change_number": 39626153
+    "price_change_number": 41602136
   },
   {
     "appid": 4691070,
@@ -15590,7 +15602,7 @@
   {
     "appid": 4963920,
     "name": "Porthole - Local Port Sharing",
-    "last_modified": 1795036334,
+    "last_modified": 1795887196,
     "price_change_number": 38528011
   },
   {
@@ -16737,7 +16749,7 @@
     "appid": 5240140,
     "name": "Gunstock Buddy",
     "last_modified": 1792198157,
-    "price_change_number": 40264766
+    "price_change_number": 41602136
   },
   {
     "appid": 5244020,
@@ -17445,7 +17457,7 @@
     "appid": 5418940,
     "name": "Morphic Wallpaper",
     "last_modified": 1795319232,
-    "price_change_number": 40946825
+    "price_change_number": 41602139
   },
   {
     "appid": 5423970,
@@ -17480,7 +17492,7 @@
   {
     "appid": 5429400,
     "name": "Mor10 Photo Editor",
-    "last_modified": 1793266887,
+    "last_modified": 1795899164,
     "price_change_number": 40375350
   },
   {
