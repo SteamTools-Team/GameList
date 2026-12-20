@@ -4047,7 +4047,7 @@
     "appid": 1101570,
     "name": "Cliper",
     "last_modified": 1591097180,
-    "price_change_number": 39626153
+    "price_change_number": 42446079
   },
   {
     "appid": 1101740,
@@ -8773,8 +8773,8 @@
   },
   {
     "appid": 2622140,
-    "name": "[Virtual Handheld] Play Non-VR Games in VR!",
-    "last_modified": 1794687014,
+    "name": "[Virtual Handheld] Advanced Non-VR in VR Gaming Overlay",
+    "last_modified": 1797698950,
     "price_change_number": 42355172
   },
   {
@@ -10245,7 +10245,7 @@
     "appid": 3317190,
     "name": "VRM Dance Dream MV",
     "last_modified": 1796226112,
-    "price_change_number": 41746905
+    "price_change_number": 42447390
   },
   {
     "appid": 3322920,
@@ -10352,7 +10352,7 @@
   {
     "appid": 3357810,
     "name": "Game Widgets",
-    "last_modified": 1797670037,
+    "last_modified": 1797693089,
     "price_change_number": 42355172
   },
   {
@@ -11528,7 +11528,7 @@
   {
     "appid": 3873610,
     "name": "vrOS",
-    "last_modified": 1796692310,
+    "last_modified": 1797677900,
     "price_change_number": 42355172
   },
   {
@@ -12488,7 +12488,7 @@
   {
     "appid": 4172740,
     "name": "CRT Synthesizer",
-    "last_modified": 1797658418,
+    "last_modified": 1797715606,
     "price_change_number": 42355172
   },
   {
@@ -13526,7 +13526,7 @@
   {
     "appid": 4496300,
     "name": "SeizeControl",
-    "last_modified": 1796975435,
+    "last_modified": 1797701783,
     "price_change_number": 42355172
   },
   {
@@ -13808,7 +13808,7 @@
   {
     "appid": 4558060,
     "name": "OLED Guard Pro",
-    "last_modified": 1789580004,
+    "last_modified": 1797725934,
     "price_change_number": 42355172
   },
   {
@@ -13862,7 +13862,7 @@
   {
     "appid": 4571020,
     "name": "Mousify",
-    "last_modified": 1794995328,
+    "last_modified": 1797681176,
     "price_change_number": 42355172
   },
   {
@@ -15087,7 +15087,7 @@
     "appid": 4882300,
     "name": "ChannelVR",
     "last_modified": 1796469597,
-    "price_change_number": 41864543
+    "price_change_number": 42447615
   },
   {
     "appid": 4884570,
@@ -15614,7 +15614,7 @@
   {
     "appid": 4978640,
     "name": "Taskesy 2",
-    "last_modified": 1789842846,
+    "last_modified": 1797697926,
     "price_change_number": 42355172
   },
   {
@@ -15692,7 +15692,7 @@
   {
     "appid": 4989400,
     "name": "Halo Wars Community Mod Tools",
-    "last_modified": 1797555229,
+    "last_modified": 1797704897,
     "price_change_number": 40632897
   },
   {
@@ -15930,6 +15930,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 5027040,
+    "name": "Lunora",
+    "last_modified": 1797728667,
+    "price_change_number": 41872322
+  },
+  {
     "appid": 5029480,
     "name": "LuminaFX",
     "last_modified": 1788615825,
@@ -16062,6 +16068,12 @@
     "price_change_number": 42069163
   },
   {
+    "appid": 5058470,
+    "name": "PALM CITY",
+    "last_modified": 1797701231,
+    "price_change_number": 0
+  },
+  {
     "appid": 5060050,
     "name": "Onmal",
     "last_modified": 1797489905,
@@ -16191,7 +16203,7 @@
     "appid": 5077340,
     "name": "Sparkle Mouse",
     "last_modified": 1792227956,
-    "price_change_number": 40207347
+    "price_change_number": 42444434
   },
   {
     "appid": 5078580,
@@ -16562,7 +16574,7 @@
   {
     "appid": 5180170,
     "name": "Chatt0",
-    "last_modified": 1797443335,
+    "last_modified": 1797687265,
     "price_change_number": 42303891
   },
   {
@@ -17499,7 +17511,7 @@
     "appid": 5417590,
     "name": "KeyQu",
     "last_modified": 1793650324,
-    "price_change_number": 40791536
+    "price_change_number": 42446591
   },
   {
     "appid": 5417970,
@@ -17540,7 +17552,7 @@
   {
     "appid": 5426420,
     "name": "Comicalizer",
-    "last_modified": 1796694153,
+    "last_modified": 1797705054,
     "price_change_number": 39699167
   },
   {
@@ -18008,7 +18020,7 @@
   {
     "appid": 5546150,
     "name": "GameStack",
-    "last_modified": 1794686662,
+    "last_modified": 1797707631,
     "price_change_number": 0
   },
   {
@@ -18362,7 +18374,7 @@
   {
     "appid": 5638830,
     "name": "VVid",
-    "last_modified": 1797357133,
+    "last_modified": 1797702320,
     "price_change_number": 42211005
   },
   {
@@ -18416,13 +18428,13 @@
   {
     "appid": 5644120,
     "name": "VibeHit: Music & Soundboard for Voice Chat",
-    "last_modified": 1797620353,
-    "price_change_number": 41398534
+    "last_modified": 1797707588,
+    "price_change_number": 42448561
   },
   {
     "appid": 5646870,
     "name": "DeskWisp",
-    "last_modified": 1797670793,
+    "last_modified": 1797731989,
     "price_change_number": 0
   },
   {
@@ -18560,7 +18572,7 @@
   {
     "appid": 5774180,
     "name": "DiscordBotForge [DBF]",
-    "last_modified": 1797635565,
+    "last_modified": 1797715913,
     "price_change_number": 0
   },
   {
@@ -18590,7 +18602,7 @@
   {
     "appid": 5792720,
     "name": "My Cd's Are Video Game Soundtracks",
-    "last_modified": 1797649266,
+    "last_modified": 1797699931,
     "price_change_number": 0
   },
   {
@@ -18598,6 +18610,12 @@
     "name": "Jlerts",
     "last_modified": 1797106031,
     "price_change_number": 41732406
+  },
+  {
+    "appid": 5794300,
+    "name": "Frame Generation & FPS Limiter",
+    "last_modified": 1797682909,
+    "price_change_number": 0
   },
   {
     "appid": 5797250,
@@ -18644,7 +18662,7 @@
   {
     "appid": 5822700,
     "name": "Cheap MIDI Player",
-    "last_modified": 1797669824,
+    "last_modified": 1797708666,
     "price_change_number": 0
   },
   {
@@ -18662,7 +18680,7 @@
   {
     "appid": 5829160,
     "name": "Photo Images AI Manager - Local Recognition Prompt Tags Face Places",
-    "last_modified": 1797450779,
+    "last_modified": 1797700039,
     "price_change_number": 0
   },
   {
@@ -18682,5 +18700,11 @@
     "name": "KAKUMO Scene",
     "last_modified": 1797589402,
     "price_change_number": 0
+  },
+  {
+    "appid": 5846810,
+    "name": "LuceDesk",
+    "last_modified": 1797710606,
+    "price_change_number": 42022046
   }
 ]
