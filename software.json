@@ -1747,8 +1747,8 @@
   },
   {
     "appid": 622290,
-    "name": "AVOlight.Space Tits Games and Media Player",
-    "last_modified": 1797786697,
+    "name": "AVOlight Space Tits Games Media Player Browser ",
+    "last_modified": 1797876001,
     "price_change_number": 42467893
   },
   {
@@ -3494,7 +3494,7 @@
   {
     "appid": 1009850,
     "name": "OVR Advanced Settings",
-    "last_modified": 1796235819,
+    "last_modified": 1797823897,
     "price_change_number": 29222913
   },
   {
@@ -4022,7 +4022,7 @@
   {
     "appid": 1096900,
     "name": "RPG Maker MZ",
-    "last_modified": 1797317052,
+    "last_modified": 1797823848,
     "price_change_number": 42355172
   },
   {
@@ -4405,8 +4405,8 @@
   },
   {
     "appid": 1173510,
-    "name": "XSOverlay - VR Desktop Overlay (OVR)",
-    "last_modified": 1797810216,
+    "name": "XSOverlay - VR / OVR Desktop Overlay",
+    "last_modified": 1797886297,
     "price_change_number": 42355172
   },
   {
@@ -6914,7 +6914,7 @@
   {
     "appid": 1876280,
     "name": "PAIcom (furry computer assistant)",
-    "last_modified": 1797613840,
+    "last_modified": 1797849966,
     "price_change_number": 42355172
   },
   {
@@ -7726,6 +7726,12 @@
     "name": "General Staff: Black Powder Battle Designer Bundle",
     "last_modified": 1715033176,
     "price_change_number": 31761030
+  },
+  {
+    "appid": 2232150,
+    "name": "Visualis Waves",
+    "last_modified": 1797897277,
+    "price_change_number": 0
   },
   {
     "appid": 2234190,
@@ -8571,7 +8577,7 @@
     "appid": 2550090,
     "name": "回声工坊 RplGen Studio",
     "last_modified": 1710255646,
-    "price_change_number": 37149137
+    "price_change_number": 42509847
   },
   {
     "appid": 2551190,
@@ -8630,7 +8636,7 @@
   {
     "appid": 2573430,
     "name": "InteriorDay",
-    "last_modified": 1780832777,
+    "last_modified": 1797860537,
     "price_change_number": 36395488
   },
   {
@@ -9255,7 +9261,7 @@
     "appid": 2853320,
     "name": "DynBrushes",
     "last_modified": 1793090304,
-    "price_change_number": 39889407
+    "price_change_number": 42496216
   },
   {
     "appid": 2853570,
@@ -9860,7 +9866,7 @@
   {
     "appid": 3126810,
     "name": "Lyric Video Studio",
-    "last_modified": 1793601543,
+    "last_modified": 1797883240,
     "price_change_number": 39626153
   },
   {
@@ -9884,7 +9890,7 @@
   {
     "appid": 3138960,
     "name": "Immerse Gamepack",
-    "last_modified": 1797639871,
+    "last_modified": 1797878310,
     "price_change_number": 42355172
   },
   {
@@ -10725,7 +10731,7 @@
     "appid": 3532660,
     "name": "FPPB",
     "last_modified": 1795594520,
-    "price_change_number": 42211244
+    "price_change_number": 42519502
   },
   {
     "appid": 3535100,
@@ -10754,7 +10760,7 @@
   {
     "appid": 3562490,
     "name": "Text To Speech",
-    "last_modified": 1797518265,
+    "last_modified": 1797868245,
     "price_change_number": 42355172
   },
   {
@@ -10808,7 +10814,7 @@
   {
     "appid": 3593120,
     "name": "Blastr - Soundboard",
-    "last_modified": 1783866970,
+    "last_modified": 1797874099,
     "price_change_number": 33639188
   },
   {
@@ -10904,7 +10910,7 @@
   {
     "appid": 3625270,
     "name": "MateEngine",
-    "last_modified": 1767383850,
+    "last_modified": 1797853453,
     "price_change_number": 32052521
   },
   {
@@ -11066,7 +11072,7 @@
   {
     "appid": 3687390,
     "name": "Flowtrix: System and Economy Designer",
-    "last_modified": 1797581315,
+    "last_modified": 1797868418,
     "price_change_number": 42407988
   },
   {
@@ -11552,8 +11558,8 @@
   {
     "appid": 3882070,
     "name": "Nomad Sculpt",
-    "last_modified": 1795117561,
-    "price_change_number": 0
+    "last_modified": 1797855640,
+    "price_change_number": 42508141
   },
   {
     "appid": 3885340,
@@ -12890,7 +12896,7 @@
   {
     "appid": 4302640,
     "name": "rePad",
-    "last_modified": 1796474759,
+    "last_modified": 1797876804,
     "price_change_number": 0
   },
   {
@@ -13034,7 +13040,7 @@
   {
     "appid": 4336890,
     "name": "WorldLens VR",
-    "last_modified": 1797766705,
+    "last_modified": 1797854414,
     "price_change_number": 0
   },
   {
@@ -13431,7 +13437,7 @@
     "appid": 4468700,
     "name": "Basecoat: Mini Painting Studio",
     "last_modified": 1797663306,
-    "price_change_number": 42431038
+    "price_change_number": 42518146
   },
   {
     "appid": 4469370,
@@ -13479,7 +13485,7 @@
     "appid": 4484970,
     "name": "Wallpaper Animator",
     "last_modified": 1794672385,
-    "price_change_number": 42355172
+    "price_change_number": 42532209
   },
   {
     "appid": 4485590,
@@ -13604,7 +13610,7 @@
   {
     "appid": 4509390,
     "name": "◒ Mini Motion Animator",
-    "last_modified": 1796838804,
+    "last_modified": 1797866066,
     "price_change_number": 0
   },
   {
@@ -13940,7 +13946,7 @@
   {
     "appid": 4592370,
     "name": "Clicks Per Lifetime",
-    "last_modified": 1797039085,
+    "last_modified": 1797886631,
     "price_change_number": 42355172
   },
   {
@@ -13976,7 +13982,7 @@
   {
     "appid": 4597760,
     "name": "Roselt Calculator",
-    "last_modified": 1795723694,
+    "last_modified": 1797880093,
     "price_change_number": 36152280
   },
   {
@@ -14228,7 +14234,7 @@
   {
     "appid": 4676360,
     "name": "Makehuman 2",
-    "last_modified": 1797589794,
+    "last_modified": 1797847853,
     "price_change_number": 37246086
   },
   {
@@ -14342,7 +14348,7 @@
   {
     "appid": 4710770,
     "name": "Manga Archive Translator",
-    "last_modified": 1792555079,
+    "last_modified": 1797844884,
     "price_change_number": 42355172
   },
   {
@@ -14432,7 +14438,7 @@
   {
     "appid": 4736630,
     "name": "KeySound",
-    "last_modified": 1790429608,
+    "last_modified": 1797866104,
     "price_change_number": 42355172
   },
   {
@@ -14697,7 +14703,7 @@
     "appid": 4794280,
     "name": "VTC - Voice To Chat",
     "last_modified": 1796635249,
-    "price_change_number": 41919199
+    "price_change_number": 42519585
   },
   {
     "appid": 4797490,
@@ -15398,7 +15404,7 @@
   {
     "appid": 4934180,
     "name": "DraFG",
-    "last_modified": 1796724338,
+    "last_modified": 1797857236,
     "price_change_number": 41963035
   },
   {
@@ -15488,8 +15494,8 @@
   {
     "appid": 4952630,
     "name": "OOOPS SPALAH",
-    "last_modified": 1794326217,
-    "price_change_number": 0
+    "last_modified": 1797885238,
+    "price_change_number": 42524515
   },
   {
     "appid": 4952660,
@@ -15974,8 +15980,8 @@
   {
     "appid": 5040050,
     "name": "Notched",
-    "last_modified": 1797474976,
-    "price_change_number": 0
+    "last_modified": 1797877020,
+    "price_change_number": 42521208
   },
   {
     "appid": 5041070,
@@ -16082,7 +16088,7 @@
   {
     "appid": 5060050,
     "name": "Onmal",
-    "last_modified": 1797489905,
+    "last_modified": 1797895070,
     "price_change_number": 39804172
   },
   {
@@ -16214,7 +16220,7 @@
   {
     "appid": 5078580,
     "name": "CrystalVR",
-    "last_modified": 1797101431,
+    "last_modified": 1797881293,
     "price_change_number": 41585071
   },
   {
@@ -16280,8 +16286,8 @@
   {
     "appid": 5093260,
     "name": "StreamSpook",
-    "last_modified": 1797532918,
-    "price_change_number": 42357320
+    "last_modified": 1797868780,
+    "price_change_number": 42515456
   },
   {
     "appid": 5093670,
@@ -16334,7 +16340,7 @@
   {
     "appid": 5105090,
     "name": "ECHO",
-    "last_modified": 1797647150,
+    "last_modified": 1797840804,
     "price_change_number": 42355172
   },
   {
@@ -16442,7 +16448,7 @@
   {
     "appid": 5128970,
     "name": "PineCut",
-    "last_modified": 1797142411,
+    "last_modified": 1797857701,
     "price_change_number": 38108730
   },
   {
@@ -16580,7 +16586,7 @@
   {
     "appid": 5180170,
     "name": "Chatt0",
-    "last_modified": 1797687265,
+    "last_modified": 1797870167,
     "price_change_number": 42303891
   },
   {
@@ -17013,7 +17019,7 @@
     "appid": 5295220,
     "name": "ORI Voice",
     "last_modified": 1796650545,
-    "price_change_number": 41927432
+    "price_change_number": 42519577
   },
   {
     "appid": 5296660,
@@ -17126,7 +17132,7 @@
   {
     "appid": 5322460,
     "name": "AudioCat",
-    "last_modified": 1793987577,
+    "last_modified": 1797847483,
     "price_change_number": 40679193
   },
   {
@@ -17216,7 +17222,7 @@
   {
     "appid": 5344440,
     "name": "Beamline",
-    "last_modified": 1793185700,
+    "last_modified": 1797850092,
     "price_change_number": 42355172
   },
   {
@@ -17229,7 +17235,7 @@
     "appid": 5346510,
     "name": "Gantry VR",
     "last_modified": 1796761157,
-    "price_change_number": 41950823
+    "price_change_number": 42519588
   },
   {
     "appid": 5346980,
@@ -17324,7 +17330,7 @@
   {
     "appid": 5367320,
     "name": "AuxPipe",
-    "last_modified": 1796598307,
+    "last_modified": 1797869441,
     "price_change_number": 42355172
   },
   {
@@ -17504,7 +17510,7 @@
   {
     "appid": 5416020,
     "name": "Mythistoria",
-    "last_modified": 1794508227,
+    "last_modified": 1797841630,
     "price_change_number": 42355172
   },
   {
@@ -17522,8 +17528,8 @@
   {
     "appid": 5417970,
     "name": "ConsoleMouse",
-    "last_modified": 1797523105,
-    "price_change_number": 42172440
+    "last_modified": 1797872722,
+    "price_change_number": 42517609
   },
   {
     "appid": 5418940,
@@ -17720,7 +17726,7 @@
   {
     "appid": 5458290,
     "name": "VRX3D",
-    "last_modified": 1793994063,
+    "last_modified": 1797854436,
     "price_change_number": 42355172
   },
   {
@@ -17798,7 +17804,7 @@
   {
     "appid": 5478320,
     "name": "FrameAdapt",
-    "last_modified": 1797126830,
+    "last_modified": 1797828105,
     "price_change_number": 42355172
   },
   {
@@ -17913,7 +17919,7 @@
     "appid": 5516220,
     "name": "R Engine™",
     "last_modified": 1797806161,
-    "price_change_number": 42198636
+    "price_change_number": 42519567
   },
   {
     "appid": 5521270,
@@ -17990,7 +17996,7 @@
   {
     "appid": 5540350,
     "name": "VPuppet",
-    "last_modified": 1796530285,
+    "last_modified": 1797870242,
     "price_change_number": 41980600
   },
   {
@@ -18206,7 +18212,7 @@
   {
     "appid": 5574670,
     "name": "r68 Pixel Art",
-    "last_modified": 1797537742,
+    "last_modified": 1797866809,
     "price_change_number": 0
   },
   {
@@ -18243,7 +18249,7 @@
     "appid": 5581320,
     "name": "LUYSA Electronics",
     "last_modified": 1797743825,
-    "price_change_number": 42103860
+    "price_change_number": 42519542
   },
   {
     "appid": 5583930,
@@ -18572,7 +18578,7 @@
   {
     "appid": 5770110,
     "name": "GameClip Lab",
-    "last_modified": 1797807877,
+    "last_modified": 1797889016,
     "price_change_number": 0
   },
   {
@@ -18596,7 +18602,7 @@
   {
     "appid": 5781220,
     "name": "RGB Engine",
-    "last_modified": 1797454708,
+    "last_modified": 1797881603,
     "price_change_number": 0
   },
   {
@@ -18686,7 +18692,13 @@
   {
     "appid": 5822700,
     "name": "Cheap MIDI Player",
-    "last_modified": 1797761933,
+    "last_modified": 1797885674,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5825950,
+    "name": "Fillbox Borderless: Windowed Fullscreen",
+    "last_modified": 1797883485,
     "price_change_number": 0
   },
   {
@@ -18696,10 +18708,22 @@
     "price_change_number": 0
   },
   {
+    "appid": 5827990,
+    "name": "ST2612",
+    "last_modified": 1797898214,
+    "price_change_number": 0
+  },
+  {
     "appid": 5828470,
     "name": "VTLOG - Virtual Truck Log",
     "last_modified": 1797450656,
     "price_change_number": 41915926
+  },
+  {
+    "appid": 5828660,
+    "name": "DriveSpace",
+    "last_modified": 1797890697,
+    "price_change_number": 0
   },
   {
     "appid": 5829160,
