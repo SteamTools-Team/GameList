@@ -117549,7 +117549,7 @@
     "appid": 1261860,
     "name": "TINY METAL: Will of the Shogun",
     "last_modified": 1583996496,
-    "price_change_number": 37149137
+    "price_change_number": 42578852
   },
   {
     "appid": 1261861,
@@ -214154,7 +214154,7 @@
   {
     "appid": 2268930,
     "name": "イハナシの魔女 Append",
-    "last_modified": 1797985521,
+    "last_modified": 1797989294,
     "price_change_number": 42549759
   },
   {
@@ -319232,7 +319232,7 @@
   {
     "appid": 3954450,
     "name": "NIMRODS - Supporter Pack",
-    "last_modified": 1759256645,
+    "last_modified": 1797991025,
     "price_change_number": 31402290
   },
   {
@@ -321626,7 +321626,7 @@
   {
     "appid": 4003960,
     "name": "Nioh 3 Bloody Insurrection",
-    "last_modified": 1797485572,
+    "last_modified": 1797988910,
     "price_change_number": 42325407
   },
   {
@@ -373694,7 +373694,7 @@
   {
     "appid": 5078000,
     "name": "CoasterWorks – Professional Licence",
-    "last_modified": 1797549761,
+    "last_modified": 1797992644,
     "price_change_number": 41759124
   },
   {
@@ -376334,7 +376334,7 @@
   {
     "appid": 5151220,
     "name": "HoloCozy - 0th Generation Pack",
-    "last_modified": 1796352653,
+    "last_modified": 1797985847,
     "price_change_number": 42069190
   },
   {
@@ -377012,8 +377012,8 @@
   {
     "appid": 5177950,
     "name": "SUMO: Supporter Pack",
-    "last_modified": 1797554815,
-    "price_change_number": 0
+    "last_modified": 1797987682,
+    "price_change_number": 42576541
   },
   {
     "appid": 5178040,
@@ -377726,7 +377726,7 @@
   {
     "appid": 5205570,
     "name": "Bot Colony _redux - Episode 1: Intruder",
-    "last_modified": 1797980488,
+    "last_modified": 1797988363,
     "price_change_number": 42572752
   },
   {
@@ -377774,13 +377774,13 @@
   {
     "appid": 5206780,
     "name": "Bot Colony _redux - Episode 2: Arrival",
-    "last_modified": 1797981363,
+    "last_modified": 1797988482,
     "price_change_number": 42572754
   },
   {
     "appid": 5206790,
     "name": "Bot Colony _redux - Episode 3: Riot",
-    "last_modified": 1797980489,
+    "last_modified": 1797987644,
     "price_change_number": 42572756
   },
   {
@@ -396386,7 +396386,7 @@
   {
     "appid": 5650210,
     "name": "Banner Age - Nightfall Defense",
-    "last_modified": 1797970993,
+    "last_modified": 1797993577,
     "price_change_number": 41899669
   },
   {
@@ -397084,6 +397084,18 @@
     "name": "Defeated by Tentacles: Elven Pack",
     "last_modified": 1796922138,
     "price_change_number": 42066799
+  },
+  {
+    "appid": 5675510,
+    "name": "Bunkoon - Iron Citadel Base Skin Pack",
+    "last_modified": 1797989508,
+    "price_change_number": 42577333
+  },
+  {
+    "appid": 5675520,
+    "name": "Bunkoon - Vanguard Headquarters Skin Pack",
+    "last_modified": 1797989503,
+    "price_change_number": 42577327
   },
   {
     "appid": 5675640,
@@ -399374,19 +399386,19 @@
   {
     "appid": 5803270,
     "name": "CRUSH LOAD - Reboot Pass",
-    "last_modified": 1797985710,
+    "last_modified": 1797989792,
     "price_change_number": 42575376
   },
   {
     "appid": 5803280,
     "name": "CRUSH LOAD - S6 Walker",
-    "last_modified": 1797985743,
+    "last_modified": 1797989847,
     "price_change_number": 42575399
   },
   {
     "appid": 5803290,
     "name": "CRUSH LOAD - Double Growth",
-    "last_modified": 1797985769,
+    "last_modified": 1797989836,
     "price_change_number": 42575410
   },
   {
@@ -400446,6 +400458,18 @@
     "price_change_number": 0
   },
   {
+    "appid": 5851490,
+    "name": "Dungeon Maker - Dark Lord Skin Bundle",
+    "last_modified": 1797989607,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5851510,
+    "name": "Dungeon Maker - Little Hero & Corrupted Hero Skin Bundle",
+    "last_modified": 1797989603,
+    "price_change_number": 0
+  },
+  {
     "appid": 5851860,
     "name": "Escape from Sandkov Hammer",
     "last_modified": 1797948678,
@@ -400730,7 +400754,7 @@
   {
     "appid": 5857750,
     "name": "Resident Evil Requiem - Echoes of Spencer",
-    "last_modified": 1797984031,
+    "last_modified": 1797990201,
     "price_change_number": 42574816
   },
   {
@@ -400924,6 +400948,18 @@
     "name": "Makehuman2- Fembot Upgrade Free Pack",
     "last_modified": 1797976249,
     "price_change_number": 42164956
+  },
+  {
+    "appid": 5864950,
+    "name": "Edgie Cats - Cat Pack",
+    "last_modified": 1797992449,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5864960,
+    "name": "Edgie Cats - Wizard Cat",
+    "last_modified": 1797992493,
+    "price_change_number": 0
   },
   {
     "appid": 5865380,
@@ -401406,12 +401442,6 @@
     "price_change_number": 42558201
   },
   {
-    "appid": 5900320,
-    "name": "Kizunare Fable - A World Beyond - DLC",
-    "last_modified": 1797901785,
-    "price_change_number": 0
-  },
-  {
     "appid": 5900450,
     "name": "Public Backrooms - Supporter Pack",
     "last_modified": 1797954869,
@@ -401500,6 +401530,18 @@
     "name": "Rizz or Miss Femboy Futa Dating Wallpaper Pack",
     "last_modified": 1797957126,
     "price_change_number": 0
+  },
+  {
+    "appid": 5907960,
+    "name": "CoasterWorks - Multi Launch Coaster",
+    "last_modified": 1797992555,
+    "price_change_number": 42578797
+  },
+  {
+    "appid": 5907970,
+    "name": "CoasterWorks - Spinning Dark Ride",
+    "last_modified": 1797992536,
+    "price_change_number": 42578789
   },
   {
     "appid": 5908480,

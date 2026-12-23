@@ -106184,7 +106184,7 @@
   {
     "appid": 720830,
     "name": "Subtransit Drive",
-    "last_modified": 1797959346,
+    "last_modified": 1797990942,
     "price_change_number": 42561256
   },
   {
@@ -113091,7 +113091,7 @@
     "appid": 751500,
     "name": "TINY METAL",
     "last_modified": 1751523202,
-    "price_change_number": 37149137
+    "price_change_number": 42578850
   },
   {
     "appid": 751530,
@@ -113708,7 +113708,7 @@
   {
     "appid": 754150,
     "name": "Rolling Line",
-    "last_modified": 1784851357,
+    "last_modified": 1797993194,
     "price_change_number": 42355172
   },
   {
@@ -120038,7 +120038,7 @@
   {
     "appid": 780270,
     "name": "Brimstone Brawlers - Early Access",
-    "last_modified": 1797645356,
+    "last_modified": 1797990804,
     "price_change_number": 42467341
   },
   {
@@ -160280,7 +160280,7 @@
   {
     "appid": 959730,
     "name": "Spider Lander",
-    "last_modified": 1792891126,
+    "last_modified": 1797990193,
     "price_change_number": 42355172
   },
   {
@@ -170358,6 +170358,12 @@
     "price_change_number": 41049667
   },
   {
+    "appid": 1006200,
+    "name": "SCP: Sub-Level",
+    "last_modified": 1797993465,
+    "price_change_number": 0
+  },
+  {
     "appid": 1006220,
     "name": "Type Knight",
     "last_modified": 1785469651,
@@ -172341,7 +172347,7 @@
     "appid": 1014260,
     "name": "Passageway of the Ancients",
     "last_modified": 1735414619,
-    "price_change_number": 37149137
+    "price_change_number": 42575966
   },
   {
     "appid": 1014270,
@@ -193605,7 +193611,7 @@
     "appid": 1102100,
     "name": "TINY METAL: FULL METAL RUMBLE",
     "last_modified": 1751940923,
-    "price_change_number": 37149137
+    "price_change_number": 42578851
   },
   {
     "appid": 1102110,
@@ -245066,7 +245072,7 @@
   {
     "appid": 1309980,
     "name": "Space Probes",
-    "last_modified": 1628281986,
+    "last_modified": 1797991669,
     "price_change_number": 22736671
   },
   {
@@ -256131,7 +256137,7 @@
     "appid": 1360580,
     "name": "The Fire",
     "last_modified": 1721989976,
-    "price_change_number": 31509480
+    "price_change_number": 42575659
   },
   {
     "appid": 1360600,
@@ -279314,7 +279320,7 @@
   {
     "appid": 1453420,
     "name": "Goth Girls vs The Goo",
-    "last_modified": 1797981306,
+    "last_modified": 1797992505,
     "price_change_number": 0
   },
   {
@@ -284210,7 +284216,7 @@
   {
     "appid": 1474120,
     "name": "NIGHT/SHADE: You're The Drug",
-    "last_modified": 1713278426,
+    "last_modified": 1797993099,
     "price_change_number": 42355172
   },
   {
@@ -291381,7 +291387,7 @@
     "appid": 1501800,
     "name": "Rope Cow - Rope it to The Cow",
     "last_modified": 1749249760,
-    "price_change_number": 31509480
+    "price_change_number": 42579595
   },
   {
     "appid": 1501820,
@@ -323888,7 +323894,7 @@
   {
     "appid": 1629830,
     "name": "Research Story",
-    "last_modified": 1797564163,
+    "last_modified": 1797994489,
     "price_change_number": 42355172
   },
   {
@@ -349010,7 +349016,7 @@
   {
     "appid": 1734260,
     "name": "Prairie",
-    "last_modified": 1795028714,
+    "last_modified": 1797992267,
     "price_change_number": 0
   },
   {
@@ -363782,7 +363788,7 @@
   {
     "appid": 1796710,
     "name": "Finders, Keepers",
-    "last_modified": 1797943964,
+    "last_modified": 1797989194,
     "price_change_number": 42447602
   },
   {
@@ -372320,7 +372326,7 @@
   {
     "appid": 1830160,
     "name": "Reloader: subject_alpha",
-    "last_modified": 1793945608,
+    "last_modified": 1797990060,
     "price_change_number": 0
   },
   {
@@ -375230,7 +375236,7 @@
   {
     "appid": 1841080,
     "name": "Quantum Velocity",
-    "last_modified": 1796522593,
+    "last_modified": 1797987377,
     "price_change_number": 42355172
   },
   {
@@ -377960,7 +377966,7 @@
   {
     "appid": 1852180,
     "name": "Undercraft",
-    "last_modified": 1797806029,
+    "last_modified": 1797991435,
     "price_change_number": 42355172
   },
   {
@@ -404636,7 +404642,7 @@
   {
     "appid": 1961710,
     "name": "Poker Warlords",
-    "last_modified": 1797983119,
+    "last_modified": 1797993818,
     "price_change_number": 22736671
   },
   {
@@ -476672,7 +476678,7 @@
   {
     "appid": 2278300,
     "name": "A Symmetric Escape",
-    "last_modified": 1746486193,
+    "last_modified": 1797986446,
     "price_change_number": 42355172
   },
   {
@@ -481076,7 +481082,7 @@
   {
     "appid": 2296590,
     "name": "Milfy Cases: Damsels in Distress",
-    "last_modified": 1797640817,
+    "last_modified": 1797987796,
     "price_change_number": 42355172
   },
   {
@@ -486806,7 +486812,7 @@
   {
     "appid": 2320980,
     "name": "Loftia",
-    "last_modified": 1797831051,
+    "last_modified": 1797992159,
     "price_change_number": 42355172
   },
   {
@@ -497342,8 +497348,8 @@
   {
     "appid": 2361100,
     "name": "Getting To The Other Side!!!",
-    "last_modified": 1766963502,
-    "price_change_number": 37149137
+    "last_modified": 1797994204,
+    "price_change_number": 42579559
   },
   {
     "appid": 2361140,
@@ -512546,7 +512552,7 @@
   {
     "appid": 2421510,
     "name": "Crescent Quest",
-    "last_modified": 1788513329,
+    "last_modified": 1797989128,
     "price_change_number": 26388145
   },
   {
@@ -513638,7 +513644,7 @@
   {
     "appid": 2426390,
     "name": "Farmion",
-    "last_modified": 1796809663,
+    "last_modified": 1797988240,
     "price_change_number": 0
   },
   {
@@ -526334,7 +526340,7 @@
   {
     "appid": 2477710,
     "name": "Nimbit Frontier",
-    "last_modified": 1790880683,
+    "last_modified": 1797988827,
     "price_change_number": 42355172
   },
   {
@@ -534302,7 +534308,7 @@
   {
     "appid": 2511760,
     "name": "Nothorian",
-    "last_modified": 1797982720,
+    "last_modified": 1797986755,
     "price_change_number": 29133712
   },
   {
@@ -540201,7 +540207,7 @@
     "appid": 2536120,
     "name": "Mousey",
     "last_modified": 1759147006,
-    "price_change_number": 39626153
+    "price_change_number": 42577436
   },
   {
     "appid": 2536130,
@@ -583040,7 +583046,7 @@
   {
     "appid": 2722220,
     "name": "VERY IMPORTANT NEEDS",
-    "last_modified": 1788731312,
+    "last_modified": 1797993872,
     "price_change_number": 0
   },
   {
@@ -584222,7 +584228,7 @@
   {
     "appid": 2726860,
     "name": "Interstellar Inn",
-    "last_modified": 1797574315,
+    "last_modified": 1797987782,
     "price_change_number": 0
   },
   {
@@ -590678,7 +590684,7 @@
   {
     "appid": 2756180,
     "name": "Alawon: Life of a Game Composer",
-    "last_modified": 1792836047,
+    "last_modified": 1797993475,
     "price_change_number": 0
   },
   {
@@ -594668,7 +594674,7 @@
   {
     "appid": 2773630,
     "name": "Iron Hunters",
-    "last_modified": 1797502090,
+    "last_modified": 1797994626,
     "price_change_number": 0
   },
   {
@@ -596840,7 +596846,7 @@
   {
     "appid": 2782600,
     "name": "Poorzzle - Puzzle Alive",
-    "last_modified": 1795228800,
+    "last_modified": 1797987547,
     "price_change_number": 42355172
   },
   {
@@ -598988,7 +598994,7 @@
   {
     "appid": 2792080,
     "name": "Stock:Retail investors",
-    "last_modified": 1794457718,
+    "last_modified": 1797992068,
     "price_change_number": 42355172
   },
   {
@@ -601857,7 +601863,7 @@
     "appid": 2804960,
     "name": "リプレイベルスイカスロットライクゲーム",
     "last_modified": 1797856762,
-    "price_change_number": 42355172
+    "price_change_number": 42578679
   },
   {
     "appid": 2804970,
@@ -609170,7 +609176,7 @@
   {
     "appid": 2836300,
     "name": "3D Skills Start Here",
-    "last_modified": 1784949518,
+    "last_modified": 1797988810,
     "price_change_number": 30349585
   },
   {
@@ -612512,7 +612518,7 @@
   {
     "appid": 2848990,
     "name": "Mates and Crates",
-    "last_modified": 1797968971,
+    "last_modified": 1797990267,
     "price_change_number": 42355172
   },
   {
@@ -615404,7 +615410,7 @@
   {
     "appid": 2861360,
     "name": "Sprite's Honor!",
-    "last_modified": 1790439844,
+    "last_modified": 1797987771,
     "price_change_number": 42355172
   },
   {
@@ -621038,7 +621044,7 @@
   {
     "appid": 2884690,
     "name": "Bovine Battles",
-    "last_modified": 1797836752,
+    "last_modified": 1797994095,
     "price_change_number": 0
   },
   {
@@ -623126,7 +623132,7 @@
   {
     "appid": 2892960,
     "name": "Midnight Cabinet",
-    "last_modified": 1797749375,
+    "last_modified": 1797989576,
     "price_change_number": 0
   },
   {
@@ -629774,7 +629780,7 @@
   {
     "appid": 2922750,
     "name": "Selfish Heroes",
-    "last_modified": 1797548597,
+    "last_modified": 1797989134,
     "price_change_number": 0
   },
   {
@@ -631754,7 +631760,7 @@
   {
     "appid": 2930280,
     "name": "0101",
-    "last_modified": 1793241336,
+    "last_modified": 1797986101,
     "price_change_number": 23567411
   },
   {
@@ -634712,7 +634718,7 @@
   {
     "appid": 2942750,
     "name": "FINDit",
-    "last_modified": 1796597816,
+    "last_modified": 1797985933,
     "price_change_number": 23567431
   },
   {
@@ -642110,7 +642116,7 @@
   {
     "appid": 2974140,
     "name": "Sumo",
-    "last_modified": 1797555138,
+    "last_modified": 1797987644,
     "price_change_number": 41721543
   },
   {
@@ -663534,12 +663540,6 @@
     "price_change_number": 33583717
   },
   {
-    "appid": 3064800,
-    "name": "Kizunare Fable",
-    "last_modified": 1796178909,
-    "price_change_number": 29133712
-  },
-  {
     "appid": 3064810,
     "name": "Strategos",
     "last_modified": 1797839584,
@@ -669536,7 +669536,7 @@
   {
     "appid": 3089460,
     "name": "Pyhare",
-    "last_modified": 1722471271,
+    "last_modified": 1797994181,
     "price_change_number": 42355172
   },
   {
@@ -675800,7 +675800,7 @@
   {
     "appid": 3113750,
     "name": "Drunk Builder Simulator",
-    "last_modified": 1797961001,
+    "last_modified": 1797992432,
     "price_change_number": 42355172
   },
   {
@@ -689894,7 +689894,7 @@
   {
     "appid": 3172420,
     "name": "人类终结之日——2074",
-    "last_modified": 1792939544,
+    "last_modified": 1797992693,
     "price_change_number": 39863935
   },
   {
@@ -691274,7 +691274,7 @@
   {
     "appid": 3178040,
     "name": "Deja-Vu of the Dead",
-    "last_modified": 1797488961,
+    "last_modified": 1797993937,
     "price_change_number": 42355172
   },
   {
@@ -707228,7 +707228,7 @@
   {
     "appid": 3246770,
     "name": "NightDirge",
-    "last_modified": 1786089414,
+    "last_modified": 1797989097,
     "price_change_number": 42355172
   },
   {
@@ -708830,7 +708830,7 @@
   {
     "appid": 3254300,
     "name": "POLYSTRIKE",
-    "last_modified": 1793909389,
+    "last_modified": 1797989992,
     "price_change_number": 0
   },
   {
@@ -711414,6 +711414,12 @@
     "price_change_number": 39626153
   },
   {
+    "appid": 3266890,
+    "name": "Terror in Twenty - Murder House",
+    "last_modified": 1797990646,
+    "price_change_number": 42141211
+  },
+  {
     "appid": 3266900,
     "name": "The Prophecy of Horn",
     "last_modified": 1795086800,
@@ -713342,7 +713348,7 @@
   {
     "appid": 3276250,
     "name": "Mato Fragments",
-    "last_modified": 1792078509,
+    "last_modified": 1797994599,
     "price_change_number": 0
   },
   {
@@ -715250,7 +715256,7 @@
   {
     "appid": 3285300,
     "name": "Crowbar Climber",
-    "last_modified": 1797561194,
+    "last_modified": 1797990012,
     "price_change_number": 29993100
   },
   {
@@ -737385,7 +737391,7 @@
     "appid": 3377900,
     "name": "Dice Clash World",
     "last_modified": 1737878631,
-    "price_change_number": 35646470
+    "price_change_number": 42577152
   },
   {
     "appid": 3377910,
@@ -739088,7 +739094,7 @@
   {
     "appid": 3384920,
     "name": "Possessions",
-    "last_modified": 1797985719,
+    "last_modified": 1797987117,
     "price_change_number": 0
   },
   {
@@ -740804,7 +740810,7 @@
   {
     "appid": 3392430,
     "name": "Ginger's Letter to Santa",
-    "last_modified": 1782733152,
+    "last_modified": 1797988562,
     "price_change_number": 42405049
   },
   {
@@ -744092,7 +744098,7 @@
   {
     "appid": 3405680,
     "name": "Teamcrafter",
-    "last_modified": 1797527400,
+    "last_modified": 1797991956,
     "price_change_number": 0
   },
   {
@@ -749516,7 +749522,7 @@
   {
     "appid": 3429250,
     "name": "Uagi-Saba 2",
-    "last_modified": 1797852667,
+    "last_modified": 1797993450,
     "price_change_number": 0
   },
   {
@@ -752882,7 +752888,7 @@
   {
     "appid": 3441310,
     "name": "Kittycat Couture",
-    "last_modified": 1788778189,
+    "last_modified": 1797989494,
     "price_change_number": 0
   },
   {
@@ -760394,7 +760400,7 @@
   {
     "appid": 3473710,
     "name": "DARK IN LIGHT",
-    "last_modified": 1797983323,
+    "last_modified": 1797989479,
     "price_change_number": 0
   },
   {
@@ -761912,7 +761918,7 @@
   {
     "appid": 3480490,
     "name": "无限地牢",
-    "last_modified": 1795757943,
+    "last_modified": 1797989524,
     "price_change_number": 0
   },
   {
@@ -764258,7 +764264,7 @@
   {
     "appid": 3491720,
     "name": "MOP’N SPARK",
-    "last_modified": 1796686491,
+    "last_modified": 1797994685,
     "price_change_number": 0
   },
   {
@@ -771476,7 +771482,7 @@
   {
     "appid": 3526460,
     "name": "Garbage Collector",
-    "last_modified": 1797697632,
+    "last_modified": 1797993343,
     "price_change_number": 0
   },
   {
@@ -773828,7 +773834,7 @@
   {
     "appid": 3538340,
     "name": "Toxtli & The Moon Jar",
-    "last_modified": 1796155904,
+    "last_modified": 1797992778,
     "price_change_number": 0
   },
   {
@@ -797222,7 +797228,7 @@
   {
     "appid": 3638680,
     "name": "下一站青城",
-    "last_modified": 1796195417,
+    "last_modified": 1797989250,
     "price_change_number": 0
   },
   {
@@ -801206,7 +801212,7 @@
   {
     "appid": 3655280,
     "name": "Smart Fellas",
-    "last_modified": 1797967157,
+    "last_modified": 1797986645,
     "price_change_number": 0
   },
   {
@@ -806336,7 +806342,7 @@
   {
     "appid": 3678850,
     "name": "The Pearl Shop",
-    "last_modified": 1797981870,
+    "last_modified": 1797991762,
     "price_change_number": 42211310
   },
   {
@@ -817460,7 +817466,7 @@
   {
     "appid": 3727420,
     "name": "Astro Protocol",
-    "last_modified": 1796218275,
+    "last_modified": 1797986227,
     "price_change_number": 42355172
   },
   {
@@ -822194,7 +822200,7 @@
   {
     "appid": 3750030,
     "name": "DELTA '87 — Stock Market Simulator",
-    "last_modified": 1797983356,
+    "last_modified": 1797990340,
     "price_change_number": 0
   },
   {
@@ -829557,7 +829563,7 @@
     "appid": 3785520,
     "name": "Survive the Wild The First Howl",
     "last_modified": 1789249627,
-    "price_change_number": 39626153
+    "price_change_number": 42578919
   },
   {
     "appid": 3785560,
@@ -840182,7 +840188,7 @@
   {
     "appid": 3832660,
     "name": "Claim Denied",
-    "last_modified": 1791905318,
+    "last_modified": 1797994142,
     "price_change_number": 0
   },
   {
@@ -860744,7 +860750,7 @@
   {
     "appid": 3917050,
     "name": "Virtual Reader (VR book reader)",
-    "last_modified": 1797495974,
+    "last_modified": 1797993785,
     "price_change_number": 30616932
   },
   {
@@ -867422,7 +867428,7 @@
   {
     "appid": 3943550,
     "name": "I Have Been Here Before?",
-    "last_modified": 1795042864,
+    "last_modified": 1797988692,
     "price_change_number": 0
   },
   {
@@ -871724,7 +871730,7 @@
   {
     "appid": 3961440,
     "name": "Asteroids 2027",
-    "last_modified": 1796598424,
+    "last_modified": 1797993649,
     "price_change_number": 0
   },
   {
@@ -872006,7 +872012,7 @@
   {
     "appid": 3962380,
     "name": "一落春The First Spring",
-    "last_modified": 1797985581,
+    "last_modified": 1797988978,
     "price_change_number": 0
   },
   {
@@ -874094,7 +874100,7 @@
   {
     "appid": 3970800,
     "name": "Jupiter",
-    "last_modified": 1797963321,
+    "last_modified": 1797986719,
     "price_change_number": 0
   },
   {
@@ -875012,7 +875018,7 @@
   {
     "appid": 3975280,
     "name": "TypeCaster",
-    "last_modified": 1796790999,
+    "last_modified": 1797992766,
     "price_change_number": 0
   },
   {
@@ -876758,7 +876764,7 @@
   {
     "appid": 3982520,
     "name": "Mischief Moves In",
-    "last_modified": 1797976821,
+    "last_modified": 1797988495,
     "price_change_number": 42355172
   },
   {
@@ -897561,7 +897567,7 @@
     "appid": 4079330,
     "name": "Chamberlore",
     "last_modified": 1765124447,
-    "price_change_number": 34672985
+    "price_change_number": 42579344
   },
   {
     "appid": 4079340,
@@ -899288,7 +899294,7 @@
   {
     "appid": 4087650,
     "name": "Treble-Basie",
-    "last_modified": 1789103196,
+    "last_modified": 1797994503,
     "price_change_number": 0
   },
   {
@@ -908618,8 +908624,8 @@
   {
     "appid": 4128730,
     "name": "无尽勇者冒险",
-    "last_modified": 1797240748,
-    "price_change_number": 0
+    "last_modified": 1797989993,
+    "price_change_number": 42577586
   },
   {
     "appid": 4128760,
@@ -910574,7 +910580,7 @@
   {
     "appid": 4136800,
     "name": "Pick 'n Plunder",
-    "last_modified": 1797955265,
+    "last_modified": 1797985820,
     "price_change_number": 0
   },
   {
@@ -915788,7 +915794,7 @@
   {
     "appid": 4160210,
     "name": "The Artisan of Glimmith",
-    "last_modified": 1797667848,
+    "last_modified": 1797986281,
     "price_change_number": 42355172
   },
   {
@@ -916101,7 +916107,7 @@
     "appid": 4161620,
     "name": "Summer Delicious Simulator",
     "last_modified": 1774904080,
-    "price_change_number": 41664713
+    "price_change_number": 42579174
   },
   {
     "appid": 4161640,
@@ -919226,7 +919232,7 @@
   {
     "appid": 4174850,
     "name": "Friendgeist",
-    "last_modified": 1797139588,
+    "last_modified": 1797986236,
     "price_change_number": 0
   },
   {
@@ -922622,7 +922628,7 @@
   {
     "appid": 4189580,
     "name": "Ultra Mega Dungeon 64",
-    "last_modified": 1797980913,
+    "last_modified": 1797994701,
     "price_change_number": 42355172
   },
   {
@@ -923360,7 +923366,7 @@
   {
     "appid": 4192680,
     "name": "7Trials",
-    "last_modified": 1797841698,
+    "last_modified": 1797994553,
     "price_change_number": 0
   },
   {
@@ -923816,7 +923822,7 @@
   {
     "appid": 4194770,
     "name": "Sisters of Solitude",
-    "last_modified": 1793990066,
+    "last_modified": 1797993265,
     "price_change_number": 0
   },
   {
@@ -934646,7 +934652,7 @@
   {
     "appid": 4241240,
     "name": "Springfield Hotel",
-    "last_modified": 1797646152,
+    "last_modified": 1797993951,
     "price_change_number": 0
   },
   {
@@ -937083,7 +937089,7 @@
     "appid": 4251520,
     "name": "Kickback Clash",
     "last_modified": 1770775880,
-    "price_change_number": 34672985
+    "price_change_number": 42579345
   },
   {
     "appid": 4251540,
@@ -939818,7 +939824,7 @@
   {
     "appid": 4262250,
     "name": "Zombie Rain: Skyscraper Security",
-    "last_modified": 1796789081,
+    "last_modified": 1797991651,
     "price_change_number": 0
   },
   {
@@ -942620,7 +942626,7 @@
   {
     "appid": 4274650,
     "name": "The Blind Fog",
-    "last_modified": 1797327699,
+    "last_modified": 1797989975,
     "price_change_number": 0
   },
   {
@@ -948218,7 +948224,7 @@
   {
     "appid": 4297460,
     "name": "Floating Tavern",
-    "last_modified": 1797722281,
+    "last_modified": 1797990703,
     "price_change_number": 0
   },
   {
@@ -949424,7 +949430,7 @@
   {
     "appid": 4301790,
     "name": "Soluna Explorers: Tether Curse of Slimus",
-    "last_modified": 1788895396,
+    "last_modified": 1797993941,
     "price_change_number": 42355172
   },
   {
@@ -949436,7 +949442,7 @@
   {
     "appid": 4301830,
     "name": "Paradoxical双界诗 Paradoxical Twin Worlds Saga",
-    "last_modified": 1778550824,
+    "last_modified": 1797992540,
     "price_change_number": 0
   },
   {
@@ -950786,7 +950792,7 @@
   {
     "appid": 4307060,
     "name": "重生之我在桌面修仙",
-    "last_modified": 1796813484,
+    "last_modified": 1797994372,
     "price_change_number": 33070923
   },
   {
@@ -952706,7 +952712,7 @@
   {
     "appid": 4314970,
     "name": "VANADEN",
-    "last_modified": 1795376222,
+    "last_modified": 1797990921,
     "price_change_number": 0
   },
   {
@@ -956906,7 +956912,7 @@
   {
     "appid": 4336520,
     "name": "AntiMatcher",
-    "last_modified": 1797704108,
+    "last_modified": 1797988609,
     "price_change_number": 0
   },
   {
@@ -957092,7 +957098,7 @@
   {
     "appid": 4337440,
     "name": "Memory of Memorie : A Chill Story",
-    "last_modified": 1794791226,
+    "last_modified": 1797988632,
     "price_change_number": 42355172
   },
   {
@@ -957332,7 +957338,7 @@
   {
     "appid": 4338710,
     "name": "Delivery Time",
-    "last_modified": 1795231192,
+    "last_modified": 1797989966,
     "price_change_number": 0
   },
   {
@@ -961077,7 +961083,7 @@
     "appid": 4357790,
     "name": "The Most Boring Game",
     "last_modified": 1771772078,
-    "price_change_number": 33816344
+    "price_change_number": 42577253
   },
   {
     "appid": 4358020,
@@ -968750,7 +968756,7 @@
   {
     "appid": 4394410,
     "name": "Inner Rooms",
-    "last_modified": 1797948789,
+    "last_modified": 1797987472,
     "price_change_number": 0
   },
   {
@@ -968888,7 +968894,7 @@
   {
     "appid": 4395300,
     "name": "Dancing Line",
-    "last_modified": 1797236077,
+    "last_modified": 1797988836,
     "price_change_number": 36260042
   },
   {
@@ -975440,7 +975446,7 @@
   {
     "appid": 4426570,
     "name": "Rong",
-    "last_modified": 1797974143,
+    "last_modified": 1797990999,
     "price_change_number": 0
   },
   {
@@ -984578,7 +984584,7 @@
   {
     "appid": 4467420,
     "name": "Navinosuke: The Yo-kai Buster",
-    "last_modified": 1797785173,
+    "last_modified": 1797986593,
     "price_change_number": 0
   },
   {
@@ -987242,7 +987248,7 @@
   {
     "appid": 4485200,
     "name": "Flattop Fury",
-    "last_modified": 1797961002,
+    "last_modified": 1797988364,
     "price_change_number": 0
   },
   {
@@ -988239,7 +988245,7 @@
     "appid": 4489660,
     "name": "Silicon Path",
     "last_modified": 1787984489,
-    "price_change_number": 39626153
+    "price_change_number": 42579225
   },
   {
     "appid": 4489700,
@@ -989115,6 +989121,12 @@
     "appid": 4496840,
     "name": "BLASTER MAYHEM",
     "last_modified": 1772863652,
+    "price_change_number": 0
+  },
+  {
+    "appid": 4497160,
+    "name": "Celestial Regime",
+    "last_modified": 1797992216,
     "price_change_number": 0
   },
   {
@@ -990956,7 +990968,7 @@
   {
     "appid": 4505770,
     "name": "Eldertone",
-    "last_modified": 1797902100,
+    "last_modified": 1797990074,
     "price_change_number": 0
   },
   {
@@ -991286,7 +991298,7 @@
   {
     "appid": 4507500,
     "name": "Socks Pair Up",
-    "last_modified": 1797942608,
+    "last_modified": 1797992276,
     "price_change_number": 42400815
   },
   {
@@ -991346,7 +991358,7 @@
   {
     "appid": 4507850,
     "name": "ShiroKuro",
-    "last_modified": 1787014850,
+    "last_modified": 1797987687,
     "price_change_number": 0
   },
   {
@@ -996801,7 +996813,7 @@
     "appid": 4531740,
     "name": "Solar Defiance",
     "last_modified": 1786836109,
-    "price_change_number": 37076437
+    "price_change_number": 42579560
   },
   {
     "appid": 4531750,
@@ -1001396,7 +1001408,7 @@
   {
     "appid": 4549300,
     "name": "My Dearest Direst Disaster",
-    "last_modified": 1788653167,
+    "last_modified": 1797990617,
     "price_change_number": 42355172
   },
   {
@@ -1004510,7 +1004522,7 @@
   {
     "appid": 4562860,
     "name": "Extracto Proviso",
-    "last_modified": 1796913539,
+    "last_modified": 1797992843,
     "price_change_number": 0
   },
   {
@@ -1004858,7 +1004870,7 @@
   {
     "appid": 4564390,
     "name": "Heroes of Ropascia",
-    "last_modified": 1797975829,
+    "last_modified": 1797987429,
     "price_change_number": 41988299
   },
   {
@@ -1010888,7 +1010900,7 @@
   {
     "appid": 4590840,
     "name": "Mine Wizard",
-    "last_modified": 1797954128,
+    "last_modified": 1797989830,
     "price_change_number": 0
   },
   {
@@ -1021652,7 +1021664,7 @@
   {
     "appid": 4637090,
     "name": "God of Stocks",
-    "last_modified": 1797833789,
+    "last_modified": 1797987017,
     "price_change_number": 0
   },
   {
@@ -1026998,7 +1027010,7 @@
   {
     "appid": 4662920,
     "name": "Goblins With Guns",
-    "last_modified": 1797981953,
+    "last_modified": 1797986369,
     "price_change_number": 0
   },
   {
@@ -1028636,7 +1028648,7 @@
   {
     "appid": 4670160,
     "name": "Ember Folks",
-    "last_modified": 1797974575,
+    "last_modified": 1797985810,
     "price_change_number": 0
   },
   {
@@ -1029434,8 +1029446,8 @@
   {
     "appid": 4673960,
     "name": "Grim Dice",
-    "last_modified": 1797864381,
-    "price_change_number": 0
+    "last_modified": 1797986991,
+    "price_change_number": 42576231
   },
   {
     "appid": 4673970,
@@ -1030004,7 +1030016,7 @@
   {
     "appid": 4676860,
     "name": "Maelor The Robot: Going Rogue",
-    "last_modified": 1796295360,
+    "last_modified": 1797989835,
     "price_change_number": 0
   },
   {
@@ -1032530,7 +1032542,7 @@
   {
     "appid": 4690760,
     "name": "Submission Saga: The Jiu Jitsu RPG",
-    "last_modified": 1797984441,
+    "last_modified": 1797985908,
     "price_change_number": 39003564
   },
   {
@@ -1033628,7 +1033640,7 @@
   {
     "appid": 4696270,
     "name": "HITLER Fart HENTAI Lust",
-    "last_modified": 1786089172,
+    "last_modified": 1797989030,
     "price_change_number": 42355172
   },
   {
@@ -1033755,7 +1033767,7 @@
     "appid": 4696820,
     "name": "GeneBloom",
     "last_modified": 1787942407,
-    "price_change_number": 41793257
+    "price_change_number": 42578505
   },
   {
     "appid": 4696850,
@@ -1036328,7 +1036340,7 @@
   {
     "appid": 4707280,
     "name": "Kill Comedy",
-    "last_modified": 1797983609,
+    "last_modified": 1797993830,
     "price_change_number": 0
   },
   {
@@ -1037144,7 +1037156,7 @@
   {
     "appid": 4710480,
     "name": "Liquid Swarm",
-    "last_modified": 1797985692,
+    "last_modified": 1797986041,
     "price_change_number": 0
   },
   {
@@ -1040000,7 +1040012,7 @@
   {
     "appid": 4726670,
     "name": "Direlands: Extraction",
-    "last_modified": 1797254087,
+    "last_modified": 1797991445,
     "price_change_number": 42355172
   },
   {
@@ -1044320,7 +1044332,7 @@
   {
     "appid": 4746480,
     "name": "ПВЗ Бездна",
-    "last_modified": 1797985356,
+    "last_modified": 1797986499,
     "price_change_number": 0
   },
   {
@@ -1044338,7 +1044350,7 @@
   {
     "appid": 4746550,
     "name": "Let Rat Be",
-    "last_modified": 1781672429,
+    "last_modified": 1797989087,
     "price_change_number": 0
   },
   {
@@ -1044878,7 +1044890,7 @@
   {
     "appid": 4749020,
     "name": "Slimecity",
-    "last_modified": 1797328568,
+    "last_modified": 1797991531,
     "price_change_number": 42355172
   },
   {
@@ -1046600,7 +1046612,7 @@
   {
     "appid": 4757940,
     "name": "Gridiron Football GM",
-    "last_modified": 1797515932,
+    "last_modified": 1797994504,
     "price_change_number": 0
   },
   {
@@ -1052150,7 +1052162,7 @@
   {
     "appid": 4785210,
     "name": "C.C.C.: Contract Cleaning",
-    "last_modified": 1797932039,
+    "last_modified": 1797986776,
     "price_change_number": 0
   },
   {
@@ -1052180,7 +1052192,7 @@
   {
     "appid": 4785420,
     "name": "星神话物语",
-    "last_modified": 1797480952,
+    "last_modified": 1797994537,
     "price_change_number": 0
   },
   {
@@ -1061762,7 +1061774,7 @@
   {
     "appid": 4831650,
     "name": "Subterfuge",
-    "last_modified": 1797455794,
+    "last_modified": 1797989671,
     "price_change_number": 40889719
   },
   {
@@ -1062890,7 +1062902,7 @@
   {
     "appid": 4836420,
     "name": "Martial Soul Arena",
-    "last_modified": 1797936393,
+    "last_modified": 1797990643,
     "price_change_number": 0
   },
   {
@@ -1065122,7 +1065134,7 @@
   {
     "appid": 4846310,
     "name": "Corner Dungeon",
-    "last_modified": 1797473139,
+    "last_modified": 1797992692,
     "price_change_number": 40228178
   },
   {
@@ -1070528,7 +1070540,7 @@
   {
     "appid": 4871170,
     "name": "Journey to Osiris",
-    "last_modified": 1797033600,
+    "last_modified": 1797990816,
     "price_change_number": 0
   },
   {
@@ -1073462,7 +1073474,7 @@
   {
     "appid": 4884380,
     "name": "The Goblins Tavern",
-    "last_modified": 1796953068,
+    "last_modified": 1797991670,
     "price_change_number": 42355172
   },
   {
@@ -1075748,7 +1075760,7 @@
   {
     "appid": 4894230,
     "name": "My Master's Unknown Secret Affairs",
-    "last_modified": 1797844634,
+    "last_modified": 1797990248,
     "price_change_number": 0
   },
   {
@@ -1077398,7 +1077410,7 @@
   {
     "appid": 4900680,
     "name": "CubeRPG",
-    "last_modified": 1797450755,
+    "last_modified": 1797986102,
     "price_change_number": 0
   },
   {
@@ -1083062,7 +1083074,7 @@
   {
     "appid": 4924000,
     "name": "SpudFall",
-    "last_modified": 1797418175,
+    "last_modified": 1797991676,
     "price_change_number": 42355172
   },
   {
@@ -1084004,7 +1084016,7 @@
   {
     "appid": 4927840,
     "name": "B.O.D.E. (Beast Of Despair Exiled)",
-    "last_modified": 1796081463,
+    "last_modified": 1797993989,
     "price_change_number": 0
   },
   {
@@ -1084430,7 +1084442,7 @@
   {
     "appid": 4929720,
     "name": "Ryumiluche",
-    "last_modified": 1796418404,
+    "last_modified": 1797993799,
     "price_change_number": 0
   },
   {
@@ -1085204,7 +1085216,7 @@
   {
     "appid": 4932740,
     "name": "Internally Bound Machine",
-    "last_modified": 1796256483,
+    "last_modified": 1797987135,
     "price_change_number": 0
   },
   {
@@ -1085864,7 +1085876,7 @@
   {
     "appid": 4935500,
     "name": "The Handyman Who NAILED HER 🔨🔞",
-    "last_modified": 1797982611,
+    "last_modified": 1797991286,
     "price_change_number": 0
   },
   {
@@ -1087058,7 +1087070,7 @@
   {
     "appid": 4940080,
     "name": "Desktop Truck Simulator",
-    "last_modified": 1797642973,
+    "last_modified": 1797994475,
     "price_change_number": 0
   },
   {
@@ -1090718,7 +1090730,7 @@
   {
     "appid": 4954690,
     "name": "Marginalia",
-    "last_modified": 1797151425,
+    "last_modified": 1797993696,
     "price_change_number": 0
   },
   {
@@ -1091180,7 +1091192,7 @@
   {
     "appid": 4956700,
     "name": "My Daughter Remilia",
-    "last_modified": 1797709798,
+    "last_modified": 1797993698,
     "price_change_number": 0
   },
   {
@@ -1094886,6 +1094898,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 4971610,
+    "name": "Isekai Rondo Otogi",
+    "last_modified": 1797989908,
+    "price_change_number": 0
+  },
+  {
     "appid": 4971630,
     "name": "Autodelve",
     "last_modified": 1788971908,
@@ -1096658,7 +1096676,7 @@
   {
     "appid": 4980270,
     "name": "Password Not Valid",
-    "last_modified": 1797642471,
+    "last_modified": 1797994590,
     "price_change_number": 0
   },
   {
@@ -1097768,7 +1097786,7 @@
   {
     "appid": 4984730,
     "name": "Shadow Runner",
-    "last_modified": 1786552462,
+    "last_modified": 1797987122,
     "price_change_number": 42355172
   },
   {
@@ -1098644,7 +1098662,7 @@
   {
     "appid": 4988230,
     "name": "WWII Commanders",
-    "last_modified": 1797979348,
+    "last_modified": 1797992372,
     "price_change_number": 42128672
   },
   {
@@ -1098686,7 +1098704,7 @@
   {
     "appid": 4988360,
     "name": "Guardian Above the Domes",
-    "last_modified": 1797535435,
+    "last_modified": 1797992497,
     "price_change_number": 0
   },
   {
@@ -1098794,7 +1098812,7 @@
   {
     "appid": 4988900,
     "name": "Red Horizon",
-    "last_modified": 1790330219,
+    "last_modified": 1797991127,
     "price_change_number": 39191873
   },
   {
@@ -1100708,13 +1100726,13 @@
   {
     "appid": 4997030,
     "name": "Exhibitionist Challenge Yumi-chan",
-    "last_modified": 1797913036,
+    "last_modified": 1797990770,
     "price_change_number": 0
   },
   {
     "appid": 4997040,
     "name": "flowersfall",
-    "last_modified": 1797908979,
+    "last_modified": 1797991868,
     "price_change_number": 0
   },
   {
@@ -1102868,7 +1102886,7 @@
   {
     "appid": 5007200,
     "name": "Scoped Assassin",
-    "last_modified": 1796953859,
+    "last_modified": 1797991242,
     "price_change_number": 0
   },
   {
@@ -1103300,7 +1103318,7 @@
   {
     "appid": 5008930,
     "name": "Netherhunt",
-    "last_modified": 1797191093,
+    "last_modified": 1797988208,
     "price_change_number": 42355172
   },
   {
@@ -1104398,7 +1104416,7 @@
   {
     "appid": 5013940,
     "name": "Color Factory",
-    "last_modified": 1796968654,
+    "last_modified": 1797991343,
     "price_change_number": 0
   },
   {
@@ -1108484,7 +1108502,7 @@
   {
     "appid": 5032120,
     "name": "KidYouNot!",
-    "last_modified": 1797913083,
+    "last_modified": 1797994534,
     "price_change_number": 0
   },
   {
@@ -1111184,7 +1111202,7 @@
   {
     "appid": 5043180,
     "name": "CoasterWorks",
-    "last_modified": 1797549901,
+    "last_modified": 1797992598,
     "price_change_number": 40302942
   },
   {
@@ -1115996,7 +1116014,7 @@
   {
     "appid": 5062970,
     "name": "Incremental Pachinko Heaven",
-    "last_modified": 1797417807,
+    "last_modified": 1797994099,
     "price_change_number": 41980572
   },
   {
@@ -1116320,7 +1116338,7 @@
   {
     "appid": 5064330,
     "name": "Keyb Out",
-    "last_modified": 1796973416,
+    "last_modified": 1797991644,
     "price_change_number": 0
   },
   {
@@ -1118390,7 +1118408,7 @@
   {
     "appid": 5073410,
     "name": "Crypt Runner",
-    "last_modified": 1797983717,
+    "last_modified": 1797989871,
     "price_change_number": 0
   },
   {
@@ -1121486,7 +1121504,7 @@
   {
     "appid": 5086980,
     "name": "Rich PaPa",
-    "last_modified": 1797431687,
+    "last_modified": 1797988132,
     "price_change_number": 41980545
   },
   {
@@ -1124474,7 +1124492,7 @@
   {
     "appid": 5099520,
     "name": "TASK BAR & DRAGONS",
-    "last_modified": 1797985128,
+    "last_modified": 1797993830,
     "price_change_number": 40863375
   },
   {
@@ -1133102,7 +1133120,7 @@
   {
     "appid": 5137340,
     "name": "Stop Reading the Cards",
-    "last_modified": 1797324898,
+    "last_modified": 1797993672,
     "price_change_number": 0
   },
   {
@@ -1133984,7 +1134002,7 @@
   {
     "appid": 5142490,
     "name": "Delvers' Guild",
-    "last_modified": 1791880069,
+    "last_modified": 1797986795,
     "price_change_number": 0
   },
   {
@@ -1134014,7 +1134032,7 @@
   {
     "appid": 5142580,
     "name": "Super Brik Brik",
-    "last_modified": 1797933639,
+    "last_modified": 1797990021,
     "price_change_number": 38836793
   },
   {
@@ -1134116,7 +1134134,7 @@
   {
     "appid": 5142910,
     "name": "ORTHEVYR",
-    "last_modified": 1797942015,
+    "last_modified": 1797992516,
     "price_change_number": 0
   },
   {
@@ -1143602,7 +1143620,7 @@
   {
     "appid": 5187040,
     "name": "Ante Inferno",
-    "last_modified": 1788727514,
+    "last_modified": 1797994306,
     "price_change_number": 0
   },
   {
@@ -1148708,7 +1148726,7 @@
   {
     "appid": 5212010,
     "name": "DEPRECATED",
-    "last_modified": 1795733685,
+    "last_modified": 1797988171,
     "price_change_number": 0
   },
   {
@@ -1148828,8 +1148846,8 @@
   {
     "appid": 5212790,
     "name": "BATTLE SHRIMP",
-    "last_modified": 1797470085,
-    "price_change_number": 0
+    "last_modified": 1797992771,
+    "price_change_number": 42578891
   },
   {
     "appid": 5212800,
@@ -1149398,7 +1149416,7 @@
   {
     "appid": 5215890,
     "name": "Run Man: Wash the Dish",
-    "last_modified": 1797728056,
+    "last_modified": 1797986437,
     "price_change_number": 42429664
   },
   {
@@ -1151582,7 +1151600,7 @@
   {
     "appid": 5226420,
     "name": "Wanna Roll?",
-    "last_modified": 1792087160,
+    "last_modified": 1797992442,
     "price_change_number": 0
   },
   {
@@ -1153160,7 +1153178,7 @@
   {
     "appid": 5234170,
     "name": "灵兽问道-MythicalBeast",
-    "last_modified": 1797858705,
+    "last_modified": 1797988413,
     "price_change_number": 42355172
   },
   {
@@ -1155818,7 +1155836,7 @@
   {
     "appid": 5247730,
     "name": "怪力乱战",
-    "last_modified": 1797948568,
+    "last_modified": 1797989113,
     "price_change_number": 0
   },
   {
@@ -1158380,7 +1158398,7 @@
   {
     "appid": 5261080,
     "name": "Desktop Sisypuss",
-    "last_modified": 1797491118,
+    "last_modified": 1797994130,
     "price_change_number": 0
   },
   {
@@ -1159604,7 +1159622,7 @@
   {
     "appid": 5267690,
     "name": "Accompanied",
-    "last_modified": 1792016303,
+    "last_modified": 1797991578,
     "price_change_number": 0
   },
   {
@@ -1159712,7 +1159730,7 @@
   {
     "appid": 5268340,
     "name": "ECC: REDLINE",
-    "last_modified": 1796366405,
+    "last_modified": 1797991305,
     "price_change_number": 38848125
   },
   {
@@ -1162874,7 +1162892,7 @@
   {
     "appid": 5285080,
     "name": "Stick Life: The Daily Grind",
-    "last_modified": 1797679184,
+    "last_modified": 1797992496,
     "price_change_number": 42355172
   },
   {
@@ -1165490,7 +1165508,7 @@
   {
     "appid": 5298190,
     "name": "Frontier Skies",
-    "last_modified": 1797903706,
+    "last_modified": 1797991273,
     "price_change_number": 42362958
   },
   {
@@ -1165736,7 +1165754,7 @@
   {
     "appid": 5299260,
     "name": "True Crime Archive: Detective Tidy Up",
-    "last_modified": 1797965068,
+    "last_modified": 1797992737,
     "price_change_number": 0
   },
   {
@@ -1168928,7 +1168946,7 @@
   {
     "appid": 5317130,
     "name": "Panic at the Pole",
-    "last_modified": 1797520703,
+    "last_modified": 1797992934,
     "price_change_number": 42563069
   },
   {
@@ -1171568,7 +1171586,7 @@
   {
     "appid": 5330530,
     "name": "CRUSH LOAD",
-    "last_modified": 1797985658,
+    "last_modified": 1797989745,
     "price_change_number": 42553027
   },
   {
@@ -1172990,7 +1173008,7 @@
   {
     "appid": 5337420,
     "name": "Hardpack Rally",
-    "last_modified": 1797582383,
+    "last_modified": 1797990128,
     "price_change_number": 42382942
   },
   {
@@ -1173038,7 +1173056,7 @@
   {
     "appid": 5337690,
     "name": "Tiny Airline",
-    "last_modified": 1797447018,
+    "last_modified": 1797990044,
     "price_change_number": 42306526
   },
   {
@@ -1173320,7 +1173338,7 @@
   {
     "appid": 5339000,
     "name": "Misty and the Last Breeze",
-    "last_modified": 1797639366,
+    "last_modified": 1797988829,
     "price_change_number": 0
   },
   {
@@ -1174490,7 +1174508,7 @@
   {
     "appid": 5345530,
     "name": "DEADLY, ROUND",
-    "last_modified": 1797942258,
+    "last_modified": 1797991257,
     "price_change_number": 0
   },
   {
@@ -1174856,7 +1174874,7 @@
   {
     "appid": 5347180,
     "name": "Vibe Together",
-    "last_modified": 1795101845,
+    "last_modified": 1797991503,
     "price_change_number": 0
   },
   {
@@ -1180106,7 +1180124,7 @@
   {
     "appid": 5373050,
     "name": "Atomic Playground",
-    "last_modified": 1797791945,
+    "last_modified": 1797994373,
     "price_change_number": 42355172
   },
   {
@@ -1180910,7 +1180928,7 @@
   {
     "appid": 5377190,
     "name": "Halloweenies Candy Run",
-    "last_modified": 1797975555,
+    "last_modified": 1797990132,
     "price_change_number": 40390852
   },
   {
@@ -1181354,7 +1181372,7 @@
   {
     "appid": 5379330,
     "name": "Hazzard Hearth",
-    "last_modified": 1797300061,
+    "last_modified": 1797992060,
     "price_change_number": 42355172
   },
   {
@@ -1181745,7 +1181763,7 @@
     "appid": 5380900,
     "name": "Robbing Hamster",
     "last_modified": 1797371354,
-    "price_change_number": 41675237
+    "price_change_number": 0
   },
   {
     "appid": 5380920,
@@ -1182416,7 +1182434,7 @@
   {
     "appid": 5383820,
     "name": "PDR Simulator: Paintless Dent Repair",
-    "last_modified": 1794683589,
+    "last_modified": 1797988318,
     "price_change_number": 42355172
   },
   {
@@ -1182524,7 +1182542,7 @@
   {
     "appid": 5384270,
     "name": "ApexIQ Replay Studio",
-    "last_modified": 1797566423,
+    "last_modified": 1797994392,
     "price_change_number": 0
   },
   {
@@ -1182578,7 +1182596,7 @@
   {
     "appid": 5384470,
     "name": "Pewmageddon",
-    "last_modified": 1797985253,
+    "last_modified": 1797988627,
     "price_change_number": 41281510
   },
   {
@@ -1183850,7 +1183868,7 @@
   {
     "appid": 5390490,
     "name": "ColdCall: Telesales Sim",
-    "last_modified": 1797214646,
+    "last_modified": 1797992445,
     "price_change_number": 0
   },
   {
@@ -1184024,7 +1184042,7 @@
   {
     "appid": 5391350,
     "name": "NO EXIT",
-    "last_modified": 1796909590,
+    "last_modified": 1797994507,
     "price_change_number": 0
   },
   {
@@ -1184582,7 +1184600,7 @@
   {
     "appid": 5393900,
     "name": "Frantic Far West",
-    "last_modified": 1793981111,
+    "last_modified": 1797986296,
     "price_change_number": 42388041
   },
   {
@@ -1184846,7 +1184864,7 @@
   {
     "appid": 5395130,
     "name": "Chronos Private Academy",
-    "last_modified": 1797934567,
+    "last_modified": 1797990566,
     "price_change_number": 41825094
   },
   {
@@ -1185218,7 +1185236,7 @@
   {
     "appid": 5396770,
     "name": "斗匣(Pocket Battler)",
-    "last_modified": 1797592662,
+    "last_modified": 1797993489,
     "price_change_number": 0
   },
   {
@@ -1186166,7 +1186184,7 @@
   {
     "appid": 5401810,
     "name": "A Wasteland Full of Cats",
-    "last_modified": 1796834718,
+    "last_modified": 1797988804,
     "price_change_number": 42020663
   },
   {
@@ -1186490,7 +1186508,7 @@
   {
     "appid": 5403590,
     "name": "Mix & Slice: ASMR Simulator",
-    "last_modified": 1794319528,
+    "last_modified": 1797988236,
     "price_change_number": 42355172
   },
   {
@@ -1187972,7 +1187990,7 @@
   {
     "appid": 5411000,
     "name": "DRAW BASH",
-    "last_modified": 1797480913,
+    "last_modified": 1797989515,
     "price_change_number": 0
   },
   {
@@ -1188884,7 +1188902,7 @@
   {
     "appid": 5415540,
     "name": "MESHFALL",
-    "last_modified": 1797518104,
+    "last_modified": 1797987140,
     "price_change_number": 42355172
   },
   {
@@ -1189022,7 +1189040,7 @@
   {
     "appid": 5416370,
     "name": "Dank Nooner",
-    "last_modified": 1797821895,
+    "last_modified": 1797993717,
     "price_change_number": 39724314
   },
   {
@@ -1190822,7 +1190840,7 @@
   {
     "appid": 5424520,
     "name": "MMA Fictional World Simulator",
-    "last_modified": 1797864483,
+    "last_modified": 1797994318,
     "price_change_number": 0
   },
   {
@@ -1191206,7 +1191224,7 @@
   {
     "appid": 5426090,
     "name": "MazeMaker",
-    "last_modified": 1797870071,
+    "last_modified": 1797994645,
     "price_change_number": 0
   },
   {
@@ -1192364,7 +1192382,7 @@
   {
     "appid": 5431370,
     "name": "CATINZACO",
-    "last_modified": 1797200924,
+    "last_modified": 1797987149,
     "price_change_number": 0
   },
   {
@@ -1192442,7 +1192460,7 @@
   {
     "appid": 5431740,
     "name": "The Last Interview: Into the Furnace",
-    "last_modified": 1793623218,
+    "last_modified": 1797992362,
     "price_change_number": 0
   },
   {
@@ -1193420,7 +1193438,7 @@
   {
     "appid": 5436210,
     "name": "Rehab Roulette",
-    "last_modified": 1796940586,
+    "last_modified": 1797990906,
     "price_change_number": 0
   },
   {
@@ -1195322,7 +1195340,7 @@
   {
     "appid": 5445610,
     "name": "PROTECT MIEKO",
-    "last_modified": 1797949007,
+    "last_modified": 1797991264,
     "price_change_number": 0
   },
   {
@@ -1196636,7 +1196654,7 @@
   {
     "appid": 5451270,
     "name": "WHERE IZ IT?!",
-    "last_modified": 1797985233,
+    "last_modified": 1797990113,
     "price_change_number": 0
   },
   {
@@ -1198791,7 +1198809,7 @@
     "appid": 5461870,
     "name": "Synthetic Quorum",
     "last_modified": 1796859738,
-    "price_change_number": 42355172
+    "price_change_number": 42575798
   },
   {
     "appid": 5461880,
@@ -1199072,7 +1199090,7 @@
   {
     "appid": 5462920,
     "name": "歌劇裁判 ～Verdict by Midnight～",
-    "last_modified": 1797910609,
+    "last_modified": 1797994137,
     "price_change_number": 0
   },
   {
@@ -1199606,7 +1199624,7 @@
   {
     "appid": 5465510,
     "name": "Pivotal",
-    "last_modified": 1796401151,
+    "last_modified": 1797988520,
     "price_change_number": 0
   },
   {
@@ -1199846,7 +1199864,7 @@
   {
     "appid": 5466610,
     "name": "OpenWar RTS",
-    "last_modified": 1797945605,
+    "last_modified": 1797992988,
     "price_change_number": 0
   },
   {
@@ -1200740,7 +1200758,7 @@
   {
     "appid": 5471150,
     "name": "Useless Spider Idle Simulator",
-    "last_modified": 1797356122,
+    "last_modified": 1797989706,
     "price_change_number": 0
   },
   {
@@ -1201688,7 +1201706,7 @@
   {
     "appid": 5475540,
     "name": "Feast of the Fallen",
-    "last_modified": 1797813888,
+    "last_modified": 1797992815,
     "price_change_number": 0
   },
   {
@@ -1207898,7 +1207916,7 @@
   {
     "appid": 5507210,
     "name": "Only Squat!",
-    "last_modified": 1797582017,
+    "last_modified": 1797987558,
     "price_change_number": 0
   },
   {
@@ -1208006,7 +1208024,7 @@
   {
     "appid": 5507760,
     "name": "Tonari Days: Your Desktop Companion",
-    "last_modified": 1797529469,
+    "last_modified": 1797993053,
     "price_change_number": 42211301
   },
   {
@@ -1209008,7 +1209026,7 @@
   {
     "appid": 5513360,
     "name": "Day 5",
-    "last_modified": 1797952821,
+    "last_modified": 1797988241,
     "price_change_number": 0
   },
   {
@@ -1209627,6 +1209645,12 @@
     "appid": 5516000,
     "name": "The King's Clerk",
     "last_modified": 1797773708,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5516010,
+    "name": "Poolbound",
+    "last_modified": 1797993417,
     "price_change_number": 0
   },
   {
@@ -1210322,7 +1210346,7 @@
   {
     "appid": 5519820,
     "name": "BUBBA PEG SURVIVORS",
-    "last_modified": 1797985329,
+    "last_modified": 1797994104,
     "price_change_number": 0
   },
   {
@@ -1210472,7 +1210496,7 @@
   {
     "appid": 5520590,
     "name": "K-Mighty: Korean Trick-Taking Game",
-    "last_modified": 1797829961,
+    "last_modified": 1797989871,
     "price_change_number": 0
   },
   {
@@ -1211474,7 +1211498,7 @@
   {
     "appid": 5526120,
     "name": "HOLD THE DOCK",
-    "last_modified": 1797377063,
+    "last_modified": 1797986378,
     "price_change_number": 0
   },
   {
@@ -1213646,7 +1213670,7 @@
   {
     "appid": 5536530,
     "name": "NENDO BATTLE",
-    "last_modified": 1797690215,
+    "last_modified": 1797989388,
     "price_change_number": 0
   },
   {
@@ -1213772,7 +1213796,7 @@
   {
     "appid": 5537230,
     "name": "Orbitown",
-    "last_modified": 1797749629,
+    "last_modified": 1797994372,
     "price_change_number": 0
   },
   {
@@ -1213802,7 +1213826,7 @@
   {
     "appid": 5537380,
     "name": "Lab Trials",
-    "last_modified": 1797975938,
+    "last_modified": 1797991263,
     "price_change_number": 0
   },
   {
@@ -1214300,7 +1214324,7 @@
   {
     "appid": 5539850,
     "name": "Road To Zero",
-    "last_modified": 1797815441,
+    "last_modified": 1797987240,
     "price_change_number": 0
   },
   {
@@ -1214642,7 +1214666,7 @@
   {
     "appid": 5541550,
     "name": "Touhou Reiyuki ~ The Missing Donation Box",
-    "last_modified": 1797858233,
+    "last_modified": 1797988061,
     "price_change_number": 0
   },
   {
@@ -1215494,7 +1215518,7 @@
   {
     "appid": 5545230,
     "name": "SaltCrown",
-    "last_modified": 1796325629,
+    "last_modified": 1797992091,
     "price_change_number": 0
   },
   {
@@ -1215758,7 +1215782,7 @@
   {
     "appid": 5546380,
     "name": "Marble Scramble ~Alien Crossing",
-    "last_modified": 1797566807,
+    "last_modified": 1797987611,
     "price_change_number": 0
   },
   {
@@ -1215908,7 +1215932,7 @@
   {
     "appid": 5547240,
     "name": "Kill A Million Zombies",
-    "last_modified": 1797579770,
+    "last_modified": 1797990293,
     "price_change_number": 0
   },
   {
@@ -1216574,7 +1216598,7 @@
   {
     "appid": 5550690,
     "name": "Missile Defense Command",
-    "last_modified": 1797800921,
+    "last_modified": 1797993081,
     "price_change_number": 0
   },
   {
@@ -1218668,7 +1218692,7 @@
   {
     "appid": 5562220,
     "name": "Analog Bench",
-    "last_modified": 1797891059,
+    "last_modified": 1797986834,
     "price_change_number": 41840602
   },
   {
@@ -1220162,7 +1220186,7 @@
   {
     "appid": 5570630,
     "name": "TRADOTTA",
-    "last_modified": 1797471825,
+    "last_modified": 1797989647,
     "price_change_number": 0
   },
   {
@@ -1220360,7 +1220384,7 @@
   {
     "appid": 5571850,
     "name": "Civic Ledger",
-    "last_modified": 1796941126,
+    "last_modified": 1797990592,
     "price_change_number": 0
   },
   {
@@ -1222724,7 +1222748,7 @@
   {
     "appid": 5582610,
     "name": "House of Debt",
-    "last_modified": 1797872488,
+    "last_modified": 1797989678,
     "price_change_number": 0
   },
   {
@@ -1223450,7 +1223474,7 @@
   {
     "appid": 5586080,
     "name": "DSP Bench",
-    "last_modified": 1797070062,
+    "last_modified": 1797986855,
     "price_change_number": 42141460
   },
   {
@@ -1223523,6 +1223547,12 @@
     "appid": 5586390,
     "name": "Can We Cook?",
     "last_modified": 1797850242,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5586400,
+    "name": "DURNGEON: The Die Is Cast",
+    "last_modified": 1797993695,
     "price_change_number": 0
   },
   {
@@ -1224884,7 +1224914,7 @@
   {
     "appid": 5594230,
     "name": "80亿个愿望",
-    "last_modified": 1796027637,
+    "last_modified": 1797994261,
     "price_change_number": 0
   },
   {
@@ -1225329,6 +1225359,12 @@
     "appid": 5596320,
     "name": "Till the Field",
     "last_modified": 1797750490,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5596340,
+    "name": "邪神今天也在挂机",
+    "last_modified": 1797988825,
     "price_change_number": 0
   },
   {
@@ -1226030,7 +1226066,7 @@
   {
     "appid": 5601340,
     "name": "恩波聆曲 Feelings of enbo melodies",
-    "last_modified": 1797929917,
+    "last_modified": 1797987519,
     "price_change_number": 0
   },
   {
@@ -1226612,7 +1226648,7 @@
   {
     "appid": 5604410,
     "name": "No Soul Is Clean",
-    "last_modified": 1794855848,
+    "last_modified": 1797989675,
     "price_change_number": 0
   },
   {
@@ -1226780,7 +1226816,7 @@
   {
     "appid": 5605220,
     "name": "The Tourney Road",
-    "last_modified": 1797888450,
+    "last_modified": 1797988245,
     "price_change_number": 0
   },
   {
@@ -1228082,7 +1228118,7 @@
   {
     "appid": 5612020,
     "name": "Of Mountains and Beasts",
-    "last_modified": 1796433192,
+    "last_modified": 1797987516,
     "price_change_number": 0
   },
   {
@@ -1228364,7 +1228400,7 @@
   {
     "appid": 5614180,
     "name": "残卷",
-    "last_modified": 1797792311,
+    "last_modified": 1797993582,
     "price_change_number": 0
   },
   {
@@ -1228982,7 +1229018,7 @@
   {
     "appid": 5617580,
     "name": "Break Reality",
-    "last_modified": 1797880632,
+    "last_modified": 1797988999,
     "price_change_number": 0
   },
   {
@@ -1229630,7 +1229666,7 @@
   {
     "appid": 5621170,
     "name": "Eau de Tycoon",
-    "last_modified": 1797787323,
+    "last_modified": 1797987906,
     "price_change_number": 0
   },
   {
@@ -1229966,7 +1230002,7 @@
   {
     "appid": 5623240,
     "name": "Pinball Boss Quest",
-    "last_modified": 1797981858,
+    "last_modified": 1797992798,
     "price_change_number": 0
   },
   {
@@ -1230182,7 +1230218,7 @@
   {
     "appid": 5623910,
     "name": "DEFEND EUROPA",
-    "last_modified": 1797984983,
+    "last_modified": 1797986256,
     "price_change_number": 0
   },
   {
@@ -1230762,6 +1230798,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5626070,
+    "name": "ROFL",
+    "last_modified": 1797994445,
+    "price_change_number": 0
+  },
+  {
     "appid": 5626080,
     "name": "Bimaadizi",
     "last_modified": 1797342788,
@@ -1231112,7 +1231154,7 @@
   {
     "appid": 5627960,
     "name": "Next Big Thing",
-    "last_modified": 1796222382,
+    "last_modified": 1797994423,
     "price_change_number": 0
   },
   {
@@ -1231142,7 +1231184,7 @@
   {
     "appid": 5628090,
     "name": "Symbiont Sprint",
-    "last_modified": 1797931936,
+    "last_modified": 1797993309,
     "price_change_number": 0
   },
   {
@@ -1231694,7 +1231736,7 @@
   {
     "appid": 5630940,
     "name": "Ashvault",
-    "last_modified": 1797002190,
+    "last_modified": 1797992967,
     "price_change_number": 0
   },
   {
@@ -1232096,7 +1232138,7 @@
   {
     "appid": 5633100,
     "name": "Homicidy",
-    "last_modified": 1797893931,
+    "last_modified": 1797991035,
     "price_change_number": 40991071
   },
   {
@@ -1232144,7 +1232186,7 @@
   {
     "appid": 5633260,
     "name": "Solitaire After Dark",
-    "last_modified": 1797957214,
+    "last_modified": 1797993769,
     "price_change_number": 40991183
   },
   {
@@ -1232948,7 +1232990,7 @@
   {
     "appid": 5637120,
     "name": "Hidden Velvet",
-    "last_modified": 1797300854,
+    "last_modified": 1797989199,
     "price_change_number": 0
   },
   {
@@ -1233152,7 +1233194,7 @@
   {
     "appid": 5638000,
     "name": "Kartastrophe",
-    "last_modified": 1797958703,
+    "last_modified": 1797990153,
     "price_change_number": 41009031
   },
   {
@@ -1233692,8 +1233734,8 @@
   {
     "appid": 5640440,
     "name": "Demon Purge",
-    "last_modified": 1796479672,
-    "price_change_number": 0
+    "last_modified": 1797989832,
+    "price_change_number": 42577506
   },
   {
     "appid": 5640500,
@@ -1233746,7 +1233788,7 @@
   {
     "appid": 5640860,
     "name": "Epeiros: A Time For War",
-    "last_modified": 1797738129,
+    "last_modified": 1797992086,
     "price_change_number": 42519503
   },
   {
@@ -1233888,6 +1233930,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5641470,
+    "name": "Artsy_2000",
+    "last_modified": 1797994702,
+    "price_change_number": 41722785
+  },
+  {
     "appid": 5641480,
     "name": "Total Biology",
     "last_modified": 1795718106,
@@ -1233908,7 +1233956,7 @@
   {
     "appid": 5641570,
     "name": "Mad Orbs",
-    "last_modified": 1797893844,
+    "last_modified": 1797991713,
     "price_change_number": 0
   },
   {
@@ -1233920,7 +1233968,7 @@
   {
     "appid": 5641640,
     "name": "Void Recall",
-    "last_modified": 1797629589,
+    "last_modified": 1797993670,
     "price_change_number": 0
   },
   {
@@ -1233932,7 +1233980,7 @@
   {
     "appid": 5641660,
     "name": "Digging Deeper Digger",
-    "last_modified": 1797327906,
+    "last_modified": 1797990462,
     "price_change_number": 42037457
   },
   {
@@ -1234430,7 +1234478,7 @@
   {
     "appid": 5644240,
     "name": "Dinosaur Rangers",
-    "last_modified": 1797761214,
+    "last_modified": 1797992916,
     "price_change_number": 0
   },
   {
@@ -1235456,7 +1235504,7 @@
   {
     "appid": 5649750,
     "name": "Necropolis",
-    "last_modified": 1797426681,
+    "last_modified": 1797987862,
     "price_change_number": 41183539
   },
   {
@@ -1236650,7 +1236698,7 @@
   {
     "appid": 5655840,
     "name": "Chicken Problem",
-    "last_modified": 1797970870,
+    "last_modified": 1797992565,
     "price_change_number": 0
   },
   {
@@ -1236818,7 +1236866,7 @@
   {
     "appid": 5656470,
     "name": "Orders Under Fire: WWII",
-    "last_modified": 1797709928,
+    "last_modified": 1797990821,
     "price_change_number": 0
   },
   {
@@ -1237182,6 +1237230,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5658140,
+    "name": "天命种田：从被996公司裁员后开始",
+    "last_modified": 1797992873,
+    "price_change_number": 0
+  },
+  {
     "appid": 5658200,
     "name": "Flood And Float",
     "last_modified": 1796476731,
@@ -1237358,7 +1237412,7 @@
   {
     "appid": 5659290,
     "name": "Not Covered",
-    "last_modified": 1797568195,
+    "last_modified": 1797990380,
     "price_change_number": 0
   },
   {
@@ -1238564,7 +1238618,7 @@
   {
     "appid": 5664590,
     "name": "CURSED ARSENAL",
-    "last_modified": 1796708639,
+    "last_modified": 1797987620,
     "price_change_number": 0
   },
   {
@@ -1238744,7 +1238798,7 @@
   {
     "appid": 5665460,
     "name": "Destroy The Datacenter",
-    "last_modified": 1797903439,
+    "last_modified": 1797994373,
     "price_change_number": 0
   },
   {
@@ -1241180,7 +1241234,7 @@
   {
     "appid": 5678650,
     "name": "The Midnight Bazaar - Occult Merchant Simulator",
-    "last_modified": 1797939192,
+    "last_modified": 1797987907,
     "price_change_number": 0
   },
   {
@@ -1241576,7 +1241630,7 @@
   {
     "appid": 5680740,
     "name": "Tough Cookie: A Game About Cracking Fortune Cookies",
-    "last_modified": 1797853813,
+    "last_modified": 1797988772,
     "price_change_number": 0
   },
   {
@@ -1241648,7 +1241702,7 @@
   {
     "appid": 5681340,
     "name": "Huckleberry Hollow",
-    "last_modified": 1797360678,
+    "last_modified": 1797993647,
     "price_change_number": 0
   },
   {
@@ -1241972,7 +1242026,7 @@
   {
     "appid": 5684000,
     "name": "FATAL DRAW",
-    "last_modified": 1797916075,
+    "last_modified": 1797991111,
     "price_change_number": 0
   },
   {
@@ -1242488,7 +1242542,7 @@
   {
     "appid": 5686970,
     "name": "Lanterns of Sanilob",
-    "last_modified": 1797657433,
+    "last_modified": 1797994668,
     "price_change_number": 0
   },
   {
@@ -1242549,7 +1242603,7 @@
     "appid": 5687430,
     "name": "Under The Cap",
     "last_modified": 1797976357,
-    "price_change_number": 42570573
+    "price_change_number": 42576344
   },
   {
     "appid": 5687470,
@@ -1242866,7 +1242920,7 @@
   {
     "appid": 5690530,
     "name": "Jiggliest Jelly",
-    "last_modified": 1797944145,
+    "last_modified": 1797990520,
     "price_change_number": 0
   },
   {
@@ -1243208,7 +1243262,7 @@
   {
     "appid": 5693550,
     "name": "世界遺産で殴れ",
-    "last_modified": 1797983741,
+    "last_modified": 1797994136,
     "price_change_number": 0
   },
   {
@@ -1243388,7 +1243442,7 @@
   {
     "appid": 5695090,
     "name": "Tumblewick",
-    "last_modified": 1797980538,
+    "last_modified": 1797988580,
     "price_change_number": 0
   },
   {
@@ -1244678,7 +1244732,7 @@
   {
     "appid": 5709890,
     "name": "Gamble Taker",
-    "last_modified": 1797740719,
+    "last_modified": 1797992569,
     "price_change_number": 42395821
   },
   {
@@ -1245116,7 +1245170,7 @@
   {
     "appid": 5715470,
     "name": "Kikna",
-    "last_modified": 1797902911,
+    "last_modified": 1797988880,
     "price_change_number": 0
   },
   {
@@ -1245260,13 +1245314,13 @@
   {
     "appid": 5716200,
     "name": "Speckling",
-    "last_modified": 1797638157,
+    "last_modified": 1797989528,
     "price_change_number": 0
   },
   {
     "appid": 5716210,
     "name": "RubbleFront",
-    "last_modified": 1797959779,
+    "last_modified": 1797993438,
     "price_change_number": 0
   },
   {
@@ -1245357,6 +1245411,12 @@
     "appid": 5716680,
     "name": "除霊する女",
     "last_modified": 1797564351,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5716720,
+    "name": "DeepSweep",
+    "last_modified": 1797994601,
     "price_change_number": 0
   },
   {
@@ -1245638,7 +1245698,7 @@
   {
     "appid": 5728900,
     "name": "A Short Sail",
-    "last_modified": 1797840054,
+    "last_modified": 1797992539,
     "price_change_number": 0
   },
   {
@@ -1245914,7 +1245974,7 @@
   {
     "appid": 5733000,
     "name": "Move The Mountain",
-    "last_modified": 1797983560,
+    "last_modified": 1797985918,
     "price_change_number": 0
   },
   {
@@ -1246760,7 +1246820,7 @@
   {
     "appid": 5745760,
     "name": "Two Friends Catching Up",
-    "last_modified": 1797312334,
+    "last_modified": 1797991139,
     "price_change_number": 0
   },
   {
@@ -1246844,7 +1246904,7 @@
   {
     "appid": 5756250,
     "name": "Cotton Doll Studio",
-    "last_modified": 1797952469,
+    "last_modified": 1797993173,
     "price_change_number": 0
   },
   {
@@ -1247444,8 +1247504,8 @@
   {
     "appid": 5765340,
     "name": "Krampus: A Christmas Horror",
-    "last_modified": 1797632383,
-    "price_change_number": 0
+    "last_modified": 1797990039,
+    "price_change_number": 42577606
   },
   {
     "appid": 5765380,
@@ -1247756,7 +1247816,7 @@
   {
     "appid": 5767180,
     "name": "Digital Bench",
-    "last_modified": 1797891271,
+    "last_modified": 1797986859,
     "price_change_number": 42442572
   },
   {
@@ -1248074,7 +1248134,7 @@
   {
     "appid": 5769120,
     "name": "Soccer Corner",
-    "last_modified": 1797807508,
+    "last_modified": 1797987516,
     "price_change_number": 0
   },
   {
@@ -1249070,7 +1249130,7 @@
   {
     "appid": 5774770,
     "name": "Taskbar Town",
-    "last_modified": 1796547856,
+    "last_modified": 1797994214,
     "price_change_number": 41635060
   },
   {
@@ -1250012,7 +1250072,7 @@
   {
     "appid": 5781200,
     "name": "In Our Home",
-    "last_modified": 1797964446,
+    "last_modified": 1797992453,
     "price_change_number": 0
   },
   {
@@ -1250312,7 +1250372,7 @@
   {
     "appid": 5783710,
     "name": "借光 (Borrowed Glow)",
-    "last_modified": 1797927156,
+    "last_modified": 1797992433,
     "price_change_number": 0
   },
   {
@@ -1250798,7 +1250858,7 @@
   {
     "appid": 5787010,
     "name": "Pocket Isles",
-    "last_modified": 1797947012,
+    "last_modified": 1797988019,
     "price_change_number": 0
   },
   {
@@ -1250894,7 +1250954,7 @@
   {
     "appid": 5787640,
     "name": "Meccha! Cat Sushi",
-    "last_modified": 1797904260,
+    "last_modified": 1797988335,
     "price_change_number": 0
   },
   {
@@ -1252490,7 +1252550,7 @@
   {
     "appid": 5797480,
     "name": "Grayfall",
-    "last_modified": 1797619963,
+    "last_modified": 1797991458,
     "price_change_number": 0
   },
   {
@@ -1252575,6 +1252635,12 @@
     "appid": 5797790,
     "name": "SpikeSzn",
     "last_modified": 1797976353,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5797820,
+    "name": "街角英语：从聊天开始",
+    "last_modified": 1797994274,
     "price_change_number": 0
   },
   {
@@ -1252796,7 +1252862,7 @@
   {
     "appid": 5799450,
     "name": "Wordy Weapon 2",
-    "last_modified": 1797783814,
+    "last_modified": 1797990112,
     "price_change_number": 0
   },
   {
@@ -1252850,7 +1252916,7 @@
   {
     "appid": 5799980,
     "name": "Nightmarch Tactics",
-    "last_modified": 1797623237,
+    "last_modified": 1797993986,
     "price_change_number": 0
   },
   {
@@ -1252998,6 +1253064,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5800950,
+    "name": "I picked them up off the street",
+    "last_modified": 1797994343,
+    "price_change_number": 0
+  },
+  {
     "appid": 5800970,
     "name": "EMCON",
     "last_modified": 1797957903,
@@ -1253120,7 +1253192,7 @@
   {
     "appid": 5801810,
     "name": "Phantom Blade Master",
-    "last_modified": 1797025403,
+    "last_modified": 1797991973,
     "price_change_number": 0
   },
   {
@@ -1253330,7 +1253402,7 @@
   {
     "appid": 5803680,
     "name": "Slow Village Chronicles",
-    "last_modified": 1797679158,
+    "last_modified": 1797990953,
     "price_change_number": 0
   },
   {
@@ -1253426,7 +1253498,7 @@
   {
     "appid": 5804660,
     "name": "Party Chaos",
-    "last_modified": 1797981959,
+    "last_modified": 1797993805,
     "price_change_number": 0
   },
   {
@@ -1253840,7 +1253912,7 @@
   {
     "appid": 5807970,
     "name": "삼국지 랜덤 디펜스",
-    "last_modified": 1797952433,
+    "last_modified": 1797986885,
     "price_change_number": 0
   },
   {
@@ -1254080,7 +1254152,7 @@
   {
     "appid": 5809670,
     "name": "TASKBARRICADE: ZOMBIE DEFENSE",
-    "last_modified": 1797904404,
+    "last_modified": 1797988377,
     "price_change_number": 0
   },
   {
@@ -1254560,7 +1254632,7 @@
   {
     "appid": 5814360,
     "name": "Oh Sheeep!",
-    "last_modified": 1797808567,
+    "last_modified": 1797986779,
     "price_change_number": 0
   },
   {
@@ -1254890,7 +1254962,7 @@
   {
     "appid": 5816920,
     "name": "ExtractSquad",
-    "last_modified": 1797970429,
+    "last_modified": 1797993813,
     "price_change_number": 0
   },
   {
@@ -1255364,7 +1255436,7 @@
   {
     "appid": 5820010,
     "name": "LEYWARD",
-    "last_modified": 1797944686,
+    "last_modified": 1797991368,
     "price_change_number": 0
   },
   {
@@ -1255446,6 +1255518,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5820490,
+    "name": "Crownshire",
+    "last_modified": 1797987458,
+    "price_change_number": 0
+  },
+  {
     "appid": 5820540,
     "name": "Valdarre: Crude Ambition",
     "last_modified": 1797546155,
@@ -1255478,7 +1255556,7 @@
   {
     "appid": 5820690,
     "name": "Shrine Below | 神社の地下",
-    "last_modified": 1797479646,
+    "last_modified": 1797989641,
     "price_change_number": 0
   },
   {
@@ -1255622,7 +1255700,7 @@
   {
     "appid": 5822060,
     "name": "ROOM 21",
-    "last_modified": 1797898278,
+    "last_modified": 1797994315,
     "price_change_number": 0
   },
   {
@@ -1255832,7 +1255910,7 @@
   {
     "appid": 5823580,
     "name": "Edgie Cats 桌面基米",
-    "last_modified": 1797658678,
+    "last_modified": 1797992378,
     "price_change_number": 41892777
   },
   {
@@ -1255898,7 +1255976,7 @@
   {
     "appid": 5824130,
     "name": "Legend of Sumeria: A Journey Beyond Here and Then",
-    "last_modified": 1797447889,
+    "last_modified": 1797986856,
     "price_change_number": 0
   },
   {
@@ -1256072,7 +1256150,7 @@
   {
     "appid": 5825400,
     "name": "S-Rank Guildmaster: Isekai Showdown!",
-    "last_modified": 1797984936,
+    "last_modified": 1797986910,
     "price_change_number": 0
   },
   {
@@ -1256228,7 +1256306,7 @@
   {
     "appid": 5826650,
     "name": "Take My Money",
-    "last_modified": 1797983971,
+    "last_modified": 1797988075,
     "price_change_number": 0
   },
   {
@@ -1256336,7 +1256414,7 @@
   {
     "appid": 5827410,
     "name": "Wonder Crawler",
-    "last_modified": 1797974253,
+    "last_modified": 1797994251,
     "price_change_number": 0
   },
   {
@@ -1256901,6 +1256979,12 @@
     "appid": 5831770,
     "name": "Slimes, Dimes & Times",
     "last_modified": 1797511894,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5831840,
+    "name": "Cube Cruiser",
+    "last_modified": 1797994589,
     "price_change_number": 0
   },
   {
@@ -1258040,7 +1258124,7 @@
   {
     "appid": 5842020,
     "name": "Dungeon Maker",
-    "last_modified": 1797959693,
+    "last_modified": 1797988489,
     "price_change_number": 0
   },
   {
@@ -1258052,7 +1258136,7 @@
   {
     "appid": 5842330,
     "name": "Human Resources",
-    "last_modified": 1797985629,
+    "last_modified": 1797988008,
     "price_change_number": 0
   },
   {
@@ -1258136,7 +1258220,7 @@
   {
     "appid": 5843310,
     "name": "Lootbay",
-    "last_modified": 1797916094,
+    "last_modified": 1797990708,
     "price_change_number": 0
   },
   {
@@ -1258203,6 +1258287,12 @@
     "appid": 5843710,
     "name": "VOIDBLOOM",
     "last_modified": 1797710975,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5843750,
+    "name": "Irasshaimase",
+    "last_modified": 1797986287,
     "price_change_number": 0
   },
   {
@@ -1258478,7 +1258568,7 @@
   {
     "appid": 5845950,
     "name": "SWEEP A BILLION",
-    "last_modified": 1797904496,
+    "last_modified": 1797992031,
     "price_change_number": 0
   },
   {
@@ -1258724,7 +1258814,7 @@
   {
     "appid": 5848190,
     "name": "Scroll Addict",
-    "last_modified": 1797982566,
+    "last_modified": 1797993625,
     "price_change_number": 0
   },
   {
@@ -1258832,7 +1258922,7 @@
   {
     "appid": 5849460,
     "name": "Flatten Demolition Co.",
-    "last_modified": 1797911080,
+    "last_modified": 1797987335,
     "price_change_number": 0
   },
   {
@@ -1258886,7 +1258976,7 @@
   {
     "appid": 5849840,
     "name": "ASSEMBDLE",
-    "last_modified": 1797951106,
+    "last_modified": 1797989821,
     "price_change_number": 42080236
   },
   {
@@ -1258922,7 +1259012,7 @@
   {
     "appid": 5849980,
     "name": "ANIMA RESIDUAL",
-    "last_modified": 1797573572,
+    "last_modified": 1797987121,
     "price_change_number": 0
   },
   {
@@ -1258952,7 +1259042,7 @@
   {
     "appid": 5850340,
     "name": "The Mosquito Purge",
-    "last_modified": 1797984607,
+    "last_modified": 1797988692,
     "price_change_number": 0
   },
   {
@@ -1259060,7 +1259150,7 @@
   {
     "appid": 5852310,
     "name": "Backrooms: Lost in Time",
-    "last_modified": 1797964275,
+    "last_modified": 1797985963,
     "price_change_number": 0
   },
   {
@@ -1259114,7 +1259204,7 @@
   {
     "appid": 5852820,
     "name": "PuzzleClicks",
-    "last_modified": 1797809236,
+    "last_modified": 1797990669,
     "price_change_number": 0
   },
   {
@@ -1259348,7 +1259438,7 @@
   {
     "appid": 5855440,
     "name": "Off Court",
-    "last_modified": 1797712749,
+    "last_modified": 1797994569,
     "price_change_number": 0
   },
   {
@@ -1260050,7 +1260140,7 @@
   {
     "appid": 5863850,
     "name": "Trader Warrior",
-    "last_modified": 1797922757,
+    "last_modified": 1797993403,
     "price_change_number": 0
   },
   {
@@ -1260446,7 +1260536,7 @@
   {
     "appid": 5867240,
     "name": "CROSSWIRED",
-    "last_modified": 1797856697,
+    "last_modified": 1797986762,
     "price_change_number": 0
   },
   {
@@ -1260477,6 +1260567,12 @@
     "appid": 5867470,
     "name": "Mayor Rivals",
     "last_modified": 1797908588,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5867540,
+    "name": "Red Charter",
+    "last_modified": 1797994413,
     "price_change_number": 0
   },
   {
@@ -1261004,7 +1261100,7 @@
   {
     "appid": 5872570,
     "name": "东方神隐抄~代班博丽巫女",
-    "last_modified": 1797952020,
+    "last_modified": 1797993855,
     "price_change_number": 0
   },
   {
@@ -1261136,7 +1261232,7 @@
   {
     "appid": 5874130,
     "name": "Death in Chains",
-    "last_modified": 1797969427,
+    "last_modified": 1797992421,
     "price_change_number": 0
   },
   {
@@ -1261257,6 +1261353,12 @@
     "appid": 5876850,
     "name": "Hold the Ministry",
     "last_modified": 1797948618,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5876880,
+    "name": "Lab Lockdown",
+    "last_modified": 1797990453,
     "price_change_number": 0
   },
   {
@@ -1261452,15 +1261554,33 @@
     "price_change_number": 0
   },
   {
+    "appid": 5880410,
+    "name": "Capitalists 'n' Commies - Tower Defense",
+    "last_modified": 1797989993,
+    "price_change_number": 0
+  },
+  {
     "appid": 5880580,
     "name": "Dungeon Slots",
     "last_modified": 1797982109,
     "price_change_number": 0
   },
   {
+    "appid": 5880650,
+    "name": "The Last Camp",
+    "last_modified": 1797993620,
+    "price_change_number": 0
+  },
+  {
     "appid": 5880720,
     "name": "CROC OUT",
     "last_modified": 1797935796,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5880780,
+    "name": "Drawn Under",
+    "last_modified": 1797992282,
     "price_change_number": 0
   },
   {
@@ -1261514,7 +1261634,7 @@
   {
     "appid": 5881450,
     "name": "MegaPong",
-    "last_modified": 1797982431,
+    "last_modified": 1797991646,
     "price_change_number": 0
   },
   {
@@ -1261761,6 +1261881,18 @@
     "appid": 5908190,
     "name": "OFF-AXIS",
     "last_modified": 1797931370,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5910500,
+    "name": "Pegwiz",
+    "last_modified": 1797993181,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5910610,
+    "name": "DEAD WATERFRONT",
+    "last_modified": 1797993594,
     "price_change_number": 0
   },
   {
