@@ -1747,8 +1747,8 @@
   },
   {
     "appid": 622290,
-    "name": "AVOlight Space Tits Games Media Player Browser ",
-    "last_modified": 1797876001,
+    "name": "AVOlight Space Tits (Steam Bundle)",
+    "last_modified": 1797963091,
     "price_change_number": 42467893
   },
   {
@@ -2906,7 +2906,7 @@
   {
     "appid": 885030,
     "name": "Platform Builder",
-    "last_modified": 1790856145,
+    "last_modified": 1797969490,
     "price_change_number": 39233623
   },
   {
@@ -3638,7 +3638,7 @@
   {
     "appid": 1036640,
     "name": "RPG Developer Bakin",
-    "last_modified": 1797495123,
+    "last_modified": 1797928602,
     "price_change_number": 42355172
   },
   {
@@ -4982,7 +4982,7 @@
   {
     "appid": 1283970,
     "name": "YoloMouse - Universal Cursor Changer",
-    "last_modified": 1797465068,
+    "last_modified": 1797928787,
     "price_change_number": 42355172
   },
   {
@@ -5013,7 +5013,7 @@
     "appid": 1294770,
     "name": "Atlas Engine",
     "last_modified": 1630526249,
-    "price_change_number": 26287339
+    "price_change_number": 42563858
   },
   {
     "appid": 1298040,
@@ -8779,8 +8779,8 @@
   },
   {
     "appid": 2622140,
-    "name": "[Virtual Handheld] Advanced Non-VR in VR Gaming Overlay",
-    "last_modified": 1797698950,
+    "name": "[Virtual Handheld] Non-VR in VR Gaming Toolkit",
+    "last_modified": 1797969820,
     "price_change_number": 42355172
   },
   {
@@ -9075,7 +9075,7 @@
     "appid": 2778270,
     "name": "Free Audio Converter",
     "last_modified": 1780641887,
-    "price_change_number": 36794625
+    "price_change_number": 42539651
   },
   {
     "appid": 2779170,
@@ -9560,7 +9560,7 @@
   {
     "appid": 2987180,
     "name": "ACTION GAME MAKER G",
-    "last_modified": 1796865727,
+    "last_modified": 1797914668,
     "price_change_number": 42355172
   },
   {
@@ -10215,7 +10215,7 @@
     "appid": 3307930,
     "name": "Bingo Blower Pro",
     "last_modified": 1790783900,
-    "price_change_number": 31509480
+    "price_change_number": 42559118
   },
   {
     "appid": 3309720,
@@ -11474,7 +11474,7 @@
   {
     "appid": 3853440,
     "name": "Astra: Your Virtual Assistant",
-    "last_modified": 1796915391,
+    "last_modified": 1797983099,
     "price_change_number": 0
   },
   {
@@ -12032,7 +12032,7 @@
   {
     "appid": 4044070,
     "name": "BambooClip - AI Background Removal",
-    "last_modified": 1796928483,
+    "last_modified": 1797943653,
     "price_change_number": 0
   },
   {
@@ -12757,9 +12757,9 @@
   },
   {
     "appid": 4270240,
-    "name": "Vibralizer",
-    "last_modified": 1797815361,
-    "price_change_number": 42355172
+    "name": "Vibralizer: Music Visualizer",
+    "last_modified": 1797982806,
+    "price_change_number": 42574375
   },
   {
     "appid": 4270370,
@@ -12885,7 +12885,7 @@
     "appid": 4299560,
     "name": "2D DroneSimulator",
     "last_modified": 1771127539,
-    "price_change_number": 39626153
+    "price_change_number": 42535732
   },
   {
     "appid": 4301100,
@@ -13052,7 +13052,7 @@
   {
     "appid": 4336970,
     "name": "What if I could make you lucid dream?",
-    "last_modified": 1788942834,
+    "last_modified": 1797944486,
     "price_change_number": 33297355
   },
   {
@@ -13274,7 +13274,7 @@
   {
     "appid": 4422920,
     "name": "Divooka™ Explore",
-    "last_modified": 1797284138,
+    "last_modified": 1797952177,
     "price_change_number": 0
   },
   {
@@ -14348,7 +14348,7 @@
   {
     "appid": 4710770,
     "name": "Manga Archive Translator",
-    "last_modified": 1797844884,
+    "last_modified": 1797933699,
     "price_change_number": 42355172
   },
   {
@@ -14874,6 +14874,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 4846040,
+    "name": "Duel Card Studio",
+    "last_modified": 1797917924,
+    "price_change_number": 0
+  },
+  {
     "appid": 4847000,
     "name": "WinGrid",
     "last_modified": 1795938368,
@@ -15273,7 +15279,7 @@
     "appid": 4909790,
     "name": "MR Stash",
     "last_modified": 1786726373,
-    "price_change_number": 42355172
+    "price_change_number": 42544616
   },
   {
     "appid": 4911530,
@@ -15314,7 +15320,7 @@
   {
     "appid": 4915150,
     "name": "Dockable",
-    "last_modified": 1790461868,
+    "last_modified": 1797980839,
     "price_change_number": 42355172
   },
   {
@@ -15405,7 +15411,7 @@
     "appid": 4934180,
     "name": "DraFG",
     "last_modified": 1797857236,
-    "price_change_number": 41963035
+    "price_change_number": 42563071
   },
   {
     "appid": 4934270,
@@ -16179,7 +16185,7 @@
     "appid": 5074000,
     "name": "Scriptorum",
     "last_modified": 1789491257,
-    "price_change_number": 42355172
+    "price_change_number": 42562149
   },
   {
     "appid": 5074570,
@@ -16454,7 +16460,7 @@
   {
     "appid": 5130370,
     "name": "Desktop Companion - Asiden",
-    "last_modified": 1796138503,
+    "last_modified": 1797941379,
     "price_change_number": 41363097
   },
   {
@@ -16538,8 +16544,8 @@
   {
     "appid": 5164090,
     "name": "StreamDock",
-    "last_modified": 1796972773,
-    "price_change_number": 0
+    "last_modified": 1797953466,
+    "price_change_number": 42557573
   },
   {
     "appid": 5165460,
@@ -16586,7 +16592,7 @@
   {
     "appid": 5180170,
     "name": "Chatt0",
-    "last_modified": 1797870167,
+    "last_modified": 1797951685,
     "price_change_number": 42303891
   },
   {
@@ -16976,7 +16982,7 @@
   {
     "appid": 5276390,
     "name": "Suite Ranking!",
-    "last_modified": 1797503527,
+    "last_modified": 1797970310,
     "price_change_number": 0
   },
   {
@@ -17066,7 +17072,7 @@
   {
     "appid": 5304990,
     "name": "Altless: Ask anything. Keep playing",
-    "last_modified": 1796837073,
+    "last_modified": 1797977673,
     "price_change_number": 39046040
   },
   {
@@ -17138,7 +17144,7 @@
   {
     "appid": 5325820,
     "name": "Widget Engine",
-    "last_modified": 1797530479,
+    "last_modified": 1797940107,
     "price_change_number": 0
   },
   {
@@ -17288,7 +17294,7 @@
   {
     "appid": 5354360,
     "name": "VTuberPro Workstation",
-    "last_modified": 1796987411,
+    "last_modified": 1797976271,
     "price_change_number": 42355172
   },
   {
@@ -17397,7 +17403,7 @@
     "appid": 5381320,
     "name": "nuoxing",
     "last_modified": 1797589333,
-    "price_change_number": 42247404
+    "price_change_number": 42563081
   },
   {
     "appid": 5383350,
@@ -17528,7 +17534,7 @@
   {
     "appid": 5417970,
     "name": "ConsoleMouse",
-    "last_modified": 1797872722,
+    "last_modified": 1797959296,
     "price_change_number": 42517609
   },
   {
@@ -17570,7 +17576,7 @@
   {
     "appid": 5428600,
     "name": "LsletUI",
-    "last_modified": 1797245136,
+    "last_modified": 1797944404,
     "price_change_number": 0
   },
   {
@@ -17685,7 +17691,7 @@
     "appid": 5449760,
     "name": "MYTHOS: Local Media Intelligence",
     "last_modified": 1797212176,
-    "price_change_number": 41936927
+    "price_change_number": 42571600
   },
   {
     "appid": 5451760,
@@ -17792,7 +17798,7 @@
   {
     "appid": 5473640,
     "name": "Dave",
-    "last_modified": 1795583811,
+    "last_modified": 1797920485,
     "price_change_number": 41322520
   },
   {
@@ -17924,7 +17930,7 @@
   {
     "appid": 5521270,
     "name": "LingoCrew",
-    "last_modified": 1797665031,
+    "last_modified": 1797949267,
     "price_change_number": 0
   },
   {
@@ -18146,25 +18152,31 @@
   {
     "appid": 5564900,
     "name": "CastCorner",
-    "last_modified": 1795112819,
-    "price_change_number": 0
+    "last_modified": 1797976870,
+    "price_change_number": 42570835
   },
   {
     "appid": 5566390,
     "name": "Trayce",
-    "last_modified": 1797416826,
+    "last_modified": 1797925931,
     "price_change_number": 0
   },
   {
     "appid": 5570160,
     "name": "OverLKD AI Studio",
-    "last_modified": 1796984285,
+    "last_modified": 1797963766,
     "price_change_number": 0
   },
   {
     "appid": 5571350,
     "name": "Soundboard Supreme",
     "last_modified": 1794503328,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5571530,
+    "name": "Universal Gamepad",
+    "last_modified": 1797983582,
     "price_change_number": 0
   },
   {
@@ -18212,7 +18224,7 @@
   {
     "appid": 5574670,
     "name": "r68 Pixel Art",
-    "last_modified": 1797866809,
+    "last_modified": 1797912819,
     "price_change_number": 0
   },
   {
@@ -18243,6 +18255,12 @@
     "appid": 5580800,
     "name": "HOT DOG Voice Translator",
     "last_modified": 1797015779,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5581030,
+    "name": "Kartil",
+    "last_modified": 1797944153,
     "price_change_number": 0
   },
   {
@@ -18333,7 +18351,7 @@
     "appid": 5623560,
     "name": "Viztempo",
     "last_modified": 1797397009,
-    "price_change_number": 41980057
+    "price_change_number": 42563071
   },
   {
     "appid": 5627090,
@@ -18356,7 +18374,7 @@
   {
     "appid": 5630900,
     "name": "LumaFrameVR",
-    "last_modified": 1797259127,
+    "last_modified": 1797932601,
     "price_change_number": 42203235
   },
   {
@@ -18446,7 +18464,7 @@
   {
     "appid": 5644120,
     "name": "VibeHit: Music & Soundboard for Voice Chat",
-    "last_modified": 1797707588,
+    "last_modified": 1797947922,
     "price_change_number": 42448561
   },
   {
@@ -18524,8 +18542,8 @@
   {
     "appid": 5678970,
     "name": "Mega 2612 Sound Former",
-    "last_modified": 1797422420,
-    "price_change_number": 0
+    "last_modified": 1797948358,
+    "price_change_number": 42554384
   },
   {
     "appid": 5679240,
@@ -18536,7 +18554,7 @@
   {
     "appid": 5679390,
     "name": "WinDock",
-    "last_modified": 1797794655,
+    "last_modified": 1797952829,
     "price_change_number": 42480700
   },
   {
@@ -18614,19 +18632,25 @@
   {
     "appid": 5792010,
     "name": "TM: 14-in-1 3D No-Code Game Engine Studio",
-    "last_modified": 1797614681,
+    "last_modified": 1797971504,
     "price_change_number": 0
   },
   {
     "appid": 5792520,
     "name": "PM: 23-in-1 2D Sprite & Tile Generator Studio",
-    "last_modified": 1797538847,
+    "last_modified": 1797970702,
     "price_change_number": 0
   },
   {
     "appid": 5792720,
     "name": "My Cd's Are Video Game Soundtracks",
     "last_modified": 1797791548,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5793480,
+    "name": "AM: 11-in-1 SFX & Music Production Studio",
+    "last_modified": 1797972382,
     "price_change_number": 0
   },
   {
@@ -18722,7 +18746,13 @@
   {
     "appid": 5828660,
     "name": "DriveSpace",
-    "last_modified": 1797890697,
+    "last_modified": 1797978871,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5828810,
+    "name": "Weather Report Pro",
+    "last_modified": 1797973123,
     "price_change_number": 0
   },
   {
@@ -18744,6 +18774,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5838950,
+    "name": "Brightowl: Game Gamma & Brightness",
+    "last_modified": 1797961239,
+    "price_change_number": 0
+  },
+  {
     "appid": 5845230,
     "name": "KAKUMO Scene",
     "last_modified": 1797589402,
@@ -18752,7 +18788,19 @@
   {
     "appid": 5846810,
     "name": "LuceDesk",
-    "last_modified": 1797779441,
+    "last_modified": 1797973916,
     "price_change_number": 42022046
+  },
+  {
+    "appid": 5848480,
+    "name": "Quantum Lock",
+    "last_modified": 1797980874,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5859280,
+    "name": "3D AI Mind Map",
+    "last_modified": 1797947824,
+    "price_change_number": 0
   }
 ]
