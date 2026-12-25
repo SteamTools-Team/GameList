@@ -1746,12 +1746,6 @@
     "price_change_number": 26287339
   },
   {
-    "appid": 622290,
-    "name": "AVOlight Space Tits (Steam Bundle)",
-    "last_modified": 1798012814,
-    "price_change_number": 42585160
-  },
-  {
     "appid": 622300,
     "name": "theViewer",
     "last_modified": 1549542697,
@@ -3518,7 +3512,7 @@
   {
     "appid": 1014130,
     "name": "Jitsumi's Game Booster",
-    "last_modified": 1797350593,
+    "last_modified": 1798131028,
     "price_change_number": 42355172
   },
   {
@@ -4238,7 +4232,7 @@
   {
     "appid": 1143750,
     "name": "VRocker",
-    "last_modified": 1791059437,
+    "last_modified": 1798151056,
     "price_change_number": 26287339
   },
   {
@@ -8552,7 +8546,7 @@
   {
     "appid": 2534870,
     "name": "Soundweave",
-    "last_modified": 1797639415,
+    "last_modified": 1798143881,
     "price_change_number": 42355172
   },
   {
@@ -10424,7 +10418,7 @@
   {
     "appid": 3381720,
     "name": "Divooka™ Compute",
-    "last_modified": 1797284161,
+    "last_modified": 1798164871,
     "price_change_number": 0
   },
   {
@@ -12123,7 +12117,7 @@
     "appid": 4067590,
     "name": "virtual stick",
     "last_modified": 1761510714,
-    "price_change_number": 37149137
+    "price_change_number": 42643662
   },
   {
     "appid": 4068410,
@@ -12566,7 +12560,7 @@
   {
     "appid": 4203760,
     "name": "HoloBind",
-    "last_modified": 1792458483,
+    "last_modified": 1798094643,
     "price_change_number": 0
   },
   {
@@ -12842,7 +12836,7 @@
   {
     "appid": 4290920,
     "name": "F2M",
-    "last_modified": 1775040357,
+    "last_modified": 1798104574,
     "price_change_number": 0
   },
   {
@@ -13274,7 +13268,7 @@
   {
     "appid": 4422920,
     "name": "Divooka™ Explore",
-    "last_modified": 1797952177,
+    "last_modified": 1798164848,
     "price_change_number": 0
   },
   {
@@ -13310,7 +13304,7 @@
   {
     "appid": 4434550,
     "name": "GAME CHAT TRANSLATOR",
-    "last_modified": 1797522941,
+    "last_modified": 1798101618,
     "price_change_number": 42605725
   },
   {
@@ -13509,7 +13503,7 @@
     "appid": 4487950,
     "name": "Luditect: Game Design Tool",
     "last_modified": 1794252248,
-    "price_change_number": 41400979
+    "price_change_number": 42645222
   },
   {
     "appid": 4489780,
@@ -13592,7 +13586,7 @@
   {
     "appid": 4507050,
     "name": "Vernalo: Plant Anywhere",
-    "last_modified": 1797470049,
+    "last_modified": 1798151206,
     "price_change_number": 40523579
   },
   {
@@ -14558,7 +14552,7 @@
   {
     "appid": 4769020,
     "name": "Pets Therapy - Desktop Pets",
-    "last_modified": 1795552429,
+    "last_modified": 1798110118,
     "price_change_number": 42355172
   },
   {
@@ -14582,7 +14576,7 @@
   {
     "appid": 4771250,
     "name": "OverlayBoard",
-    "last_modified": 1797266317,
+    "last_modified": 1798102637,
     "price_change_number": 42157896
   },
   {
@@ -14761,9 +14755,9 @@
   },
   {
     "appid": 4815450,
-    "name": "Shoji Flow",
-    "last_modified": 1797800242,
-    "price_change_number": 42079296
+    "name": "Shoji Flow – Window Manager",
+    "last_modified": 1798114763,
+    "price_change_number": 42646051
   },
   {
     "appid": 4815580,
@@ -14780,7 +14774,7 @@
   {
     "appid": 4817110,
     "name": "RPG Reactor",
-    "last_modified": 1797115662,
+    "last_modified": 1798135208,
     "price_change_number": 0
   },
   {
@@ -14938,6 +14932,12 @@
     "name": "Shrinkat",
     "last_modified": 1786380317,
     "price_change_number": 42355172
+  },
+  {
+    "appid": 4855690,
+    "name": "Mouse Pointer",
+    "last_modified": 1798092308,
+    "price_change_number": 42593331
   },
   {
     "appid": 4856440,
@@ -15495,7 +15495,7 @@
     "appid": 4950520,
     "name": "Virtual Pager by K3N",
     "last_modified": 1795051499,
-    "price_change_number": 40778240
+    "price_change_number": 42624673
   },
   {
     "appid": 4952630,
@@ -15572,7 +15572,7 @@
   {
     "appid": 4960180,
     "name": "屏幕精灵",
-    "last_modified": 1797577049,
+    "last_modified": 1798164962,
     "price_change_number": 42355172
   },
   {
@@ -16094,7 +16094,7 @@
   {
     "appid": 5060050,
     "name": "Onmal",
-    "last_modified": 1798006334,
+    "last_modified": 1798093244,
     "price_change_number": 39804172
   },
   {
@@ -16400,7 +16400,7 @@
   {
     "appid": 5116290,
     "name": "AeonDeck",
-    "last_modified": 1797049277,
+    "last_modified": 1798108316,
     "price_change_number": 42129368
   },
   {
@@ -16707,7 +16707,7 @@
     "appid": 5227010,
     "name": "Apex Sim Coach",
     "last_modified": 1797276864,
-    "price_change_number": 42204323
+    "price_change_number": 42646089
   },
   {
     "appid": 5227410,
@@ -16778,7 +16778,7 @@
   {
     "appid": 5237830,
     "name": "KEYCAST：实时按键显示",
-    "last_modified": 1790862298,
+    "last_modified": 1798107148,
     "price_change_number": 42355172
   },
   {
@@ -16844,7 +16844,7 @@
   {
     "appid": 5252790,
     "name": "Guardian Beast",
-    "last_modified": 1798039750,
+    "last_modified": 1798092692,
     "price_change_number": 42418521
   },
   {
@@ -16958,7 +16958,7 @@
   {
     "appid": 5273710,
     "name": "Loom Studio",
-    "last_modified": 1797811834,
+    "last_modified": 1798147323,
     "price_change_number": 0
   },
   {
@@ -17204,7 +17204,7 @@
   {
     "appid": 5340640,
     "name": "ResToggle",
-    "last_modified": 1797033741,
+    "last_modified": 1798124574,
     "price_change_number": 0
   },
   {
@@ -17223,7 +17223,7 @@
     "appid": 5343730,
     "name": "DvD Player",
     "last_modified": 1796932096,
-    "price_change_number": 42073142
+    "price_change_number": 42646046
   },
   {
     "appid": 5344440,
@@ -17336,7 +17336,7 @@
   {
     "appid": 5367320,
     "name": "AuxPipe",
-    "last_modified": 1797869441,
+    "last_modified": 1798123503,
     "price_change_number": 42355172
   },
   {
@@ -17378,7 +17378,7 @@
   {
     "appid": 5377580,
     "name": "Woof-Lands RPG",
-    "last_modified": 1793649757,
+    "last_modified": 1798082903,
     "price_change_number": 0
   },
   {
@@ -17582,7 +17582,7 @@
   {
     "appid": 5429400,
     "name": "Mor10 Photo Editor",
-    "last_modified": 1797441701,
+    "last_modified": 1798113415,
     "price_change_number": 40375350
   },
   {
@@ -17624,7 +17624,7 @@
   {
     "appid": 5434100,
     "name": "Earthframe Studio",
-    "last_modified": 1797512737,
+    "last_modified": 1798095830,
     "price_change_number": 42341523
   },
   {
@@ -17690,7 +17690,7 @@
   {
     "appid": 5449760,
     "name": "MYTHOS: Local Media Intelligence",
-    "last_modified": 1798081078,
+    "last_modified": 1798106529,
     "price_change_number": 42576959
   },
   {
@@ -17840,13 +17840,13 @@
   {
     "appid": 5496620,
     "name": "Faun Engine",
-    "last_modified": 1797769700,
+    "last_modified": 1798117568,
     "price_change_number": 40168950
   },
   {
     "appid": 5497140,
     "name": "Fleet Tracker",
-    "last_modified": 1798021500,
+    "last_modified": 1798103880,
     "price_change_number": 40173029
   },
   {
@@ -17888,37 +17888,37 @@
   {
     "appid": 5510880,
     "name": "PlotWeb - Mind Map & Flowchart Planner",
-    "last_modified": 1797421056,
+    "last_modified": 1798139605,
     "price_change_number": 0
   },
   {
     "appid": 5514680,
     "name": "AudioRim - Music Visualizer",
-    "last_modified": 1797420935,
+    "last_modified": 1798139685,
     "price_change_number": 0
   },
   {
     "appid": 5514690,
     "name": "ScreenMod - Desktop Filters",
-    "last_modified": 1797457951,
+    "last_modified": 1798139730,
     "price_change_number": 0
   },
   {
     "appid": 5514710,
     "name": "VoiceBind - Hotkeys & Macros",
-    "last_modified": 1797421291,
+    "last_modified": 1798140092,
     "price_change_number": 0
   },
   {
     "appid": 5514730,
     "name": "SoundClamp - Volume Limiter & Leveler",
-    "last_modified": 1797421406,
+    "last_modified": 1798139820,
     "price_change_number": 0
   },
   {
     "appid": 5514760,
     "name": "GamerCounter - Mouse & Keyboard Stats",
-    "last_modified": 1797421522,
+    "last_modified": 1798140136,
     "price_change_number": 0
   },
   {
@@ -17930,8 +17930,8 @@
   {
     "appid": 5521270,
     "name": "LingoCrew",
-    "last_modified": 1798028149,
-    "price_change_number": 0
+    "last_modified": 1798113548,
+    "price_change_number": 42635793
   },
   {
     "appid": 5521660,
@@ -17972,7 +17972,7 @@
   {
     "appid": 5534500,
     "name": "Corvy",
-    "last_modified": 1797539096,
+    "last_modified": 1798134398,
     "price_change_number": 42361443
   },
   {
@@ -18020,13 +18020,13 @@
   {
     "appid": 5543300,
     "name": "SlideOrbs - Desktop Organizer",
-    "last_modified": 1797421638,
+    "last_modified": 1798149839,
     "price_change_number": 0
   },
   {
     "appid": 5543770,
     "name": "Legendary Mouse Forge - Cursor Effects",
-    "last_modified": 1797542492,
+    "last_modified": 1798140220,
     "price_change_number": 0
   },
   {
@@ -18146,8 +18146,8 @@
   {
     "appid": 5564230,
     "name": "MouseJailer",
-    "last_modified": 1797383101,
-    "price_change_number": 0
+    "last_modified": 1798141384,
+    "price_change_number": 42648593
   },
   {
     "appid": 5564900,
@@ -18284,7 +18284,7 @@
   {
     "appid": 5587960,
     "name": "Desktop Terrarium: Companion Engine",
-    "last_modified": 1797783563,
+    "last_modified": 1798164804,
     "price_change_number": 0
   },
   {
@@ -18302,7 +18302,7 @@
   {
     "appid": 5596390,
     "name": "Eltaros",
-    "last_modified": 1796139003,
+    "last_modified": 1798119825,
     "price_change_number": 41936927
   },
   {
@@ -18314,7 +18314,7 @@
   {
     "appid": 5598050,
     "name": "Vile Engine - Interactive Fiction Creator",
-    "last_modified": 1797457967,
+    "last_modified": 1798149814,
     "price_change_number": 0
   },
   {
@@ -18380,8 +18380,8 @@
   {
     "appid": 5633310,
     "name": "HT desktop",
-    "last_modified": 1797465892,
-    "price_change_number": 0
+    "last_modified": 1798099813,
+    "price_change_number": 42629323
   },
   {
     "appid": 5634320,
@@ -18392,7 +18392,7 @@
   {
     "appid": 5635230,
     "name": "WallCraft",
-    "last_modified": 1796847365,
+    "last_modified": 1798135244,
     "price_change_number": 0
   },
   {
@@ -18488,7 +18488,7 @@
   {
     "appid": 5655400,
     "name": "GOLDEN ERA GE-87",
-    "last_modified": 1797360299,
+    "last_modified": 1798121201,
     "price_change_number": 0
   },
   {
@@ -18506,13 +18506,13 @@
   {
     "appid": 5664040,
     "name": "VoiceDrift",
-    "last_modified": 1798077617,
+    "last_modified": 1798147967,
     "price_change_number": 0
   },
   {
     "appid": 5666330,
     "name": "白欲工坊",
-    "last_modified": 1798080310,
+    "last_modified": 1798117151,
     "price_change_number": 0
   },
   {
@@ -18596,7 +18596,7 @@
   {
     "appid": 5762770,
     "name": "3D Wallpaper Desktop - 3D桌面壁纸 - Huiyu AI",
-    "last_modified": 1797151152,
+    "last_modified": 1798150636,
     "price_change_number": 0
   },
   {
@@ -18698,7 +18698,7 @@
   {
     "appid": 5808830,
     "name": "MapNerd",
-    "last_modified": 1798044147,
+    "last_modified": 1798137911,
     "price_change_number": 0
   },
   {
@@ -18813,6 +18813,12 @@
     "appid": 5859280,
     "name": "3D AI Mind Map",
     "last_modified": 1797947824,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5868520,
+    "name": "Learn Japanese Green Method 03: Context",
+    "last_modified": 1798153868,
     "price_change_number": 0
   },
   {
