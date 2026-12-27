@@ -142826,7 +142826,7 @@
   {
     "appid": 1549900,
     "name": "18+ for Clip maker",
-    "last_modified": 1798178998,
+    "last_modified": 1798351619,
     "price_change_number": 42355172
   },
   {
@@ -190760,7 +190760,7 @@
   {
     "appid": 1965120,
     "name": "Fistful of Frags: Retextured",
-    "last_modified": 1798304308,
+    "last_modified": 1798356894,
     "price_change_number": 36631845
   },
   {
@@ -226850,14 +226850,14 @@
   {
     "appid": 2426490,
     "name": "The Paper Arcade - Bombs A'hoy",
-    "last_modified": 1702603692,
-    "price_change_number": 0
+    "last_modified": 1798354694,
+    "price_change_number": 42726591
   },
   {
     "appid": 2426491,
     "name": "The Paper Arcade - MindField Master",
-    "last_modified": 1702603854,
-    "price_change_number": 0
+    "last_modified": 1798354720,
+    "price_change_number": 42726619
   },
   {
     "appid": 2426510,
@@ -226868,20 +226868,20 @@
   {
     "appid": 2426540,
     "name": "The Paper Arcade - Snake",
-    "last_modified": 1703183919,
-    "price_change_number": 0
+    "last_modified": 1798354774,
+    "price_change_number": 42726853
   },
   {
     "appid": 2426541,
     "name": "The Paper Arcade - Poker",
-    "last_modified": 1702603745,
-    "price_change_number": 0
+    "last_modified": 1798354771,
+    "price_change_number": 42726858
   },
   {
     "appid": 2426542,
     "name": "The Paper Arcade - Pinball",
-    "last_modified": 1702603781,
-    "price_change_number": 0
+    "last_modified": 1798354767,
+    "price_change_number": 42726617
   },
   {
     "appid": 2426680,
@@ -227516,14 +227516,14 @@
   {
     "appid": 2435550,
     "name": "Avalanca - Mythos",
-    "last_modified": 1703197517,
-    "price_change_number": 0
+    "last_modified": 1798354516,
+    "price_change_number": 42726891
   },
   {
     "appid": 2435551,
     "name": "Avalanca - Divinity: Belfy Bastion",
-    "last_modified": 1703183477,
-    "price_change_number": 0
+    "last_modified": 1798354725,
+    "price_change_number": 42726892
   },
   {
     "appid": 2435580,
@@ -273153,7 +273153,7 @@
     "appid": 3158830,
     "name": "叛军大小姐 - 泳装立绘  Nobility girl - swimwear suit",
     "last_modified": 1737517629,
-    "price_change_number": 35523927
+    "price_change_number": 42726563
   },
   {
     "appid": 3158890,
@@ -349370,7 +349370,7 @@
   {
     "appid": 4505630,
     "name": "ROBOTS EVERYWHERE! - Digital Extras",
-    "last_modified": 1796617438,
+    "last_modified": 1798351355,
     "price_change_number": 0
   },
   {
@@ -351254,13 +351254,13 @@
   {
     "appid": 4545980,
     "name": "Infinite Night - Mage",
-    "last_modified": 1775718376,
+    "last_modified": 1798350390,
     "price_change_number": 35115450
   },
   {
     "appid": 4545990,
     "name": "Infinite Night - Barbarian",
-    "last_modified": 1775718399,
+    "last_modified": 1798350416,
     "price_change_number": 35115464
   },
   {
@@ -371754,6 +371754,12 @@
     "price_change_number": 38155060
   },
   {
+    "appid": 5021160,
+    "name": "Winion Virus - Multiple Endings DLC",
+    "last_modified": 1798353125,
+    "price_change_number": 0
+  },
+  {
     "appid": 5021640,
     "name": "GOLF+ - Bellerive",
     "last_modified": 1792088985,
@@ -382184,7 +382190,7 @@
   {
     "appid": 5325150,
     "name": "LifeNook - High Resolution Graphics Pack",
-    "last_modified": 1796939441,
+    "last_modified": 1798353879,
     "price_change_number": 40726157
   },
   {
@@ -382820,7 +382826,7 @@
   {
     "appid": 5338860,
     "name": "Hakoniwa Base Ball - High School Mode",
-    "last_modified": 1797514131,
+    "last_modified": 1798360091,
     "price_change_number": 42342636
   },
   {
@@ -384674,19 +384680,19 @@
   {
     "appid": 5389010,
     "name": "Infinite Night 2 - Barbarian",
-    "last_modified": 1796001315,
+    "last_modified": 1798350441,
     "price_change_number": 41616633
   },
   {
     "appid": 5389020,
     "name": "Infinite Night 2 - Mage",
-    "last_modified": 1796001371,
+    "last_modified": 1798350468,
     "price_change_number": 42172438
   },
   {
     "appid": 5389030,
     "name": "Infinite Night 2 - Necromancer",
-    "last_modified": 1796001426,
+    "last_modified": 1798350492,
     "price_change_number": 42172447
   },
   {
@@ -391094,8 +391100,8 @@
   {
     "appid": 5521980,
     "name": "Deck'em Down - Aurelio the Golden Prince",
-    "last_modified": 1796700137,
-    "price_change_number": 0
+    "last_modified": 1798359666,
+    "price_change_number": 42728577
   },
   {
     "appid": 5521990,
@@ -394578,6 +394584,12 @@
     "price_change_number": 42408011
   },
   {
+    "appid": 5604490,
+    "name": "CRIMSON GATE - Supporter Pack",
+    "last_modified": 1798348289,
+    "price_change_number": 0
+  },
+  {
     "appid": 5604520,
     "name": "SHARD RUSH - カスタムマッチ",
     "last_modified": 1797565345,
@@ -395642,7 +395654,7 @@
   {
     "appid": 5632250,
     "name": "Zotenhold - Supporter Pack",
-    "last_modified": 1797034496,
+    "last_modified": 1798349342,
     "price_change_number": 41490220
   },
   {
@@ -396218,7 +396230,7 @@
   {
     "appid": 5644460,
     "name": "Zotenhold: The Drowned Coast",
-    "last_modified": 1797034328,
+    "last_modified": 1798349492,
     "price_change_number": 41722543
   },
   {
@@ -397220,7 +397232,7 @@
   {
     "appid": 5673260,
     "name": "打工环游记 - 环轨星站",
-    "last_modified": 1796646245,
+    "last_modified": 1798344698,
     "price_change_number": 41916637
   },
   {
@@ -399086,7 +399098,7 @@
   {
     "appid": 5779140,
     "name": "LifeNook - Moments in Bloom",
-    "last_modified": 1797511095,
+    "last_modified": 1798354005,
     "price_change_number": 41895497
   },
   {
@@ -399178,6 +399190,36 @@
     "name": "Creamy Ice Creams - Deluxe Skin Pack",
     "last_modified": 1797646329,
     "price_change_number": 42424641
+  },
+  {
+    "appid": 5781040,
+    "name": "Glitch: Living Patch — Season 2: Sweet Glitch",
+    "last_modified": 1798358310,
+    "price_change_number": 42728132
+  },
+  {
+    "appid": 5781050,
+    "name": "Glitch: Living Patch — Season 3: Neon Track",
+    "last_modified": 1798358333,
+    "price_change_number": 42728148
+  },
+  {
+    "appid": 5781110,
+    "name": "Glitch: Living Patch — Hero Pack: Glitch",
+    "last_modified": 1798358348,
+    "price_change_number": 42728156
+  },
+  {
+    "appid": 5781120,
+    "name": "Glitch: Living Patch — Hero Pack: Kubo",
+    "last_modified": 1798358361,
+    "price_change_number": 42728164
+  },
+  {
+    "appid": 5781130,
+    "name": "Glitch: Living Patch — Hero Pack: Drift",
+    "last_modified": 1798358373,
+    "price_change_number": 42728169
   },
   {
     "appid": 5781310,
@@ -400664,7 +400706,7 @@
   {
     "appid": 5843630,
     "name": "Desktop Fantasy Packs: Idle Auto Battler - Battle Pets Expansion",
-    "last_modified": 1797944415,
+    "last_modified": 1798357791,
     "price_change_number": 42552418
   },
   {
@@ -402166,6 +402208,12 @@
     "name": "BLOOD IRON - Supporter Pack",
     "last_modified": 1798242834,
     "price_change_number": 42686549
+  },
+  {
+    "appid": 5930150,
+    "name": "Creator Shelter - DLC Science",
+    "last_modified": 1798340763,
+    "price_change_number": 42722634
   },
   {
     "appid": 5930280,
