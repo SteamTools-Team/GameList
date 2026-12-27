@@ -2658,6 +2658,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 818910,
+    "name": "Scoopio Earth",
+    "last_modified": 1798325906,
+    "price_change_number": 0
+  },
+  {
     "appid": 819510,
     "name": "GLBasic SDK - A Multiplatform BASIC Compiler",
     "last_modified": 1716267530,
@@ -4232,8 +4238,8 @@
   {
     "appid": 1143750,
     "name": "VRocker",
-    "last_modified": 1798151056,
-    "price_change_number": 26287339
+    "last_modified": 1798283886,
+    "price_change_number": 42696634
   },
   {
     "appid": 1146380,
@@ -6710,7 +6716,7 @@
   {
     "appid": 1806340,
     "name": "MuGen - The Music Generator",
-    "last_modified": 1794421555,
+    "last_modified": 1798272721,
     "price_change_number": 42355172
   },
   {
@@ -6854,7 +6860,7 @@
   {
     "appid": 1858060,
     "name": "ImmaterialAI",
-    "last_modified": 1784080348,
+    "last_modified": 1798311555,
     "price_change_number": 26287339
   },
   {
@@ -8432,7 +8438,7 @@
   {
     "appid": 2490830,
     "name": "FantasySynth - GrooveBox",
-    "last_modified": 1797575630,
+    "last_modified": 1798338073,
     "price_change_number": 42355172
   },
   {
@@ -8546,7 +8552,7 @@
   {
     "appid": 2534870,
     "name": "Soundweave",
-    "last_modified": 1798143881,
+    "last_modified": 1798310690,
     "price_change_number": 42355172
   },
   {
@@ -10190,8 +10196,8 @@
   {
     "appid": 3300970,
     "name": "OpenDraft",
-    "last_modified": 1784320090,
-    "price_change_number": 34672985
+    "last_modified": 1798304191,
+    "price_change_number": 42707100
   },
   {
     "appid": 3302860,
@@ -11468,7 +11474,7 @@
   {
     "appid": 3853440,
     "name": "Astra: Your Virtual Assistant",
-    "last_modified": 1797983099,
+    "last_modified": 1798268545,
     "price_change_number": 0
   },
   {
@@ -11960,7 +11966,7 @@
   {
     "appid": 4018840,
     "name": "Montage",
-    "last_modified": 1792410349,
+    "last_modified": 1798328302,
     "price_change_number": 31003834
   },
   {
@@ -12080,7 +12086,7 @@
   {
     "appid": 4059160,
     "name": "Kenney Game Assets All-in-1",
-    "last_modified": 1796893918,
+    "last_modified": 1798284969,
     "price_change_number": 42355512
   },
   {
@@ -13368,6 +13374,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 4452100,
+    "name": "Input Bridge",
+    "last_modified": 1798289803,
+    "price_change_number": 0
+  },
+  {
     "appid": 4452260,
     "name": "Train Voice - Railway Announcer",
     "last_modified": 1778564790,
@@ -13526,7 +13538,7 @@
   {
     "appid": 4496300,
     "name": "SeizeControl",
-    "last_modified": 1797743311,
+    "last_modified": 1798262131,
     "price_change_number": 42355172
   },
   {
@@ -13934,7 +13946,7 @@
   {
     "appid": 4590700,
     "name": "HiFi Streamer Pro",
-    "last_modified": 1796410132,
+    "last_modified": 1798283194,
     "price_change_number": 42355172
   },
   {
@@ -14108,7 +14120,7 @@
   {
     "appid": 4636530,
     "name": "Glint Translator",
-    "last_modified": 1798235969,
+    "last_modified": 1798323415,
     "price_change_number": 42355172
   },
   {
@@ -14216,7 +14228,7 @@
   {
     "appid": 4672940,
     "name": "Melowrite",
-    "last_modified": 1797556660,
+    "last_modified": 1798291872,
     "price_change_number": 0
   },
   {
@@ -14408,7 +14420,7 @@
   {
     "appid": 4730490,
     "name": "Computer Revolution",
-    "last_modified": 1798174513,
+    "last_modified": 1798313678,
     "price_change_number": 42618477
   },
   {
@@ -14613,7 +14625,7 @@
     "appid": 4776250,
     "name": "PawPaint",
     "last_modified": 1796592344,
-    "price_change_number": 42145534
+    "price_change_number": 42709175
   },
   {
     "appid": 4778790,
@@ -14750,7 +14762,7 @@
   {
     "appid": 4813240,
     "name": "IKANDY: Music Visualizer",
-    "last_modified": 1794800753,
+    "last_modified": 1798333259,
     "price_change_number": 38261930
   },
   {
@@ -14768,7 +14780,7 @@
   {
     "appid": 4816770,
     "name": "jumpcutGG",
-    "last_modified": 1794672648,
+    "last_modified": 1798307126,
     "price_change_number": 42355172
   },
   {
@@ -14852,7 +14864,7 @@
   {
     "appid": 4841520,
     "name": "Cutesor - Cursor Studio",
-    "last_modified": 1798195842,
+    "last_modified": 1798294298,
     "price_change_number": 42355172
   },
   {
@@ -14864,7 +14876,7 @@
   {
     "appid": 4845440,
     "name": "Upscale Video Photo Image - Huiyu AI",
-    "last_modified": 1797326970,
+    "last_modified": 1798296294,
     "price_change_number": 0
   },
   {
@@ -14906,7 +14918,7 @@
   {
     "appid": 4851520,
     "name": "ShapesFoundry",
-    "last_modified": 1783689068,
+    "last_modified": 1798301013,
     "price_change_number": 37062601
   },
   {
@@ -15495,7 +15507,7 @@
     "appid": 4950520,
     "name": "Virtual Pager by K3N",
     "last_modified": 1798238809,
-    "price_change_number": 42672422
+    "price_change_number": 42692082
   },
   {
     "appid": 4952630,
@@ -15512,7 +15524,7 @@
   {
     "appid": 4953750,
     "name": "Huiyu AI Novel",
-    "last_modified": 1797101024,
+    "last_modified": 1798296462,
     "price_change_number": 42355172
   },
   {
@@ -15950,7 +15962,7 @@
   {
     "appid": 5027040,
     "name": "Lunora",
-    "last_modified": 1797728667,
+    "last_modified": 1798332543,
     "price_change_number": 42578391
   },
   {
@@ -15986,7 +15998,7 @@
   {
     "appid": 5040050,
     "name": "Notched",
-    "last_modified": 1797877020,
+    "last_modified": 1798301261,
     "price_change_number": 42607925
   },
   {
@@ -16094,7 +16106,7 @@
   {
     "appid": 5060050,
     "name": "Onmal",
-    "last_modified": 1798093244,
+    "last_modified": 1798298956,
     "price_change_number": 39804172
   },
   {
@@ -16124,7 +16136,7 @@
   {
     "appid": 5064900,
     "name": "Galaxy Audio Visualizer",
-    "last_modified": 1797560415,
+    "last_modified": 1798320417,
     "price_change_number": 42355172
   },
   {
@@ -16286,7 +16298,7 @@
   {
     "appid": 5093260,
     "name": "StreamSpook",
-    "last_modified": 1797868780,
+    "last_modified": 1798293585,
     "price_change_number": 42515456
   },
   {
@@ -16478,7 +16490,7 @@
   {
     "appid": 5135800,
     "name": "Vǫrðr Forge",
-    "last_modified": 1793343310,
+    "last_modified": 1798260256,
     "price_change_number": 0
   },
   {
@@ -17270,7 +17282,7 @@
   {
     "appid": 5352130,
     "name": "TrackCrafter",
-    "last_modified": 1797363438,
+    "last_modified": 1798298823,
     "price_change_number": 42355172
   },
   {
@@ -17378,7 +17390,7 @@
   {
     "appid": 5377580,
     "name": "Woof-Lands RPG",
-    "last_modified": 1798082903,
+    "last_modified": 1798262272,
     "price_change_number": 0
   },
   {
@@ -17672,7 +17684,7 @@
   {
     "appid": 5443470,
     "name": "Wallpets",
-    "last_modified": 1795653668,
+    "last_modified": 1798278707,
     "price_change_number": 39797135
   },
   {
@@ -17738,8 +17750,8 @@
   {
     "appid": 5459120,
     "name": "Ferrite Engine",
-    "last_modified": 1797437736,
-    "price_change_number": 0
+    "last_modified": 1798289073,
+    "price_change_number": 42700727
   },
   {
     "appid": 5461240,
@@ -17804,7 +17816,7 @@
   {
     "appid": 5476180,
     "name": "SceneVoice",
-    "last_modified": 1796655027,
+    "last_modified": 1798307565,
     "price_change_number": 0
   },
   {
@@ -18080,7 +18092,7 @@
   {
     "appid": 5552760,
     "name": "BlueTunes",
-    "last_modified": 1798222642,
+    "last_modified": 1798284118,
     "price_change_number": 42678833
   },
   {
@@ -18182,8 +18194,8 @@
   {
     "appid": 5573650,
     "name": "ProtoForge",
-    "last_modified": 1797542496,
-    "price_change_number": 0
+    "last_modified": 1798320850,
+    "price_change_number": 42714921
   },
   {
     "appid": 5573660,
@@ -18200,7 +18212,7 @@
   {
     "appid": 5573700,
     "name": "Gain3D",
-    "last_modified": 1797542516,
+    "last_modified": 1798280522,
     "price_change_number": 0
   },
   {
@@ -18596,7 +18608,7 @@
   {
     "appid": 5762770,
     "name": "3D Wallpaper Desktop - 3D桌面壁纸 - Huiyu AI",
-    "last_modified": 1798190853,
+    "last_modified": 1798296114,
     "price_change_number": 42666154
   },
   {
@@ -18608,7 +18620,7 @@
   {
     "appid": 5771560,
     "name": "3D Photo Image Convert and View - Huiyu AI",
-    "last_modified": 1797079438,
+    "last_modified": 1798296259,
     "price_change_number": 0
   },
   {
@@ -18632,8 +18644,8 @@
   {
     "appid": 5783210,
     "name": "Cursor Premier",
-    "last_modified": 1797046919,
-    "price_change_number": 0
+    "last_modified": 1798258379,
+    "price_change_number": 42691297
   },
   {
     "appid": 5792010,
@@ -18752,13 +18764,13 @@
   {
     "appid": 5828660,
     "name": "DriveSpace",
-    "last_modified": 1797978871,
+    "last_modified": 1798282166,
     "price_change_number": 0
   },
   {
     "appid": 5828810,
     "name": "Weather Report Pro",
-    "last_modified": 1797973123,
+    "last_modified": 1798283325,
     "price_change_number": 0
   },
   {
@@ -18818,7 +18830,7 @@
   {
     "appid": 5859280,
     "name": "3D AI Mind Map",
-    "last_modified": 1797947824,
+    "last_modified": 1798296370,
     "price_change_number": 0
   },
   {
