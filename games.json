@@ -90212,7 +90212,7 @@
   {
     "appid": 656220,
     "name": "Sorcerer's Dream",
-    "last_modified": 1798317582,
+    "last_modified": 1798361428,
     "price_change_number": 42355172
   },
   {
@@ -567123,7 +567123,7 @@
     "appid": 2655490,
     "name": "The King of Creation",
     "last_modified": 1798361125,
-    "price_change_number": 42729121
+    "price_change_number": 42729128
   },
   {
     "appid": 2655520,
@@ -592719,7 +592719,7 @@
     "appid": 2764420,
     "name": "Death ring",
     "last_modified": 1798361121,
-    "price_change_number": 29222913
+    "price_change_number": 42729124
   },
   {
     "appid": 2764460,
@@ -727718,7 +727718,7 @@
   {
     "appid": 3337130,
     "name": "RMF's Ragdoll Physics Experiments",
-    "last_modified": 1798281648,
+    "last_modified": 1798361679,
     "price_change_number": 0
   },
   {
@@ -832748,7 +832748,7 @@
   {
     "appid": 3799840,
     "name": "Tawa : Lost in Time",
-    "last_modified": 1796713381,
+    "last_modified": 1798361569,
     "price_change_number": 29379020
   },
   {
@@ -907478,7 +907478,7 @@
   {
     "appid": 4123050,
     "name": "小白人極彩決戰",
-    "last_modified": 1798354392,
+    "last_modified": 1798361572,
     "price_change_number": 42355172
   },
   {
@@ -1011734,7 +1011734,7 @@
   {
     "appid": 4592680,
     "name": "Mineral Zone",
-    "last_modified": 1798361001,
+    "last_modified": 1798361401,
     "price_change_number": 0
   },
   {
@@ -1017854,7 +1017854,7 @@
   {
     "appid": 4618460,
     "name": "Shadows of Gloaming",
-    "last_modified": 1798059453,
+    "last_modified": 1798361747,
     "price_change_number": 42355172
   },
   {
@@ -1040588,7 +1040588,7 @@
   {
     "appid": 4727230,
     "name": "修仙挂机传",
-    "last_modified": 1798357600,
+    "last_modified": 1798361389,
     "price_change_number": 42355172
   },
   {
@@ -1067732,7 +1067732,7 @@
   {
     "appid": 4856600,
     "name": "Juju",
-    "last_modified": 1798360024,
+    "last_modified": 1798361696,
     "price_change_number": 0
   },
   {
@@ -1125008,7 +1125008,7 @@
   {
     "appid": 5099040,
     "name": "The Obsidian Sun",
-    "last_modified": 1798349141,
+    "last_modified": 1798361389,
     "price_change_number": 0
   },
   {
@@ -1153184,7 +1153184,7 @@
   {
     "appid": 5230340,
     "name": "Kaiju Gladiators",
-    "last_modified": 1795110047,
+    "last_modified": 1798361492,
     "price_change_number": 0
   },
   {
@@ -1212158,7 +1212158,7 @@
   {
     "appid": 5523110,
     "name": "Elya:爱莉雅 · 桌宠引擎",
-    "last_modified": 1798322055,
+    "last_modified": 1798361752,
     "price_change_number": 42407964
   },
   {
@@ -1218440,7 +1218440,7 @@
   {
     "appid": 5553680,
     "name": "Undead States of America",
-    "last_modified": 1798327155,
+    "last_modified": 1798361707,
     "price_change_number": 0
   },
   {
@@ -1245686,7 +1245686,7 @@
   {
     "appid": 5696780,
     "name": "Path of Survivor",
-    "last_modified": 1798354856,
+    "last_modified": 1798361397,
     "price_change_number": 0
   },
   {
@@ -1247204,7 +1247204,7 @@
   {
     "appid": 5715400,
     "name": "Antillas",
-    "last_modified": 1798188833,
+    "last_modified": 1798361782,
     "price_change_number": 0
   },
   {
@@ -1250492,7 +1250492,7 @@
   {
     "appid": 5769630,
     "name": "bubba basketball",
-    "last_modified": 1798318582,
+    "last_modified": 1798361526,
     "price_change_number": 0
   },
   {
@@ -1257152,7 +1257152,7 @@
   {
     "appid": 5813700,
     "name": "Surprise Egg Shop Simulator",
-    "last_modified": 1798240075,
+    "last_modified": 1798361721,
     "price_change_number": 0
   },
   {
@@ -1260074,7 +1260074,7 @@
   {
     "appid": 5833710,
     "name": "Evolution",
-    "last_modified": 1797487658,
+    "last_modified": 1798361569,
     "price_change_number": 0
   },
   {
@@ -1264130,7 +1264130,7 @@
   {
     "appid": 5867240,
     "name": "CROSSWIRED",
-    "last_modified": 1798037637,
+    "last_modified": 1798361721,
     "price_change_number": 0
   },
   {
@@ -1265132,7 +1265132,7 @@
   {
     "appid": 5875270,
     "name": "Catherine the Great: Twilight Tide",
-    "last_modified": 1798345792,
+    "last_modified": 1798361652,
     "price_change_number": 0
   },
   {
@@ -1265187,6 +1265187,12 @@
     "appid": 5875740,
     "name": "High Defense",
     "last_modified": 1798071980,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5875810,
+    "name": "AI Buddy Character",
+    "last_modified": 1798361480,
     "price_change_number": 0
   },
   {
