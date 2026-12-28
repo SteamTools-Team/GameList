@@ -1112,7 +1112,7 @@
   {
     "appid": 498310,
     "name": "RPG in a Box",
-    "last_modified": 1797390240,
+    "last_modified": 1798425685,
     "price_change_number": 42355172
   },
   {
@@ -4586,7 +4586,7 @@
   {
     "appid": 1202360,
     "name": "VR Gigapixel Gallery",
-    "last_modified": 1795516987,
+    "last_modified": 1798378150,
     "price_change_number": 26287339
   },
   {
@@ -6482,7 +6482,7 @@
   {
     "appid": 1743370,
     "name": "Infinite Widgets",
-    "last_modified": 1798243039,
+    "last_modified": 1798382138,
     "price_change_number": 42355172
   },
   {
@@ -7784,7 +7784,7 @@
   {
     "appid": 2252720,
     "name": "Volcano Simulator",
-    "last_modified": 1797127781,
+    "last_modified": 1798397596,
     "price_change_number": 0
   },
   {
@@ -9356,7 +9356,7 @@
   {
     "appid": 2899310,
     "name": "Card Engine",
-    "last_modified": 1797427035,
+    "last_modified": 1798387871,
     "price_change_number": 42355172
   },
   {
@@ -10190,14 +10190,14 @@
   {
     "appid": 3293390,
     "name": "Blank Wallpaper",
-    "last_modified": 1771286110,
+    "last_modified": 1798376187,
     "price_change_number": 42355172
   },
   {
     "appid": 3300970,
     "name": "OpenDraft",
     "last_modified": 1798304191,
-    "price_change_number": 42707100
+    "price_change_number": 42751035
   },
   {
     "appid": 3302860,
@@ -10574,7 +10574,7 @@
   {
     "appid": 3459000,
     "name": "MyClipboard",
-    "last_modified": 1798243090,
+    "last_modified": 1798382208,
     "price_change_number": 42355172
   },
   {
@@ -10814,7 +10814,7 @@
   {
     "appid": 3593120,
     "name": "Blastr - Soundboard",
-    "last_modified": 1797874099,
+    "last_modified": 1798393053,
     "price_change_number": 33639188
   },
   {
@@ -11474,7 +11474,7 @@
   {
     "appid": 3853440,
     "name": "Astra: Your Virtual Assistant",
-    "last_modified": 1798268545,
+    "last_modified": 1798381862,
     "price_change_number": 0
   },
   {
@@ -13070,7 +13070,7 @@
   {
     "appid": 4341170,
     "name": "upeum",
-    "last_modified": 1797087037,
+    "last_modified": 1798365742,
     "price_change_number": 42049400
   },
   {
@@ -13971,7 +13971,7 @@
     "appid": 4597050,
     "name": "Bot Creator Studio",
     "last_modified": 1794466233,
-    "price_change_number": 41715048
+    "price_change_number": 42742693
   },
   {
     "appid": 4597600,
@@ -14228,7 +14228,7 @@
   {
     "appid": 4672940,
     "name": "Melowrite",
-    "last_modified": 1798291872,
+    "last_modified": 1798392610,
     "price_change_number": 0
   },
   {
@@ -14918,7 +14918,7 @@
   {
     "appid": 4851520,
     "name": "ShapesFoundry",
-    "last_modified": 1798301013,
+    "last_modified": 1798365213,
     "price_change_number": 37062601
   },
   {
@@ -15052,6 +15052,12 @@
     "name": "AltusPixel",
     "last_modified": 1795301522,
     "price_change_number": 42355172
+  },
+  {
+    "appid": 4872280,
+    "name": "Phantom Desktop Engine（幻影桌面引擎）",
+    "last_modified": 1798385597,
+    "price_change_number": 0
   },
   {
     "appid": 4872710,
@@ -15548,7 +15554,7 @@
   {
     "appid": 4956400,
     "name": "Tilky Engine",
-    "last_modified": 1798189038,
+    "last_modified": 1798365690,
     "price_change_number": 41592878
   },
   {
@@ -15706,6 +15712,12 @@
     "name": "OverlayPulse",
     "last_modified": 1796525301,
     "price_change_number": 42355172
+  },
+  {
+    "appid": 4987930,
+    "name": "Simplest Shortcut Utility Wheel Plus",
+    "last_modified": 1798390650,
+    "price_change_number": 0
   },
   {
     "appid": 4988660,
@@ -15890,7 +15902,7 @@
   {
     "appid": 5013880,
     "name": "MythTunes: OST, Lofi & BGM Player",
-    "last_modified": 1796820311,
+    "last_modified": 1798364433,
     "price_change_number": 42355172
   },
   {
@@ -16106,7 +16118,7 @@
   {
     "appid": 5060050,
     "name": "Onmal",
-    "last_modified": 1798298956,
+    "last_modified": 1798411398,
     "price_change_number": 39804172
   },
   {
@@ -16154,7 +16166,7 @@
   {
     "appid": 5065200,
     "name": "Beyvio: Data Video Maker",
-    "last_modified": 1798174912,
+    "last_modified": 1798414279,
     "price_change_number": 0
   },
   {
@@ -16256,13 +16268,13 @@
   {
     "appid": 5083650,
     "name": "ShiGuang",
-    "last_modified": 1797670181,
+    "last_modified": 1798386703,
     "price_change_number": 42355172
   },
   {
     "appid": 5084690,
     "name": "PixPipeline",
-    "last_modified": 1797248707,
+    "last_modified": 1798369642,
     "price_change_number": 0
   },
   {
@@ -16298,7 +16310,7 @@
   {
     "appid": 5093260,
     "name": "StreamSpook",
-    "last_modified": 1798293585,
+    "last_modified": 1798380892,
     "price_change_number": 42515456
   },
   {
@@ -17288,7 +17300,7 @@
   {
     "appid": 5352510,
     "name": "Game Translation",
-    "last_modified": 1795340125,
+    "last_modified": 1798415612,
     "price_change_number": 41899662
   },
   {
@@ -17306,7 +17318,7 @@
   {
     "appid": 5354360,
     "name": "VTuberPro Workstation",
-    "last_modified": 1797976271,
+    "last_modified": 1798392291,
     "price_change_number": 42355172
   },
   {
@@ -17390,7 +17402,7 @@
   {
     "appid": 5377580,
     "name": "Woof-Lands RPG",
-    "last_modified": 1798344325,
+    "last_modified": 1798395965,
     "price_change_number": 0
   },
   {
@@ -17420,7 +17432,7 @@
   {
     "appid": 5383350,
     "name": "Prolumi: Project Room",
-    "last_modified": 1794378627,
+    "last_modified": 1798377497,
     "price_change_number": 42355172
   },
   {
@@ -17700,6 +17712,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5449130,
+    "name": "Desker",
+    "last_modified": 1798421697,
+    "price_change_number": 0
+  },
+  {
     "appid": 5449760,
     "name": "MYTHOS: Local Media Intelligence",
     "last_modified": 1798106529,
@@ -17781,6 +17799,12 @@
     "appid": 5465770,
     "name": "StillGlyph",
     "last_modified": 1794347332,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5466240,
+    "name": "PhotoHelm",
+    "last_modified": 1798412973,
     "price_change_number": 0
   },
   {
@@ -17942,13 +17966,13 @@
   {
     "appid": 5521270,
     "name": "LingoCrew",
-    "last_modified": 1798113548,
+    "last_modified": 1798389009,
     "price_change_number": 42635793
   },
   {
     "appid": 5521660,
     "name": "Ashwood Studio",
-    "last_modified": 1797994233,
+    "last_modified": 1798420635,
     "price_change_number": 0
   },
   {
@@ -18188,7 +18212,7 @@
   {
     "appid": 5571530,
     "name": "Universal Gamepad",
-    "last_modified": 1798029957,
+    "last_modified": 1798376291,
     "price_change_number": 0
   },
   {
@@ -18310,6 +18334,12 @@
     "name": "Crosshairs",
     "last_modified": 1796028323,
     "price_change_number": 41646081
+  },
+  {
+    "appid": 5596260,
+    "name": "Pawfect VR Input",
+    "last_modified": 1798364010,
+    "price_change_number": 0
   },
   {
     "appid": 5596390,
@@ -18613,8 +18643,8 @@
   },
   {
     "appid": 5770110,
-    "name": "GameClip Lab",
-    "last_modified": 1797889016,
+    "name": "GameClip Lab: Video Tagging Software",
+    "last_modified": 1798413663,
     "price_change_number": 0
   },
   {
@@ -18792,6 +18822,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5838280,
+    "name": "OpenAlchemy Studio",
+    "last_modified": 1798423798,
+    "price_change_number": 41971753
+  },
+  {
     "appid": 5838950,
     "name": "Brightowl: Game Gamma & Brightness",
     "last_modified": 1797961239,
@@ -18824,7 +18860,7 @@
   {
     "appid": 5851520,
     "name": "DediForge",
-    "last_modified": 1798069900,
+    "last_modified": 1798364796,
     "price_change_number": 0
   },
   {
