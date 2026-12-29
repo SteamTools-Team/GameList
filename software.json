@@ -7047,7 +7047,7 @@
     "appid": 1918330,
     "name": "Interactive Fiction and Adventure Creator (IFAC)",
     "last_modified": 1763731398,
-    "price_change_number": 42407956
+    "price_change_number": 42784704
   },
   {
     "appid": 1920760,
@@ -8038,6 +8038,12 @@
     "name": "AniCursor",
     "last_modified": 1742964863,
     "price_change_number": 35345245
+  },
+  {
+    "appid": 2339240,
+    "name": "GameVerse",
+    "last_modified": 1798476499,
+    "price_change_number": 40105302
   },
   {
     "appid": 2342350,
@@ -9500,7 +9506,7 @@
   {
     "appid": 2952530,
     "name": "PC Master Aim - Custom Crosshair Overlay",
-    "last_modified": 1797021094,
+    "last_modified": 1798497503,
     "price_change_number": 42355172
   },
   {
@@ -10298,8 +10304,8 @@
   {
     "appid": 3336490,
     "name": "Fantasy Planet Painter",
-    "last_modified": 1794193866,
-    "price_change_number": 42355172
+    "last_modified": 1798496035,
+    "price_change_number": 42791429
   },
   {
     "appid": 3337800,
@@ -10760,7 +10766,7 @@
   {
     "appid": 3562490,
     "name": "Text To Speech",
-    "last_modified": 1797868245,
+    "last_modified": 1798473669,
     "price_change_number": 42355172
   },
   {
@@ -10880,7 +10886,7 @@
   {
     "appid": 3619640,
     "name": "Before Peace",
-    "last_modified": 1796953369,
+    "last_modified": 1798500759,
     "price_change_number": 0
   },
   {
@@ -12896,7 +12902,7 @@
   {
     "appid": 4302640,
     "name": "rePad",
-    "last_modified": 1797876804,
+    "last_modified": 1798475010,
     "price_change_number": 0
   },
   {
@@ -13034,8 +13040,8 @@
   {
     "appid": 4335980,
     "name": "Innerpaint",
-    "last_modified": 1796161788,
-    "price_change_number": 42361598
+    "last_modified": 1798493895,
+    "price_change_number": 42790746
   },
   {
     "appid": 4336890,
@@ -13959,7 +13965,7 @@
     "appid": 4593020,
     "name": "Edge3",
     "last_modified": 1790853510,
-    "price_change_number": 42728793
+    "price_change_number": 42771452
   },
   {
     "appid": 4595970,
@@ -14354,7 +14360,7 @@
   {
     "appid": 4710770,
     "name": "Manga Archive Translator",
-    "last_modified": 1798177833,
+    "last_modified": 1798511996,
     "price_change_number": 42355172
   },
   {
@@ -14462,7 +14468,7 @@
   {
     "appid": 4741920,
     "name": "TREESY Planter",
-    "last_modified": 1795789374,
+    "last_modified": 1798491653,
     "price_change_number": 41563961
   },
   {
@@ -14714,7 +14720,7 @@
   {
     "appid": 4797490,
     "name": "CutBench: Local VOD Scrubber & Clip Maker",
-    "last_modified": 1795614770,
+    "last_modified": 1798474655,
     "price_change_number": 42355172
   },
   {
@@ -14882,7 +14888,7 @@
   {
     "appid": 4846040,
     "name": "Duel Card Studio",
-    "last_modified": 1797917924,
+    "last_modified": 1798439170,
     "price_change_number": 0
   },
   {
@@ -14919,7 +14925,7 @@
     "appid": 4851520,
     "name": "ShapesFoundry",
     "last_modified": 1798365213,
-    "price_change_number": 37062601
+    "price_change_number": 42784704
   },
   {
     "appid": 4852860,
@@ -15110,7 +15116,7 @@
   {
     "appid": 4881930,
     "name": "Goblin Forge — Game Localization Workbench",
-    "last_modified": 1797561729,
+    "last_modified": 1798441394,
     "price_change_number": 42374516
   },
   {
@@ -15519,7 +15525,7 @@
     "appid": 4952630,
     "name": "OOOPS SPALAH",
     "last_modified": 1797885238,
-    "price_change_number": 42524515
+    "price_change_number": 42784783
   },
   {
     "appid": 4952660,
@@ -15590,7 +15596,7 @@
   {
     "appid": 4960180,
     "name": "屏幕精灵",
-    "last_modified": 1798164962,
+    "last_modified": 1798438115,
     "price_change_number": 42355172
   },
   {
@@ -15734,7 +15740,7 @@
   {
     "appid": 4989400,
     "name": "Halo Wars Community Mod Tools",
-    "last_modified": 1797704897,
+    "last_modified": 1798494716,
     "price_change_number": 40632897
   },
   {
@@ -15926,7 +15932,7 @@
   {
     "appid": 5019780,
     "name": "RPG Portrait Generator",
-    "last_modified": 1795678652,
+    "last_modified": 1798458953,
     "price_change_number": 42085284
   },
   {
@@ -15968,7 +15974,7 @@
   {
     "appid": 5024600,
     "name": "Intend System",
-    "last_modified": 1798067588,
+    "last_modified": 1798513083,
     "price_change_number": 42355172
   },
   {
@@ -16011,7 +16017,7 @@
     "appid": 5040050,
     "name": "Notched",
     "last_modified": 1798301261,
-    "price_change_number": 42607925
+    "price_change_number": 42784788
   },
   {
     "appid": 5041070,
@@ -16022,7 +16028,7 @@
   {
     "appid": 5041220,
     "name": "kamicast",
-    "last_modified": 1797282521,
+    "last_modified": 1798454296,
     "price_change_number": 0
   },
   {
@@ -16166,7 +16172,7 @@
   {
     "appid": 5065200,
     "name": "Beyvio: Data Video Maker",
-    "last_modified": 1798414279,
+    "last_modified": 1798475124,
     "price_change_number": 0
   },
   {
@@ -16226,7 +16232,7 @@
   {
     "appid": 5075020,
     "name": "Little LUMI Model",
-    "last_modified": 1796116125,
+    "last_modified": 1798448045,
     "price_change_number": 41253026
   },
   {
@@ -16274,8 +16280,8 @@
   {
     "appid": 5084690,
     "name": "PixPipeline",
-    "last_modified": 1798369642,
-    "price_change_number": 0
+    "last_modified": 1798448676,
+    "price_change_number": 42767284
   },
   {
     "appid": 5086120,
@@ -16340,7 +16346,7 @@
   {
     "appid": 5100480,
     "name": "指針工房 Cursor Studio",
-    "last_modified": 1798184073,
+    "last_modified": 1798427283,
     "price_change_number": 0
   },
   {
@@ -16616,7 +16622,7 @@
   {
     "appid": 5180170,
     "name": "Chatt0",
-    "last_modified": 1797951685,
+    "last_modified": 1798461048,
     "price_change_number": 42605711
   },
   {
@@ -16630,6 +16636,12 @@
     "name": "Blinksplay",
     "last_modified": 1797381671,
     "price_change_number": 42355172
+  },
+  {
+    "appid": 5187100,
+    "name": "Wild Input",
+    "last_modified": 1798487534,
+    "price_change_number": 0
   },
   {
     "appid": 5187370,
@@ -16868,7 +16880,7 @@
   {
     "appid": 5252790,
     "name": "Guardian Beast",
-    "last_modified": 1798092692,
+    "last_modified": 1798503385,
     "price_change_number": 42418521
   },
   {
@@ -16940,7 +16952,7 @@
   {
     "appid": 5265680,
     "name": "Game Goose",
-    "last_modified": 1797249961,
+    "last_modified": 1798511612,
     "price_change_number": 0
   },
   {
@@ -17247,7 +17259,7 @@
     "appid": 5343730,
     "name": "DvD Player",
     "last_modified": 1796932096,
-    "price_change_number": 42646046
+    "price_change_number": 42801022
   },
   {
     "appid": 5344440,
@@ -17318,7 +17330,7 @@
   {
     "appid": 5354360,
     "name": "VTuberPro Workstation",
-    "last_modified": 1798392291,
+    "last_modified": 1798451964,
     "price_change_number": 42355172
   },
   {
@@ -17426,8 +17438,8 @@
   {
     "appid": 5381320,
     "name": "nuoxing",
-    "last_modified": 1797589333,
-    "price_change_number": 42579189
+    "last_modified": 1798467565,
+    "price_change_number": 42761774
   },
   {
     "appid": 5383350,
@@ -17523,7 +17535,7 @@
     "appid": 5409710,
     "name": "CO-OP Comms",
     "last_modified": 1797295706,
-    "price_change_number": 42225357
+    "price_change_number": 42784742
   },
   {
     "appid": 5412340,
@@ -17636,7 +17648,7 @@
   {
     "appid": 5433520,
     "name": "Desktop Hourglass",
-    "last_modified": 1795820364,
+    "last_modified": 1798479774,
     "price_change_number": 0
   },
   {
@@ -17660,7 +17672,7 @@
   {
     "appid": 5437580,
     "name": "WooferBeat",
-    "last_modified": 1798008093,
+    "last_modified": 1798448259,
     "price_change_number": 42355172
   },
   {
@@ -17714,7 +17726,7 @@
   {
     "appid": 5449130,
     "name": "Desker",
-    "last_modified": 1798421697,
+    "last_modified": 1798498137,
     "price_change_number": 0
   },
   {
@@ -17750,7 +17762,7 @@
   {
     "appid": 5457040,
     "name": "LagReaper",
-    "last_modified": 1797344691,
+    "last_modified": 1798501191,
     "price_change_number": 0
   },
   {
@@ -17864,7 +17876,7 @@
   {
     "appid": 5493950,
     "name": "FrameCinema VR Media Player",
-    "last_modified": 1797201222,
+    "last_modified": 1798512763,
     "price_change_number": 42178225
   },
   {
@@ -17888,7 +17900,7 @@
   {
     "appid": 5499270,
     "name": "Foldaria",
-    "last_modified": 1795983020,
+    "last_modified": 1798497638,
     "price_change_number": 41949019
   },
   {
@@ -18146,7 +18158,7 @@
   {
     "appid": 5558760,
     "name": "CeBo Translator",
-    "last_modified": 1796422711,
+    "last_modified": 1798505384,
     "price_change_number": 0
   },
   {
@@ -18417,7 +18429,7 @@
     "appid": 5630900,
     "name": "LumaFrameVR",
     "last_modified": 1797932601,
-    "price_change_number": 42203235
+    "price_change_number": 42784771
   },
   {
     "appid": 5633310,
@@ -18447,7 +18459,7 @@
     "appid": 5638830,
     "name": "VVid",
     "last_modified": 1797702320,
-    "price_change_number": 42211005
+    "price_change_number": 42784723
   },
   {
     "appid": 5639850,
@@ -18518,8 +18530,8 @@
   {
     "appid": 5649650,
     "name": "KFCO - Korean Flower Card Oracle",
-    "last_modified": 1796175256,
-    "price_change_number": 0
+    "last_modified": 1798475988,
+    "price_change_number": 42781858
   },
   {
     "appid": 5654960,
@@ -18548,8 +18560,8 @@
   {
     "appid": 5664040,
     "name": "VoiceDrift",
-    "last_modified": 1798147967,
-    "price_change_number": 0
+    "last_modified": 1798508360,
+    "price_change_number": 42776048
   },
   {
     "appid": 5666330,
@@ -18560,7 +18572,7 @@
   {
     "appid": 5668090,
     "name": "WhiskerRoam: Desktop Cat",
-    "last_modified": 1797457866,
+    "last_modified": 1798508656,
     "price_change_number": 0
   },
   {
@@ -18644,8 +18656,8 @@
   {
     "appid": 5770110,
     "name": "GameClip Lab: Video Tagging Software",
-    "last_modified": 1798413663,
-    "price_change_number": 0
+    "last_modified": 1798484414,
+    "price_change_number": 42786872
   },
   {
     "appid": 5771560,
@@ -18656,7 +18668,7 @@
   {
     "appid": 5774180,
     "name": "DiscordBotForge [DBF]",
-    "last_modified": 1797715913,
+    "last_modified": 1798494707,
     "price_change_number": 0
   },
   {
@@ -18680,8 +18692,8 @@
   {
     "appid": 5792010,
     "name": "TM: 14-in-1 3D No-Code Game Engine Studio",
-    "last_modified": 1797971504,
-    "price_change_number": 0
+    "last_modified": 1798466303,
+    "price_change_number": 42776062
   },
   {
     "appid": 5792520,
@@ -18740,7 +18752,7 @@
   {
     "appid": 5808830,
     "name": "MapNerd",
-    "last_modified": 1798137911,
+    "last_modified": 1798486157,
     "price_change_number": 0
   },
   {
@@ -18885,6 +18897,12 @@
     "appid": 5870100,
     "name": "GiliPaint",
     "last_modified": 1798008839,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5873260,
+    "name": "Waifu Desktop Companion",
+    "last_modified": 1798499152,
     "price_change_number": 0
   },
   {
