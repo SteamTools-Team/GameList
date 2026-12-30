@@ -399,7 +399,7 @@
     "appid": 347400,
     "name": "001 Game Creator: 2026 Edition",
     "last_modified": 1797287900,
-    "price_change_number": 42355172
+    "price_change_number": 42841977
   },
   {
     "appid": 348200,
@@ -1746,6 +1746,12 @@
     "price_change_number": 26287339
   },
   {
+    "appid": 622290,
+    "name": "AVOlight Space Multi Screen Video Wall Slideshow Media Player",
+    "last_modified": 1798590062,
+    "price_change_number": 42841028
+  },
+  {
     "appid": 622300,
     "name": "theViewer",
     "last_modified": 1549542697,
@@ -2661,7 +2667,7 @@
     "appid": 818910,
     "name": "Scoopio Earth",
     "last_modified": 1798325906,
-    "price_change_number": 0
+    "price_change_number": 42842544
   },
   {
     "appid": 819510,
@@ -3536,7 +3542,7 @@
   {
     "appid": 1018680,
     "name": "Screenbits - Screen Recorder",
-    "last_modified": 1791914652,
+    "last_modified": 1798540618,
     "price_change_number": 42355172
   },
   {
@@ -4071,7 +4077,7 @@
     "appid": 1103140,
     "name": "Reverie: Audio Visualizer",
     "last_modified": 1797602750,
-    "price_change_number": 42355172
+    "price_change_number": 42829067
   },
   {
     "appid": 1104270,
@@ -5378,7 +5384,7 @@
   {
     "appid": 1416190,
     "name": "Fatiao Agent",
-    "last_modified": 1798214297,
+    "last_modified": 1798551654,
     "price_change_number": 42355172
   },
   {
@@ -6255,7 +6261,7 @@
     "appid": 1674730,
     "name": "RGByte",
     "last_modified": 1721312274,
-    "price_change_number": 39749997
+    "price_change_number": 42827251
   },
   {
     "appid": 1675910,
@@ -6272,7 +6278,7 @@
   {
     "appid": 1681150,
     "name": "Kagami Forge",
-    "last_modified": 1794379267,
+    "last_modified": 1798570438,
     "price_change_number": 40822904
   },
   {
@@ -7539,7 +7545,7 @@
     "appid": 2158670,
     "name": "RPG Architect",
     "last_modified": 1795125524,
-    "price_change_number": 42355172
+    "price_change_number": 42832500
   },
   {
     "appid": 2162380,
@@ -7750,12 +7756,6 @@
     "name": "ComputerKeyboard",
     "last_modified": 1796590926,
     "price_change_number": 42355172
-  },
-  {
-    "appid": 2241940,
-    "name": "MMDEngine",
-    "last_modified": 1785512641,
-    "price_change_number": 34222875
   },
   {
     "appid": 2242470,
@@ -8042,7 +8042,7 @@
   {
     "appid": 2339240,
     "name": "GameVerse",
-    "last_modified": 1798476499,
+    "last_modified": 1798579737,
     "price_change_number": 40105302
   },
   {
@@ -10008,6 +10008,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 3194880,
+    "name": "Precise Aim",
+    "last_modified": 1798596874,
+    "price_change_number": 0
+  },
+  {
     "appid": 3195040,
     "name": "Multiplicity 4",
     "last_modified": 1758034199,
@@ -10202,7 +10208,7 @@
   {
     "appid": 3300970,
     "name": "OpenDraft",
-    "last_modified": 1798304191,
+    "last_modified": 1798579461,
     "price_change_number": 42751035
   },
   {
@@ -11216,7 +11222,7 @@
   {
     "appid": 3766900,
     "name": "English Boost",
-    "last_modified": 1796800423,
+    "last_modified": 1798593779,
     "price_change_number": 42355172
   },
   {
@@ -11480,7 +11486,7 @@
   {
     "appid": 3853440,
     "name": "Astra: Your Virtual Assistant",
-    "last_modified": 1798381862,
+    "last_modified": 1798569123,
     "price_change_number": 0
   },
   {
@@ -11570,7 +11576,7 @@
   {
     "appid": 3885340,
     "name": "Project AIRI",
-    "last_modified": 1794687058,
+    "last_modified": 1798562126,
     "price_change_number": 40956581
   },
   {
@@ -12416,7 +12422,7 @@
   {
     "appid": 4151850,
     "name": "GDD Creator",
-    "last_modified": 1797512285,
+    "last_modified": 1798574254,
     "price_change_number": 32015170
   },
   {
@@ -13389,7 +13395,7 @@
     "appid": 4452260,
     "name": "Train Voice - Railway Announcer",
     "last_modified": 1778564790,
-    "price_change_number": 39938179
+    "price_change_number": 42823384
   },
   {
     "appid": 4453150,
@@ -13760,7 +13766,7 @@
   {
     "appid": 4539570,
     "name": "OVR Space Dragger",
-    "last_modified": 1797483510,
+    "last_modified": 1798584230,
     "price_change_number": 34522513
   },
   {
@@ -13898,7 +13904,7 @@
   {
     "appid": 4575780,
     "name": "PortalDesk",
-    "last_modified": 1795103250,
+    "last_modified": 1798580572,
     "price_change_number": 41269056
   },
   {
@@ -13988,7 +13994,7 @@
   {
     "appid": 4597650,
     "name": "MİTOS VERSA",
-    "last_modified": 1798219818,
+    "last_modified": 1798532148,
     "price_change_number": 0
   },
   {
@@ -14120,7 +14126,7 @@
   {
     "appid": 4633300,
     "name": "Cursor Charm",
-    "last_modified": 1792177419,
+    "last_modified": 1798574547,
     "price_change_number": 42355172
   },
   {
@@ -14360,7 +14366,7 @@
   {
     "appid": 4710770,
     "name": "Manga Archive Translator",
-    "last_modified": 1798511996,
+    "last_modified": 1798513364,
     "price_change_number": 42355172
   },
   {
@@ -14432,7 +14438,7 @@
   {
     "appid": 4732830,
     "name": "Ra Engine",
-    "last_modified": 1789744495,
+    "last_modified": 1798594358,
     "price_change_number": 0
   },
   {
@@ -14637,7 +14643,7 @@
     "appid": 4778790,
     "name": "KADYX",
     "last_modified": 1785222962,
-    "price_change_number": 40096038
+    "price_change_number": 42815749
   },
   {
     "appid": 4779170,
@@ -14654,7 +14660,7 @@
   {
     "appid": 4787760,
     "name": "VantGrid",
-    "last_modified": 1797624788,
+    "last_modified": 1798590444,
     "price_change_number": 42355172
   },
   {
@@ -14792,7 +14798,7 @@
   {
     "appid": 4817110,
     "name": "RPG Reactor",
-    "last_modified": 1798135208,
+    "last_modified": 1798515975,
     "price_change_number": 0
   },
   {
@@ -16346,7 +16352,7 @@
   {
     "appid": 5100480,
     "name": "指針工房 Cursor Studio",
-    "last_modified": 1798427283,
+    "last_modified": 1798532198,
     "price_change_number": 0
   },
   {
@@ -16640,7 +16646,7 @@
   {
     "appid": 5187100,
     "name": "Wild Input",
-    "last_modified": 1798487534,
+    "last_modified": 1798552831,
     "price_change_number": 0
   },
   {
@@ -16748,7 +16754,7 @@
   {
     "appid": 5227410,
     "name": "RealSub",
-    "last_modified": 1796725497,
+    "last_modified": 1798528092,
     "price_change_number": 41963697
   },
   {
@@ -16952,7 +16958,7 @@
   {
     "appid": 5265680,
     "name": "Game Goose",
-    "last_modified": 1798511612,
+    "last_modified": 1798528370,
     "price_change_number": 0
   },
   {
@@ -17036,7 +17042,7 @@
   {
     "appid": 5287030,
     "name": "Artificial Idiot Novel Editor",
-    "last_modified": 1796117326,
+    "last_modified": 1798518142,
     "price_change_number": 0
   },
   {
@@ -17253,7 +17259,7 @@
     "appid": 5343530,
     "name": "Mission Situational Awareness",
     "last_modified": 1794599097,
-    "price_change_number": 41015879
+    "price_change_number": 42841711
   },
   {
     "appid": 5343730,
@@ -17295,7 +17301,7 @@
     "appid": 5350760,
     "name": "ABBrew - Advanced Audiobook Converter",
     "last_modified": 1797986541,
-    "price_change_number": 42576007
+    "price_change_number": 42827284
   },
   {
     "appid": 5351770,
@@ -17318,8 +17324,8 @@
   {
     "appid": 5352660,
     "name": "Arrange & Restore",
-    "last_modified": 1797204014,
-    "price_change_number": 42211259
+    "last_modified": 1798576093,
+    "price_change_number": 42833087
   },
   {
     "appid": 5353720,
@@ -17462,7 +17468,7 @@
   {
     "appid": 5385770,
     "name": "N2 Bevy Editor",
-    "last_modified": 1797513184,
+    "last_modified": 1798562256,
     "price_change_number": 42335410
   },
   {
@@ -17518,6 +17524,12 @@
     "name": "Debounce: Double Click & Key Chatter Fix",
     "last_modified": 1793714852,
     "price_change_number": 42355172
+  },
+  {
+    "appid": 5404870,
+    "name": "PonyVox",
+    "last_modified": 1798516570,
+    "price_change_number": 0
   },
   {
     "appid": 5405100,
@@ -17672,7 +17684,7 @@
   {
     "appid": 5437580,
     "name": "WooferBeat",
-    "last_modified": 1798448259,
+    "last_modified": 1798585807,
     "price_change_number": 42355172
   },
   {
@@ -17852,7 +17864,7 @@
   {
     "appid": 5476180,
     "name": "SceneVoice",
-    "last_modified": 1798307565,
+    "last_modified": 1798592338,
     "price_change_number": 0
   },
   {
@@ -18039,7 +18051,7 @@
     "appid": 5538840,
     "name": "ButtonBox",
     "last_modified": 1798246730,
-    "price_change_number": 42269794
+    "price_change_number": 42827318
   },
   {
     "appid": 5540160,
@@ -18201,7 +18213,7 @@
     "appid": 5564900,
     "name": "CastCorner",
     "last_modified": 1797976870,
-    "price_change_number": 42570835
+    "price_change_number": 42827264
   },
   {
     "appid": 5566390,
@@ -18327,12 +18339,12 @@
     "appid": 5586760,
     "name": "CHARON DOT PAINT",
     "last_modified": 1798002311,
-    "price_change_number": 42582737
+    "price_change_number": 42827266
   },
   {
     "appid": 5587960,
     "name": "Desktop Terrarium: Companion Engine",
-    "last_modified": 1798164804,
+    "last_modified": 1798598192,
     "price_change_number": 0
   },
   {
@@ -18542,8 +18554,8 @@
   {
     "appid": 5655400,
     "name": "GOLDEN ERA GE-87",
-    "last_modified": 1798121201,
-    "price_change_number": 0
+    "last_modified": 1798563779,
+    "price_change_number": 42825380
   },
   {
     "appid": 5660140,
@@ -18560,7 +18572,7 @@
   {
     "appid": 5664040,
     "name": "VoiceDrift",
-    "last_modified": 1798508360,
+    "last_modified": 1798597465,
     "price_change_number": 42776048
   },
   {
@@ -18698,8 +18710,8 @@
   {
     "appid": 5792520,
     "name": "PM: 23-in-1 2D Sprite & Tile Generator Studio",
-    "last_modified": 1797970702,
-    "price_change_number": 0
+    "last_modified": 1798549048,
+    "price_change_number": 42816934
   },
   {
     "appid": 5792720,
@@ -18747,6 +18759,12 @@
     "appid": 5801680,
     "name": "LCD to CRT",
     "last_modified": 1797581375,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5802050,
+    "name": "Deskvas",
+    "last_modified": 1798551093,
     "price_change_number": 0
   },
   {
@@ -18909,6 +18927,18 @@
     "appid": 5886030,
     "name": "Bathroom Planner 3D",
     "last_modified": 1798228249,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5886230,
+    "name": "RADIAL BEAT MAKER",
+    "last_modified": 1798519682,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5906020,
+    "name": "Fennrivo Avatar Studio",
+    "last_modified": 1798582646,
     "price_change_number": 0
   }
 ]
