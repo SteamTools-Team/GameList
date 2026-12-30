@@ -399,7 +399,7 @@
     "appid": 347400,
     "name": "001 Game Creator: 2026 Edition",
     "last_modified": 1797287900,
-    "price_change_number": 42841977
+    "price_change_number": 42849420
   },
   {
     "appid": 348200,
@@ -3116,7 +3116,7 @@
   {
     "appid": 939920,
     "name": "FaceFun",
-    "last_modified": 1624320164,
+    "last_modified": 1798638951,
     "price_change_number": 26287339
   },
   {
@@ -3308,7 +3308,7 @@
   {
     "appid": 979710,
     "name": "Easy Pose",
-    "last_modified": 1780316590,
+    "last_modified": 1798641182,
     "price_change_number": 42388134
   },
   {
@@ -5234,7 +5234,7 @@
   {
     "appid": 1366950,
     "name": "Driver4VR",
-    "last_modified": 1717430067,
+    "last_modified": 1798635739,
     "price_change_number": 39019603
   },
   {
@@ -5841,7 +5841,7 @@
     "appid": 1544600,
     "name": "JS Page",
     "last_modified": 1693634086,
-    "price_change_number": 29993100
+    "price_change_number": 42884132
   },
   {
     "appid": 1547920,
@@ -8042,7 +8042,7 @@
   {
     "appid": 2339240,
     "name": "GameVerse",
-    "last_modified": 1798579737,
+    "last_modified": 1798625379,
     "price_change_number": 40105302
   },
   {
@@ -8786,7 +8786,7 @@
   {
     "appid": 2622140,
     "name": "[Virtual Handheld] Non-VR in VR Gaming Toolkit",
-    "last_modified": 1797969820,
+    "last_modified": 1798656860,
     "price_change_number": 42355172
   },
   {
@@ -9932,7 +9932,7 @@
   {
     "appid": 3148140,
     "name": "Weave 3D",
-    "last_modified": 1797763576,
+    "last_modified": 1798660887,
     "price_change_number": 0
   },
   {
@@ -11378,7 +11378,7 @@
   {
     "appid": 3825980,
     "name": "Racelink",
-    "last_modified": 1795743757,
+    "last_modified": 1798668472,
     "price_change_number": 42355172
   },
   {
@@ -11576,7 +11576,7 @@
   {
     "appid": 3885340,
     "name": "Project AIRI",
-    "last_modified": 1798562126,
+    "last_modified": 1798618091,
     "price_change_number": 40956581
   },
   {
@@ -11792,8 +11792,8 @@
   {
     "appid": 3956290,
     "name": "Toys for the FX Artist",
-    "last_modified": 1797435358,
-    "price_change_number": 0
+    "last_modified": 1798617679,
+    "price_change_number": 42854198
   },
   {
     "appid": 3960310,
@@ -13364,7 +13364,7 @@
   {
     "appid": 4444290,
     "name": "Crosshair Control",
-    "last_modified": 1772717219,
+    "last_modified": 1798649608,
     "price_change_number": 34324912
   },
   {
@@ -13628,7 +13628,7 @@
   {
     "appid": 4509390,
     "name": "◒ Mini Motion Animator",
-    "last_modified": 1798001268,
+    "last_modified": 1798651206,
     "price_change_number": 0
   },
   {
@@ -14169,7 +14169,7 @@
     "appid": 4654080,
     "name": "BREADBOARD 3D",
     "last_modified": 1778886489,
-    "price_change_number": 41407470
+    "price_change_number": 42874404
   },
   {
     "appid": 4656350,
@@ -15794,8 +15794,8 @@
   {
     "appid": 4994050,
     "name": "MotionAnchor 3D 晕动症缓解软件",
-    "last_modified": 1789664102,
-    "price_change_number": 42355172
+    "last_modified": 1798612990,
+    "price_change_number": 42851797
   },
   {
     "appid": 4994310,
@@ -15974,7 +15974,7 @@
   {
     "appid": 5024590,
     "name": "HyperION DAW",
-    "last_modified": 1796616519,
+    "last_modified": 1798665049,
     "price_change_number": 38163601
   },
   {
@@ -16070,7 +16070,7 @@
   {
     "appid": 5044450,
     "name": "Spiroshader",
-    "last_modified": 1795812654,
+    "last_modified": 1798660551,
     "price_change_number": 40954088
   },
   {
@@ -16226,7 +16226,7 @@
   {
     "appid": 5074880,
     "name": "FPS Performance Lab",
-    "last_modified": 1796769089,
+    "last_modified": 1798638795,
     "price_change_number": 42355172
   },
   {
@@ -16370,13 +16370,13 @@
   {
     "appid": 5103730,
     "name": "PitWal",
-    "last_modified": 1796089850,
+    "last_modified": 1798632746,
     "price_change_number": 40073143
   },
   {
     "appid": 5104700,
     "name": "Memnon: Give Your Games a Voice",
-    "last_modified": 1787525482,
+    "last_modified": 1798661323,
     "price_change_number": 0
   },
   {
@@ -16586,7 +16586,7 @@
   {
     "appid": 5165460,
     "name": "Monitor Tray",
-    "last_modified": 1796148024,
+    "last_modified": 1798601887,
     "price_change_number": 41980528
   },
   {
@@ -16886,7 +16886,7 @@
   {
     "appid": 5252790,
     "name": "Guardian Beast",
-    "last_modified": 1798503385,
+    "last_modified": 1798635609,
     "price_change_number": 42418521
   },
   {
@@ -17516,7 +17516,7 @@
   {
     "appid": 5398150,
     "name": "Battle SHIRYU",
-    "last_modified": 1795215426,
+    "last_modified": 1798605093,
     "price_change_number": 42418511
   },
   {
@@ -17541,6 +17541,12 @@
     "appid": 5406160,
     "name": "Achievehaus",
     "last_modified": 1795131180,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5408040,
+    "name": "Crosshair Alpha",
+    "last_modified": 1798650015,
     "price_change_number": 0
   },
   {
@@ -17732,8 +17738,8 @@
   {
     "appid": 5447540,
     "name": "Movie Deck For Plex",
-    "last_modified": 1797458009,
-    "price_change_number": 0
+    "last_modified": 1798652239,
+    "price_change_number": 42873559
   },
   {
     "appid": 5449130,
@@ -17912,7 +17918,7 @@
   {
     "appid": 5499270,
     "name": "Foldaria",
-    "last_modified": 1798497638,
+    "last_modified": 1798664156,
     "price_change_number": 41949019
   },
   {
@@ -17996,7 +18002,7 @@
   {
     "appid": 5521660,
     "name": "Ashwood Studio",
-    "last_modified": 1798420635,
+    "last_modified": 1798641642,
     "price_change_number": 0
   },
   {
@@ -18344,7 +18350,7 @@
   {
     "appid": 5587960,
     "name": "Desktop Terrarium: Companion Engine",
-    "last_modified": 1798598192,
+    "last_modified": 1798621680,
     "price_change_number": 0
   },
   {
@@ -18362,7 +18368,7 @@
   {
     "appid": 5596260,
     "name": "Pawfect VR Input",
-    "last_modified": 1798364010,
+    "last_modified": 1798607547,
     "price_change_number": 0
   },
   {
@@ -18465,7 +18471,7 @@
     "appid": 5636750,
     "name": "Learn Japanese_Green Method_01 Nouns",
     "last_modified": 1798049691,
-    "price_change_number": 42606200
+    "price_change_number": 42874475
   },
   {
     "appid": 5638830,
@@ -18572,7 +18578,7 @@
   {
     "appid": 5664040,
     "name": "VoiceDrift",
-    "last_modified": 1798597465,
+    "last_modified": 1798645168,
     "price_change_number": 42776048
   },
   {
@@ -18584,8 +18590,8 @@
   {
     "appid": 5668090,
     "name": "WhiskerRoam: Desktop Cat",
-    "last_modified": 1798508656,
-    "price_change_number": 0
+    "last_modified": 1798625197,
+    "price_change_number": 42857785
   },
   {
     "appid": 5670110,
@@ -18610,6 +18616,12 @@
     "name": "BanditBox: Game Server Manager",
     "last_modified": 1797039712,
     "price_change_number": 41338042
+  },
+  {
+    "appid": 5677860,
+    "name": "Go3D VR Player",
+    "last_modified": 1798602637,
+    "price_change_number": 0
   },
   {
     "appid": 5678970,
@@ -18822,6 +18834,12 @@
     "price_change_number": 41915926
   },
   {
+    "appid": 5828570,
+    "name": "Cinema Pro",
+    "last_modified": 1798660378,
+    "price_change_number": 0
+  },
+  {
     "appid": 5828660,
     "name": "DriveSpace",
     "last_modified": 1798282166,
@@ -18939,6 +18957,12 @@
     "appid": 5906020,
     "name": "Fennrivo Avatar Studio",
     "last_modified": 1798582646,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5914920,
+    "name": "Bandsaw",
+    "last_modified": 1798612256,
     "price_change_number": 0
   }
 ]

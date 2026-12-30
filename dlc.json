@@ -7052,7 +7052,7 @@
   {
     "appid": 245580,
     "name": "DCS: Su-25 Flaming Cliffs",
-    "last_modified": 1797945660,
+    "last_modified": 1798625519,
     "price_change_number": 42355172
   },
   {
@@ -18812,7 +18812,7 @@
   {
     "appid": 367210,
     "name": "BADLAND: Game of the Year Edition - Digital Art Booklet & Ambient Soundtrack",
-    "last_modified": 1447373556,
+    "last_modified": 1798642994,
     "price_change_number": 27405818
   },
   {
@@ -246968,26 +246968,26 @@
   {
     "appid": 2731960,
     "name": "NARAKA: BLADEPOINT - Flying Squirrel",
-    "last_modified": 1767857211,
-    "price_change_number": 29222913
+    "last_modified": 1798654437,
+    "price_change_number": 42875069
   },
   {
     "appid": 2731970,
     "name": "NARAKA: BLADEPOINT - Phoenix Princess Pack",
-    "last_modified": 1767858231,
-    "price_change_number": 29222913
+    "last_modified": 1798654446,
+    "price_change_number": 42875082
   },
   {
     "appid": 2731980,
     "name": "NARAKA: BLADEPOINT - Iris' Whisper Pack",
-    "last_modified": 1767858049,
-    "price_change_number": 29222913
+    "last_modified": 1798654451,
+    "price_change_number": 42875085
   },
   {
     "appid": 2732000,
     "name": "NARAKA: BLADEPOINT - Gossamer Iris Pack",
-    "last_modified": 1767857569,
-    "price_change_number": 29222913
+    "last_modified": 1798654457,
+    "price_change_number": 42875094
   },
   {
     "appid": 2732040,
@@ -259892,7 +259892,7 @@
   {
     "appid": 2941670,
     "name": "Diplomacy is Not an Option - Wallpapers",
-    "last_modified": 1794334422,
+    "last_modified": 1798630523,
     "price_change_number": 42355172
   },
   {
@@ -284691,7 +284691,7 @@
     "appid": 3360350,
     "name": "Galeid. - 衣装追加パック",
     "last_modified": 1798073916,
-    "price_change_number": 42603806
+    "price_change_number": 42872138
   },
   {
     "appid": 3360450,
@@ -328382,31 +328382,31 @@
   {
     "appid": 4134830,
     "name": "FlashBoss - Spanish Pareto 1",
-    "last_modified": 1798571267,
+    "last_modified": 1798610832,
     "price_change_number": 42355172
   },
   {
     "appid": 4134850,
     "name": "FlashBoss - German Pareto 1",
-    "last_modified": 1798571356,
+    "last_modified": 1798611411,
     "price_change_number": 42355172
   },
   {
     "appid": 4134860,
     "name": "FlashBoss - German Pareto 2",
-    "last_modified": 1798571401,
+    "last_modified": 1798611496,
     "price_change_number": 42355172
   },
   {
     "appid": 4134870,
     "name": "FlashBoss - Spanish Pareto 2",
-    "last_modified": 1798571323,
+    "last_modified": 1798610919,
     "price_change_number": 42355172
   },
   {
     "appid": 4134880,
     "name": "FlashBoss - Spanish Core",
-    "last_modified": 1798571212,
+    "last_modified": 1798610746,
     "price_change_number": 42355172
   },
   {
@@ -329132,7 +329132,7 @@
   {
     "appid": 4149240,
     "name": "Eve of Spring",
-    "last_modified": 1796860843,
+    "last_modified": 1798641540,
     "price_change_number": 42069153
   },
   {
@@ -330146,7 +330146,7 @@
   {
     "appid": 4168170,
     "name": "Samurai Sheriffs Pinball",
-    "last_modified": 1765731284,
+    "last_modified": 1798654174,
     "price_change_number": 42355172
   },
   {
@@ -345716,19 +345716,19 @@
   {
     "appid": 4475030,
     "name": "FlashBoss - Italian Core",
-    "last_modified": 1798575788,
+    "last_modified": 1798612420,
     "price_change_number": 42355172
   },
   {
     "appid": 4475040,
     "name": "FlashBoss - Italian Pareto 1",
-    "last_modified": 1798575974,
+    "last_modified": 1798612501,
     "price_change_number": 42355172
   },
   {
     "appid": 4475050,
     "name": "FlashBoss - Italian Pareto 2",
-    "last_modified": 1798576085,
+    "last_modified": 1798638736,
     "price_change_number": 42355172
   },
   {
@@ -345746,19 +345746,19 @@
   {
     "appid": 4475080,
     "name": "FlashBoss - French Core",
-    "last_modified": 1798585483,
+    "last_modified": 1798611616,
     "price_change_number": 42355172
   },
   {
     "appid": 4475090,
     "name": "FlashBoss - French Pareto 1",
-    "last_modified": 1798585659,
+    "last_modified": 1798611718,
     "price_change_number": 42355172
   },
   {
     "appid": 4475100,
     "name": "FlashBoss - French Pareto 2",
-    "last_modified": 1798585829,
+    "last_modified": 1798611800,
     "price_change_number": 42355172
   },
   {
@@ -351078,6 +351078,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 4543810,
+    "name": "Who's My Manito? - ArtBook",
+    "last_modified": 1798642934,
+    "price_change_number": 42867886
+  },
+  {
     "appid": 4544040,
     "name": "BEYBLADE X EVOBATTLE X-OVER BOOSTER",
     "last_modified": 1784908555,
@@ -354158,43 +354164,43 @@
   {
     "appid": 4610440,
     "name": "LoopiaLike - Arcanist Character Pack",
-    "last_modified": 1779525510,
+    "last_modified": 1798662205,
     "price_change_number": 36631845
   },
   {
     "appid": 4610450,
     "name": "LoopiaLike - Shadow Blade Character Pack",
-    "last_modified": 1779525608,
+    "last_modified": 1798662229,
     "price_change_number": 36631845
   },
   {
     "appid": 4610460,
     "name": "LoopiaLike - Druid Character Pack",
-    "last_modified": 1779525687,
+    "last_modified": 1798662241,
     "price_change_number": 36631845
   },
   {
     "appid": 4610480,
     "name": "LoopiaLike - Wind Runner Character Pack",
-    "last_modified": 1779525748,
+    "last_modified": 1798662252,
     "price_change_number": 36631845
   },
   {
     "appid": 4610490,
     "name": "LoopiaLike - Geomancer Character Pack",
-    "last_modified": 1779525798,
+    "last_modified": 1798662264,
     "price_change_number": 36631845
   },
   {
     "appid": 4610500,
     "name": "LoopiaLike - Paladin Character Pack",
-    "last_modified": 1779525845,
+    "last_modified": 1798662275,
     "price_change_number": 36631845
   },
   {
     "appid": 4610510,
     "name": "LoopiaLike - Void Walker Character Pack",
-    "last_modified": 1779525896,
+    "last_modified": 1798662286,
     "price_change_number": 36631845
   },
   {
@@ -359838,6 +359844,30 @@
     "price_change_number": 42305952
   },
   {
+    "appid": 4749240,
+    "name": "Virtual Driving School - Rally Pack",
+    "last_modified": 1798602127,
+    "price_change_number": 0
+  },
+  {
+    "appid": 4749250,
+    "name": "Virtual Driving School - Grand Touring Pack",
+    "last_modified": 1798602137,
+    "price_change_number": 0
+  },
+  {
+    "appid": 4749260,
+    "name": "Virtual Driving School - Expedition Pack",
+    "last_modified": 1798602147,
+    "price_change_number": 0
+  },
+  {
+    "appid": 4749270,
+    "name": "Virtual Driving School - Camper Van Pack",
+    "last_modified": 1798602079,
+    "price_change_number": 0
+  },
+  {
     "appid": 4750190,
     "name": "White Rooms - Unlimited Stress Relief (Hints & Solutions)",
     "last_modified": 1787752116,
@@ -361886,7 +361916,7 @@
   {
     "appid": 4805650,
     "name": "Freelands - Supporter Pack",
-    "last_modified": 1785357585,
+    "last_modified": 1798636131,
     "price_change_number": 0
   },
   {
@@ -362319,7 +362349,7 @@
     "appid": 4817770,
     "name": "Maid Cafe Simulator - Yuki's Message & Voice Pack: I have something to report",
     "last_modified": 1795070749,
-    "price_change_number": 41252767
+    "price_change_number": 42848985
   },
   {
     "appid": 4817780,
@@ -362355,13 +362385,13 @@
     "appid": 4817880,
     "name": "Maid Cafe Simulator - Momo's Message & Voice Pack: My heart's still pounding!",
     "last_modified": 1795070746,
-    "price_change_number": 41252768
+    "price_change_number": 42849000
   },
   {
     "appid": 4817890,
     "name": "Maid Cafe Simulator - Momo's Bond Story: Come watch the night sky with me!",
     "last_modified": 1797250186,
-    "price_change_number": 41252765
+    "price_change_number": 42848967
   },
   {
     "appid": 4817900,
@@ -371811,7 +371841,7 @@
     "appid": 5023410,
     "name": "100 Raft Cats - Artbook",
     "last_modified": 1798123902,
-    "price_change_number": 42297299
+    "price_change_number": 42874417
   },
   {
     "appid": 5023680,
@@ -372092,7 +372122,7 @@
   {
     "appid": 5027650,
     "name": "HyperION DAW: Ultimate Edition",
-    "last_modified": 1796616619,
+    "last_modified": 1798664775,
     "price_change_number": 42355172
   },
   {
@@ -372525,7 +372555,7 @@
     "appid": 5036750,
     "name": "Murders & Mistresses - Supporter Upgrade",
     "last_modified": 1791457867,
-    "price_change_number": 39203470
+    "price_change_number": 42874404
   },
   {
     "appid": 5036930,
@@ -372848,7 +372878,7 @@
   {
     "appid": 5048020,
     "name": "HyperION DAW: Standard Edition",
-    "last_modified": 1796616663,
+    "last_modified": 1798664755,
     "price_change_number": 42355172
   },
   {
@@ -373928,19 +373958,19 @@
   {
     "appid": 5086000,
     "name": "FlashBoss - English Core",
-    "last_modified": 1798570955,
+    "last_modified": 1798609330,
     "price_change_number": 42355172
   },
   {
     "appid": 5086010,
     "name": "FlashBoss - English Pareto 1",
-    "last_modified": 1798570927,
+    "last_modified": 1798609596,
     "price_change_number": 42355172
   },
   {
     "appid": 5086020,
     "name": "FlashBoss - English Pareto 2",
-    "last_modified": 1798571029,
+    "last_modified": 1798610363,
     "price_change_number": 42355172
   },
   {
@@ -374318,7 +374348,7 @@
   {
     "appid": 5095500,
     "name": "FIND KITTENS 13: Pirates - Coloring Book",
-    "last_modified": 1795004516,
+    "last_modified": 1798618698,
     "price_change_number": 0
   },
   {
@@ -375314,7 +375344,7 @@
   {
     "appid": 5119520,
     "name": "Creator Shelter - DLC Cuisine",
-    "last_modified": 1797771220,
+    "last_modified": 1798652021,
     "price_change_number": 39340506
   },
   {
@@ -375992,7 +376022,7 @@
   {
     "appid": 5140930,
     "name": "HyperION DAW - Factory Samples",
-    "last_modified": 1796616637,
+    "last_modified": 1798664736,
     "price_change_number": 38178820
   },
   {
@@ -376808,7 +376838,7 @@
   {
     "appid": 5168490,
     "name": "NYANCO: LOVE LOOP - CREATOR DLC",
-    "last_modified": 1790872770,
+    "last_modified": 1798639537,
     "price_change_number": 0
   },
   {
@@ -378776,19 +378806,19 @@
   {
     "appid": 5240050,
     "name": "FlashBoss - Russian Core",
-    "last_modified": 1798572891,
+    "last_modified": 1798638873,
     "price_change_number": 42069169
   },
   {
     "appid": 5240060,
     "name": "FlashBoss - Russian Pareto 1",
-    "last_modified": 1798573068,
+    "last_modified": 1798638965,
     "price_change_number": 42355512
   },
   {
     "appid": 5240070,
     "name": "FlashBoss - Russian Pareto 2",
-    "last_modified": 1798573223,
+    "last_modified": 1798639050,
     "price_change_number": 42605674
   },
   {
@@ -380930,8 +380960,8 @@
   {
     "appid": 5291550,
     "name": "Choc Tactic for Chess Master - DarkChess",
-    "last_modified": 1791294642,
-    "price_change_number": 0
+    "last_modified": 1798664648,
+    "price_change_number": 42881173
   },
   {
     "appid": 5291640,
@@ -381279,7 +381309,7 @@
     "appid": 5301600,
     "name": "Toast Cat: Fluffy Lamb",
     "last_modified": 1798597445,
-    "price_change_number": 42845217
+    "price_change_number": 42865043
   },
   {
     "appid": 5301660,
@@ -387476,7 +387506,7 @@
   {
     "appid": 5446110,
     "name": "Pixel Coloring World – Medieval Legends Vol. 5",
-    "last_modified": 1793642747,
+    "last_modified": 1798635870,
     "price_change_number": 0
   },
   {
@@ -391353,7 +391383,7 @@
     "appid": 5525660,
     "name": "Railway Tea Car Pinball",
     "last_modified": 1797513271,
-    "price_change_number": 42311234
+    "price_change_number": 42874460
   },
   {
     "appid": 5525690,
@@ -391574,8 +391604,8 @@
   {
     "appid": 5530360,
     "name": "Plastic Noodles: Connector: The True Sigma Package",
-    "last_modified": 1798373392,
-    "price_change_number": 0
+    "last_modified": 1798644213,
+    "price_change_number": 42868664
   },
   {
     "appid": 5530550,
@@ -392636,7 +392666,7 @@
   {
     "appid": 5554610,
     "name": "Debug Your Heart - A World With You",
-    "last_modified": 1798293528,
+    "last_modified": 1798614292,
     "price_change_number": 0
   },
   {
@@ -392984,14 +393014,14 @@
   {
     "appid": 5562600,
     "name": "高三最后300天 - 大学初章",
-    "last_modified": 1797768634,
-    "price_change_number": 0
+    "last_modified": 1798651047,
+    "price_change_number": 42872814
   },
   {
     "appid": 5562960,
     "name": "Hibridya - Conteúdo adicional para o Capítulo 2",
     "last_modified": 1797691197,
-    "price_change_number": 42484940
+    "price_change_number": 42442375
   },
   {
     "appid": 5563290,
@@ -393201,7 +393231,7 @@
     "appid": 5569210,
     "name": "Kaiju Princess: Super Survivor Showdown Artbook",
     "last_modified": 1797473397,
-    "price_change_number": 42320714
+    "price_change_number": 42874481
   },
   {
     "appid": 5569700,
@@ -393404,7 +393434,7 @@
   {
     "appid": 5573560,
     "name": "DCS: A-10 Fulda Gap '85 Campaign by Flying Cyking",
-    "last_modified": 1795689569,
+    "last_modified": 1798624123,
     "price_change_number": 41509042
   },
   {
@@ -393747,7 +393777,7 @@
     "appid": 5583330,
     "name": "Mind Inc. - Episode 2",
     "last_modified": 1798020100,
-    "price_change_number": 42590285
+    "price_change_number": 42874455
   },
   {
     "appid": 5583360,
@@ -394196,7 +394226,7 @@
   {
     "appid": 5595680,
     "name": "Blast Front Azul Sol Force - 7PokerSLOT",
-    "last_modified": 1798518426,
+    "last_modified": 1798635069,
     "price_change_number": 0
   },
   {
@@ -394599,7 +394629,7 @@
     "appid": 5602590,
     "name": "OVERSPRAY - Founder's Pack",
     "last_modified": 1797758090,
-    "price_change_number": 42609240
+    "price_change_number": 42874424
   },
   {
     "appid": 5603320,
@@ -394646,32 +394676,32 @@
   {
     "appid": 5603720,
     "name": "Task Bar Farm: Character Pack",
-    "last_modified": 1797805707,
+    "last_modified": 1798644114,
     "price_change_number": 0
   },
   {
     "appid": 5603730,
     "name": "Task Bar Farm: Pet Pack",
-    "last_modified": 1797805701,
+    "last_modified": 1798644101,
     "price_change_number": 0
   },
   {
     "appid": 5603740,
     "name": "Task Bar Farm: Costume Pack",
-    "last_modified": 1797805692,
+    "last_modified": 1798644072,
     "price_change_number": 0
   },
   {
     "appid": 5603750,
     "name": "Task Bar Farm: Inventory Pack",
-    "last_modified": 1797805696,
+    "last_modified": 1798644104,
     "price_change_number": 0
   },
   {
     "appid": 5604050,
     "name": "Kaiju Princess: Super Survivor Showdown Artbook - Adult content",
     "last_modified": 1797834747,
-    "price_change_number": 42320709
+    "price_change_number": 42874473
   },
   {
     "appid": 5604140,
@@ -394730,7 +394760,7 @@
   {
     "appid": 5605550,
     "name": "Crownfront - Supporter Pack",
-    "last_modified": 1798208591,
+    "last_modified": 1798605061,
     "price_change_number": 42355172
   },
   {
@@ -396752,7 +396782,7 @@
   {
     "appid": 5651750,
     "name": "Mountain Legends 3: Local PVP - Full Game Unlock",
-    "last_modified": 1797410258,
+    "last_modified": 1798632844,
     "price_change_number": 42631584
   },
   {
@@ -397068,10 +397098,22 @@
     "price_change_number": 42678472
   },
   {
+    "appid": 5663900,
+    "name": "Kidnap The Queen: Cuppa for the Guards",
+    "last_modified": 1798660056,
+    "price_change_number": 42878512
+  },
+  {
     "appid": 5663910,
     "name": "Kidnap The Queen: Festival Editions",
     "last_modified": 1798491661,
     "price_change_number": 42790821
+  },
+  {
+    "appid": 5663920,
+    "name": "Kidnap The Queen: Supporter Pack",
+    "last_modified": 1798660075,
+    "price_change_number": 42878525
   },
   {
     "appid": 5663950,
@@ -397233,7 +397275,7 @@
     "appid": 5667120,
     "name": "Toast Cat: Puffy Swordsman\t",
     "last_modified": 1798597507,
-    "price_change_number": 42845243
+    "price_change_number": 42865118
   },
   {
     "appid": 5667160,
@@ -397526,8 +397568,8 @@
   {
     "appid": 5676400,
     "name": "A WOOL WAR - Sheep Fighter",
-    "last_modified": 1797271094,
-    "price_change_number": 0
+    "last_modified": 1798629945,
+    "price_change_number": 42860121
   },
   {
     "appid": 5676530,
@@ -397785,7 +397827,7 @@
     "appid": 5686630,
     "name": "Steel Aces - German Launch Pack",
     "last_modified": 1797883227,
-    "price_change_number": 42293498
+    "price_change_number": 42874420
   },
   {
     "appid": 5686820,
@@ -397966,6 +398008,12 @@
     "name": "Pinball FX - Williams™ Pinball Volume 11",
     "last_modified": 1796929824,
     "price_change_number": 42066252
+  },
+  {
+    "appid": 5694960,
+    "name": "ちるキャン△：新春きものパック",
+    "last_modified": 1798610413,
+    "price_change_number": 42851165
   },
   {
     "appid": 5695100,
@@ -399056,19 +399104,19 @@
   {
     "appid": 5770810,
     "name": "Desktop Forge - Supporter Pack",
-    "last_modified": 1796632099,
+    "last_modified": 1798611871,
     "price_change_number": 41917788
   },
   {
     "appid": 5770850,
     "name": "Clutch Legend Online",
-    "last_modified": 1797876990,
+    "last_modified": 1798611697,
     "price_change_number": 42446939
   },
   {
     "appid": 5770890,
     "name": "Desktop Forge - Starter Pack",
-    "last_modified": 1796632078,
+    "last_modified": 1798611865,
     "price_change_number": 41917775
   },
   {
@@ -399200,7 +399248,7 @@
   {
     "appid": 5775390,
     "name": "Mr. Doctor - AI Patients",
-    "last_modified": 1798160167,
+    "last_modified": 1798651273,
     "price_change_number": 42271443
   },
   {
@@ -399248,13 +399296,13 @@
   {
     "appid": 5776790,
     "name": "FlashBoss - Persian Pareto 1",
-    "last_modified": 1798582814,
+    "last_modified": 1798638223,
     "price_change_number": 42646904
   },
   {
     "appid": 5776800,
     "name": "FlashBoss - Persian Pareto 2",
-    "last_modified": 1798582956,
+    "last_modified": 1798638308,
     "price_change_number": 42646938
   },
   {
@@ -399339,7 +399387,7 @@
     "appid": 5777990,
     "name": "【双十二限时折扣礼包】何若瑶-暗夜之魅·瑶",
     "last_modified": 1797562510,
-    "price_change_number": 42285035
+    "price_change_number": 42874488
   },
   {
     "appid": 5778060,
@@ -399530,19 +399578,19 @@
   {
     "appid": 5782340,
     "name": "Idle Isle - City",
-    "last_modified": 1798433165,
+    "last_modified": 1798664447,
     "price_change_number": 42544660
   },
   {
     "appid": 5782350,
     "name": "Idle Isle - Rail",
-    "last_modified": 1798433216,
+    "last_modified": 1798662392,
     "price_change_number": 42544674
   },
   {
     "appid": 5782360,
     "name": "Idle Isle - Farm",
-    "last_modified": 1798433222,
+    "last_modified": 1798655758,
     "price_change_number": 42544664
   },
   {
@@ -399554,7 +399602,7 @@
   {
     "appid": 5782380,
     "name": "Idle Isle - Port",
-    "last_modified": 1798433228,
+    "last_modified": 1798655782,
     "price_change_number": 42544653
   },
   {
@@ -399566,55 +399614,55 @@
   {
     "appid": 5782400,
     "name": "Idle Isle - Flight",
-    "last_modified": 1798433252,
+    "last_modified": 1798655847,
     "price_change_number": 42544767
   },
   {
     "appid": 5782420,
     "name": "Idle Isle - Moon",
-    "last_modified": 1798433352,
+    "last_modified": 1798663317,
     "price_change_number": 42544649
   },
   {
     "appid": 5782430,
     "name": "Idle Isle - Park",
-    "last_modified": 1798433359,
+    "last_modified": 1798664126,
     "price_change_number": 42544628
   },
   {
     "appid": 5782440,
     "name": "Idle Isle - Canal",
-    "last_modified": 1798433365,
+    "last_modified": 1798656126,
     "price_change_number": 42544679
   },
   {
     "appid": 5782450,
     "name": "Idle Isle - Reef",
-    "last_modified": 1798433371,
+    "last_modified": 1798656138,
     "price_change_number": 42544652
   },
   {
     "appid": 5782470,
     "name": "Idle Isle - Circuit",
-    "last_modified": 1798433468,
+    "last_modified": 1798656153,
     "price_change_number": 42544685
   },
   {
     "appid": 5782480,
     "name": "Idle Isle - Angler",
-    "last_modified": 1798433475,
+    "last_modified": 1798663680,
     "price_change_number": 42544684
   },
   {
     "appid": 5782490,
     "name": "Idle Isle - Links",
-    "last_modified": 1798433481,
+    "last_modified": 1798656175,
     "price_change_number": 42544658
   },
   {
     "appid": 5782500,
     "name": "Idle Isle - Zoo",
-    "last_modified": 1798433487,
+    "last_modified": 1798662731,
     "price_change_number": 42544799
   },
   {
@@ -399822,6 +399870,12 @@
     "price_change_number": 42513380
   },
   {
+    "appid": 5793990,
+    "name": "Noctilucent Special Artbook",
+    "last_modified": 1798600490,
+    "price_change_number": 42846489
+  },
+  {
     "appid": 5794130,
     "name": "Froggy Tidy Up - Cat Lover Supporter Pack",
     "last_modified": 1797267505,
@@ -400010,7 +400064,7 @@
   {
     "appid": 5802830,
     "name": "Idle Isle - Tropic",
-    "last_modified": 1798433585,
+    "last_modified": 1798656197,
     "price_change_number": 42544728
   },
   {
@@ -400190,7 +400244,7 @@
   {
     "appid": 5808910,
     "name": "Survival Log: Christmas at World's End",
-    "last_modified": 1797415004,
+    "last_modified": 1798635969,
     "price_change_number": 42052094
   },
   {
@@ -400226,7 +400280,7 @@
   {
     "appid": 5814650,
     "name": "Desktop Familiar - Eira Character Pack",
-    "last_modified": 1798589005,
+    "last_modified": 1798635257,
     "price_change_number": 42840392
   },
   {
@@ -400245,7 +400299,7 @@
     "appid": 5814960,
     "name": "Steel Aces - Soviet Launch Pack",
     "last_modified": 1797883200,
-    "price_change_number": 42290252
+    "price_change_number": 42874427
   },
   {
     "appid": 5815010,
@@ -400287,61 +400341,61 @@
     "appid": 5815980,
     "name": "X-Dolls Squad - Map: The Mansion",
     "last_modified": 1797443915,
-    "price_change_number": 42304326
+    "price_change_number": 42874448
   },
   {
     "appid": 5815990,
     "name": "X-Dolls Squad - Map: Whiteout Airbase",
     "last_modified": 1797443874,
-    "price_change_number": 42304297
+    "price_change_number": 42874477
   },
   {
     "appid": 5816000,
     "name": "X-Dolls Squad - Map: The Veil",
     "last_modified": 1797443856,
-    "price_change_number": 42304283
+    "price_change_number": 42874448
   },
   {
     "appid": 5816010,
     "name": "X-Dolls Squad - Map: Blackkeep",
     "last_modified": 1797443834,
-    "price_change_number": 42304267
+    "price_change_number": 42874420
   },
   {
     "appid": 5816020,
     "name": "X-Dolls Squad - Map: Hell",
     "last_modified": 1797443803,
-    "price_change_number": 42304247
+    "price_change_number": 42874458
   },
   {
     "appid": 5816030,
     "name": "X-Dolls Squad - Map: Dynasty Palace",
     "last_modified": 1797443781,
-    "price_change_number": 42304214
+    "price_change_number": 42874428
   },
   {
     "appid": 5816040,
     "name": "X-Dolls Squad - Map: Dead World",
     "last_modified": 1797443731,
-    "price_change_number": 42304175
+    "price_change_number": 42874443
   },
   {
     "appid": 5816050,
     "name": "X-Dolls Squad - Map: The Lost Temple",
     "last_modified": 1797443707,
-    "price_change_number": 42304161
+    "price_change_number": 42874413
   },
   {
     "appid": 5816060,
     "name": "X-Dolls Squad - Map: Terminal 13",
     "last_modified": 1797443678,
-    "price_change_number": 42304136
+    "price_change_number": 42874440
   },
   {
     "appid": 5816070,
     "name": "X-Dolls Squad - Map: The Warehouse",
     "last_modified": 1797443642,
-    "price_change_number": 42304099
+    "price_change_number": 42874488
   },
   {
     "appid": 5816260,
@@ -400479,25 +400533,25 @@
     "appid": 5821040,
     "name": "Anime Art Generator – Manga AI Generator",
     "last_modified": 1797457407,
-    "price_change_number": 42312420
+    "price_change_number": 42874437
   },
   {
     "appid": 5821050,
     "name": "Anime Art Generator – Retro Cel AI Generator",
     "last_modified": 1797457408,
-    "price_change_number": 42312417
+    "price_change_number": 42874438
   },
   {
     "appid": 5821060,
     "name": "Anime Art Generator – Furry Character AI Generator",
     "last_modified": 1797457408,
-    "price_change_number": 42312418
+    "price_change_number": 42874438
   },
   {
     "appid": 5821070,
     "name": "Anime Art Generator – Watercolor AI Generator",
     "last_modified": 1797457407,
-    "price_change_number": 42312419
+    "price_change_number": 42874437
   },
   {
     "appid": 5821900,
@@ -400569,7 +400623,7 @@
     "appid": 5824810,
     "name": "Embersong: History Is Yours - Young Nations, Fallen Realms",
     "last_modified": 1797480950,
-    "price_change_number": 42324233
+    "price_change_number": 42874469
   },
   {
     "appid": 5825200,
@@ -400682,8 +400736,8 @@
   {
     "appid": 5828530,
     "name": "Vacuum a Million Cubes - Full Universe",
-    "last_modified": 1798049340,
-    "price_change_number": 0
+    "last_modified": 1798634486,
+    "price_change_number": 42862777
   },
   {
     "appid": 5828870,
@@ -400694,7 +400748,7 @@
   {
     "appid": 5828920,
     "name": "Yuanrong - Art & Wallpaper Pack",
-    "last_modified": 1797309219,
+    "last_modified": 1798665615,
     "price_change_number": 42204370
   },
   {
@@ -400743,7 +400797,7 @@
     "appid": 5830980,
     "name": "Chaos Chess Definitive Edition - Carnival of Madness",
     "last_modified": 1797481919,
-    "price_change_number": 42324640
+    "price_change_number": 42874485
   },
   {
     "appid": 5831230,
@@ -400929,7 +400983,7 @@
     "appid": 5838740,
     "name": "Scawy Game - Kenguin’s Cwistmas",
     "last_modified": 1798054850,
-    "price_change_number": 42609079
+    "price_change_number": 42874464
   },
   {
     "appid": 5838850,
@@ -401048,8 +401102,8 @@
   {
     "appid": 5842940,
     "name": "AFK Throne - Royal Trade License",
-    "last_modified": 1798103701,
-    "price_change_number": 42630952
+    "last_modified": 1798645527,
+    "price_change_number": 42869485
   },
   {
     "appid": 5843020,
@@ -401072,8 +401126,8 @@
   {
     "appid": 5843640,
     "name": "Spellbuddies Premium",
-    "last_modified": 1797696105,
-    "price_change_number": 0
+    "last_modified": 1798646793,
+    "price_change_number": 42870242
   },
   {
     "appid": 5843730,
@@ -401126,7 +401180,7 @@
   {
     "appid": 5847040,
     "name": "Kage Slash - Supporter Pack",
-    "last_modified": 1798275925,
+    "last_modified": 1798624462,
     "price_change_number": 0
   },
   {
@@ -401192,8 +401246,8 @@
   {
     "appid": 5850940,
     "name": "FEMBOY FUTA HOUSE - Comics Vol.4 \"Stuffed Stocking\"",
-    "last_modified": 1797601062,
-    "price_change_number": 0
+    "last_modified": 1798648525,
+    "price_change_number": 42871268
   },
   {
     "appid": 5851180,
@@ -401204,8 +401258,8 @@
   {
     "appid": 5851290,
     "name": "Push Their Buttons - Island Adventure",
-    "last_modified": 1797553901,
-    "price_change_number": 0
+    "last_modified": 1798640245,
+    "price_change_number": 42866392
   },
   {
     "appid": 5851490,
@@ -401218,6 +401272,24 @@
     "name": "Dungeon Maker - Little Hero & Corrupted Hero Skin Bundle",
     "last_modified": 1797989603,
     "price_change_number": 0
+  },
+  {
+    "appid": 5851560,
+    "name": "Game Chat Translator - Advanced Translation (12 GB VRAM)",
+    "last_modified": 1798632062,
+    "price_change_number": 42203772
+  },
+  {
+    "appid": 5851570,
+    "name": "Game Chat Translator - Pro Translation (24 GB VRAM)",
+    "last_modified": 1798632197,
+    "price_change_number": 42203779
+  },
+  {
+    "appid": 5851590,
+    "name": "Game Chat Translator - Ultra Translation (32 GB VRAM)",
+    "last_modified": 1798632338,
+    "price_change_number": 42203781
   },
   {
     "appid": 5851860,
@@ -401338,6 +401410,18 @@
     "name": "Dice & Battle - Night Watch Expansion",
     "last_modified": 1797828319,
     "price_change_number": 0
+  },
+  {
+    "appid": 5852320,
+    "name": "Mine Ore Else - Multiplayer",
+    "last_modified": 1798640170,
+    "price_change_number": 42866331
+  },
+  {
+    "appid": 5852380,
+    "name": "Push Their Buttons - Multiplayer",
+    "last_modified": 1798640200,
+    "price_change_number": 42866356
   },
   {
     "appid": 5853350,
@@ -401672,7 +401756,7 @@
   {
     "appid": 5861460,
     "name": "Corridors - Multiplayer",
-    "last_modified": 1798230524,
+    "last_modified": 1798646063,
     "price_change_number": 42227257
   },
   {
@@ -401732,7 +401816,7 @@
   {
     "appid": 5862940,
     "name": "Crownfront - Scenario Pack",
-    "last_modified": 1798208602,
+    "last_modified": 1798605079,
     "price_change_number": 42646071
   },
   {
@@ -401922,6 +402006,12 @@
     "price_change_number": 42509338
   },
   {
+    "appid": 5873800,
+    "name": "Night Crew - Supporters Pack",
+    "last_modified": 1798611490,
+    "price_change_number": 42851607
+  },
+  {
     "appid": 5873990,
     "name": "Direct Contact: Chapter One — Cold Breach",
     "last_modified": 1797615500,
@@ -402032,7 +402122,7 @@
   {
     "appid": 5876660,
     "name": "Dungeon Defenders: Awakened - Act6",
-    "last_modified": 1798558709,
+    "last_modified": 1798668888,
     "price_change_number": 42799697
   },
   {
@@ -402144,6 +402234,12 @@
     "price_change_number": 42220412
   },
   {
+    "appid": 5882920,
+    "name": "Bayan Ko - Official Art Book & Path Guide",
+    "last_modified": 1798664557,
+    "price_change_number": 0
+  },
+  {
     "appid": 5883280,
     "name": "Stick Season - Outlaws",
     "last_modified": 1798593146,
@@ -402188,7 +402284,7 @@
   {
     "appid": 5885060,
     "name": "Dead Acres - Beach Squad Skin Pack",
-    "last_modified": 1798579784,
+    "last_modified": 1798643278,
     "price_change_number": 0
   },
   {
@@ -402212,8 +402308,8 @@
   {
     "appid": 5886670,
     "name": "Who's My Manito? - Secret Plus",
-    "last_modified": 1798426929,
-    "price_change_number": 0
+    "last_modified": 1798646657,
+    "price_change_number": 42867838
   },
   {
     "appid": 5887190,
@@ -402438,6 +402534,30 @@
     "price_change_number": 0
   },
   {
+    "appid": 5895130,
+    "name": "DFC : Desktop Football Club - Storage Expansion",
+    "last_modified": 1798606904,
+    "price_change_number": 42849695
+  },
+  {
+    "appid": 5895140,
+    "name": "DFC : Desktop Football Club - Manager Package",
+    "last_modified": 1798606938,
+    "price_change_number": 42849716
+  },
+  {
+    "appid": 5895150,
+    "name": "DFC : Desktop Football Club - Stadium Pack",
+    "last_modified": 1798606969,
+    "price_change_number": 42849737
+  },
+  {
+    "appid": 5895160,
+    "name": "DFC : Desktop Football Club - Uniform Pack",
+    "last_modified": 1798607002,
+    "price_change_number": 42849746
+  },
+  {
     "appid": 5895400,
     "name": "The Long Drive GrassLand Axe",
     "last_modified": 1798293296,
@@ -402500,8 +402620,8 @@
   {
     "appid": 5898400,
     "name": "Prepackaged Food Industry Artbook",
-    "last_modified": 1798447977,
-    "price_change_number": 0
+    "last_modified": 1798639349,
+    "price_change_number": 42865844
   },
   {
     "appid": 5898870,
@@ -402598,6 +402718,18 @@
     "name": "Rangers and Renegades - Playable Human Woman",
     "last_modified": 1797940000,
     "price_change_number": 42358659
+  },
+  {
+    "appid": 5904720,
+    "name": "直播搭子 - 语音字幕",
+    "last_modified": 1798640646,
+    "price_change_number": 42858669
+  },
+  {
+    "appid": 5904730,
+    "name": "直播搭子 - VTS 控件",
+    "last_modified": 1798640664,
+    "price_change_number": 42858682
   },
   {
     "appid": 5905180,
@@ -402704,8 +402836,14 @@
   {
     "appid": 5909240,
     "name": "Lyrica Pro",
-    "last_modified": 1798598667,
+    "last_modified": 1798611479,
     "price_change_number": 42845846
+  },
+  {
+    "appid": 5909870,
+    "name": "ZOMBIEEARTH - Construction Pack",
+    "last_modified": 1798601453,
+    "price_change_number": 42694166
   },
   {
     "appid": 5909930,
@@ -402870,6 +403008,42 @@
     "price_change_number": 42809447
   },
   {
+    "appid": 5919550,
+    "name": "Hellbinder: Legions of Seduction - Wallpaper Pack",
+    "last_modified": 1798626501,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5921520,
+    "name": "Virtual Driving School - Blue Light Ambulance Pack",
+    "last_modified": 1798602108,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5921530,
+    "name": "Virtual Driving School - Blue Light Police Pack",
+    "last_modified": 1798602118,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5921540,
+    "name": "Virtual Driving School - Weekend Escape Pack",
+    "last_modified": 1798602156,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5921550,
+    "name": "Virtual Driving School - Working Fleet Pack",
+    "last_modified": 1798602166,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5922280,
+    "name": "Smash the Walls - Vibe Pack",
+    "last_modified": 1798630644,
+    "price_change_number": 42860466
+  },
+  {
     "appid": 5923310,
     "name": "龙虎快打-雪鸢",
     "last_modified": 1798513628,
@@ -402996,6 +403170,18 @@
     "price_change_number": 0
   },
   {
+    "appid": 5936560,
+    "name": "Automobilista 2 - Circuit du Mans 1971",
+    "last_modified": 1798652052,
+    "price_change_number": 42873445
+  },
+  {
+    "appid": 5936580,
+    "name": "Automobilista 2 - Historical Endurance Pack Pt3",
+    "last_modified": 1798652074,
+    "price_change_number": 42873458
+  },
+  {
     "appid": 5937060,
     "name": "Frost Survival VR - Royal Court Pack",
     "last_modified": 1798553801,
@@ -403010,8 +403196,8 @@
   {
     "appid": 5938300,
     "name": "Car Flipper - Body Kit Pack",
-    "last_modified": 1798533030,
-    "price_change_number": 0
+    "last_modified": 1798666627,
+    "price_change_number": 42884038
   },
   {
     "appid": 5938860,
@@ -403068,6 +403254,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5952450,
+    "name": "Before Tuonela - Founder’s Pack",
+    "last_modified": 1798646507,
+    "price_change_number": 42870083
+  },
+  {
     "appid": 5954250,
     "name": "Hero Autobattler - Supporter Pack",
     "last_modified": 1798520429,
@@ -403078,6 +403270,30 @@
     "name": "Breadcrumbs: Christmas Special",
     "last_modified": 1798573107,
     "price_change_number": 42831197
+  },
+  {
+    "appid": 5962200,
+    "name": "LingoCrew - AMD ROCm Acceleration Pack",
+    "last_modified": 1798609863,
+    "price_change_number": 42639038
+  },
+  {
+    "appid": 5965630,
+    "name": "Car Flipper - Rims Pack",
+    "last_modified": 1798668021,
+    "price_change_number": 42884090
+  },
+  {
+    "appid": 5966100,
+    "name": "Glintwave - Supporter Pack",
+    "last_modified": 1798656188,
+    "price_change_number": 42876257
+  },
+  {
+    "appid": 5968730,
+    "name": "FLATBED - OFFLINE",
+    "last_modified": 1798658820,
+    "price_change_number": 0
   },
   {
     "appid": 5969620,
@@ -403108,5 +403324,11 @@
     "name": "Desert Waifu — Starlit Caravan",
     "last_modified": 1798589125,
     "price_change_number": 42840469
+  },
+  {
+    "appid": 5990250,
+    "name": "Nympho Wonderland: Darkness Rises - Lia 3D Character Model",
+    "last_modified": 1798606454,
+    "price_change_number": 0
   }
 ]
