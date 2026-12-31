@@ -951,37 +951,37 @@
     "appid": 41802,
     "name": "Gratuitous Space Battles: The Tribe",
     "last_modified": 1447352754,
-    "price_change_number": 42355172
+    "price_change_number": 42885929
   },
   {
     "appid": 41803,
     "name": "Gratuitous Space Battles: The Order",
     "last_modified": 1447352974,
-    "price_change_number": 42355172
+    "price_change_number": 42885929
   },
   {
     "appid": 41804,
     "name": "Gratuitous Space Battles: The Swarm",
     "last_modified": 1447353179,
-    "price_change_number": 42355172
+    "price_change_number": 42885929
   },
   {
     "appid": 41805,
     "name": "Gratuitous Space Battles: The Nomads",
     "last_modified": 1447353653,
-    "price_change_number": 42355172
+    "price_change_number": 42885929
   },
   {
     "appid": 41816,
     "name": "Gratuitous Space Battles: The Parasites",
     "last_modified": 1447354892,
-    "price_change_number": 42355172
+    "price_change_number": 42885929
   },
   {
     "appid": 41817,
     "name": "Gratuitous Space Battles: The Outcasts",
     "last_modified": 1447357171,
-    "price_change_number": 42355172
+    "price_change_number": 42885929
   },
   {
     "appid": 42180,
@@ -105150,6 +105150,12 @@
     "price_change_number": 42355172
   },
   {
+    "appid": 1153810,
+    "name": "Tanks2.DE - Starter Pack",
+    "last_modified": 1798670665,
+    "price_change_number": 42885418
+  },
+  {
     "appid": 1153970,
     "name": "Weaverse Soundtrack",
     "last_modified": 1567692458,
@@ -109738,6 +109744,12 @@
     "name": "Atelier Ryza: GUST Extra BGM Pack",
     "last_modified": 1710391274,
     "price_change_number": 29708026
+  },
+  {
+    "appid": 1188730,
+    "name": "Tanks2.DE - T34 Pack",
+    "last_modified": 1798670660,
+    "price_change_number": 42885416
   },
   {
     "appid": 1188780,
@@ -281715,7 +281727,7 @@
     "appid": 3312900,
     "name": "NO STRANGERS - COSMETICS PACK #1",
     "last_modified": 1730486193,
-    "price_change_number": 39626153
+    "price_change_number": 42893786
   },
   {
     "appid": 3313270,
@@ -335216,13 +335228,13 @@
   {
     "appid": 4263070,
     "name": "FlashBoss - Esperanto Pareto 1",
-    "last_modified": 1798571086,
+    "last_modified": 1798673667,
     "price_change_number": 42355172
   },
   {
     "appid": 4263090,
     "name": "FlashBoss - Esperanto Pareto 2",
-    "last_modified": 1798571161,
+    "last_modified": 1798673761,
     "price_change_number": 42355172
   },
   {
@@ -353349,7 +353361,7 @@
     "appid": 4587060,
     "name": "SEVENS - Map: Haze",
     "last_modified": 1777749534,
-    "price_change_number": 39626153
+    "price_change_number": 42893787
   },
   {
     "appid": 4587320,
@@ -373274,13 +373286,13 @@
   {
     "appid": 5063240,
     "name": "FlashBoss - Latin Core",
-    "last_modified": 1798572405,
+    "last_modified": 1798675633,
     "price_change_number": 42355172
   },
   {
     "appid": 5063250,
     "name": "FlashBoss - Latin Pareto",
-    "last_modified": 1798572714,
+    "last_modified": 1798675715,
     "price_change_number": 42355172
   },
   {
@@ -378824,19 +378836,19 @@
   {
     "appid": 5240080,
     "name": "FlashBoss - Indonesian Core",
-    "last_modified": 1798584758,
+    "last_modified": 1798674446,
     "price_change_number": 42355172
   },
   {
     "appid": 5240090,
     "name": "FlashBoss - Indonesian Pareto 1",
-    "last_modified": 1798585079,
+    "last_modified": 1798674708,
     "price_change_number": 42355172
   },
   {
     "appid": 5240100,
     "name": "FlashBoss - Indonesian Pareto 2",
-    "last_modified": 1798585246,
+    "last_modified": 1798674762,
     "price_change_number": 41263382
   },
   {
@@ -389678,13 +389690,13 @@
   {
     "appid": 5493840,
     "name": "Ludo - لودو",
-    "last_modified": 1795224411,
+    "last_modified": 1798681352,
     "price_change_number": 42355172
   },
   {
     "appid": 5493850,
     "name": "Jackaroo - جاكارو",
-    "last_modified": 1795445733,
+    "last_modified": 1798682949,
     "price_change_number": 42355172
   },
   {
@@ -392252,13 +392264,13 @@
   {
     "appid": 5545910,
     "name": "Pickle & Biscuit: Quartermaster's Seal",
-    "last_modified": 1796778558,
+    "last_modified": 1798673271,
     "price_change_number": 42563069
   },
   {
     "appid": 5545920,
     "name": "Pickle & Biscuit: Tutor's Seal",
-    "last_modified": 1796778552,
+    "last_modified": 1798673418,
     "price_change_number": 42563062
   },
   {
@@ -394220,13 +394232,13 @@
   {
     "appid": 5595670,
     "name": "Blast Front Azul Sol Force - ASFV",
-    "last_modified": 1798511954,
+    "last_modified": 1798677846,
     "price_change_number": 0
   },
   {
     "appid": 5595680,
     "name": "Blast Front Azul Sol Force - 7PokerSLOT",
-    "last_modified": 1798635069,
+    "last_modified": 1798678441,
     "price_change_number": 0
   },
   {
@@ -394676,25 +394688,25 @@
   {
     "appid": 5603720,
     "name": "Task Bar Farm: Character Pack",
-    "last_modified": 1798644114,
+    "last_modified": 1798670363,
     "price_change_number": 0
   },
   {
     "appid": 5603730,
     "name": "Task Bar Farm: Pet Pack",
-    "last_modified": 1798644101,
+    "last_modified": 1798670416,
     "price_change_number": 0
   },
   {
     "appid": 5603740,
     "name": "Task Bar Farm: Costume Pack",
-    "last_modified": 1798644072,
+    "last_modified": 1798670371,
     "price_change_number": 0
   },
   {
     "appid": 5603750,
     "name": "Task Bar Farm: Inventory Pack",
-    "last_modified": 1798644104,
+    "last_modified": 1798670424,
     "price_change_number": 0
   },
   {
@@ -396380,7 +396392,7 @@
   {
     "appid": 5644460,
     "name": "Zotenhold: The Drowned Coast",
-    "last_modified": 1798349492,
+    "last_modified": 1798685975,
     "price_change_number": 41722543
   },
   {
@@ -399272,19 +399284,19 @@
   {
     "appid": 5776740,
     "name": "FlashBoss - Arabic Core",
-    "last_modified": 1798582114,
+    "last_modified": 1798673368,
     "price_change_number": 42339199
   },
   {
     "appid": 5776750,
     "name": "FlashBoss - Arabic Pareto 1",
-    "last_modified": 1798582280,
+    "last_modified": 1798673488,
     "price_change_number": 42646824
   },
   {
     "appid": 5776760,
     "name": "FlashBoss - Arabic Pareto 2",
-    "last_modified": 1798582423,
+    "last_modified": 1798673562,
     "price_change_number": 42646848
   },
   {
@@ -399590,7 +399602,7 @@
   {
     "appid": 5782360,
     "name": "Idle Isle - Farm",
-    "last_modified": 1798655758,
+    "last_modified": 1798672531,
     "price_change_number": 42544664
   },
   {
@@ -399602,7 +399614,7 @@
   {
     "appid": 5782380,
     "name": "Idle Isle - Port",
-    "last_modified": 1798655782,
+    "last_modified": 1798672850,
     "price_change_number": 42544653
   },
   {
@@ -399614,7 +399626,7 @@
   {
     "appid": 5782400,
     "name": "Idle Isle - Flight",
-    "last_modified": 1798655847,
+    "last_modified": 1798673176,
     "price_change_number": 42544767
   },
   {
@@ -399632,19 +399644,19 @@
   {
     "appid": 5782440,
     "name": "Idle Isle - Canal",
-    "last_modified": 1798656126,
+    "last_modified": 1798676594,
     "price_change_number": 42544679
   },
   {
     "appid": 5782450,
     "name": "Idle Isle - Reef",
-    "last_modified": 1798656138,
+    "last_modified": 1798673714,
     "price_change_number": 42544652
   },
   {
     "appid": 5782470,
     "name": "Idle Isle - Circuit",
-    "last_modified": 1798656153,
+    "last_modified": 1798676387,
     "price_change_number": 42544685
   },
   {
@@ -399656,7 +399668,7 @@
   {
     "appid": 5782490,
     "name": "Idle Isle - Links",
-    "last_modified": 1798656175,
+    "last_modified": 1798676673,
     "price_change_number": 42544658
   },
   {
@@ -400064,7 +400076,7 @@
   {
     "appid": 5802830,
     "name": "Idle Isle - Tropic",
-    "last_modified": 1798656197,
+    "last_modified": 1798676864,
     "price_change_number": 42544728
   },
   {
@@ -401072,19 +401084,19 @@
   {
     "appid": 5842560,
     "name": "Command Sector: Korea",
-    "last_modified": 1798403183,
+    "last_modified": 1798681783,
     "price_change_number": 0
   },
   {
     "appid": 5842570,
     "name": "Command Sector: Shamal, Gulf War 1991",
-    "last_modified": 1798403253,
+    "last_modified": 1798680833,
     "price_change_number": 0
   },
   {
     "appid": 5842580,
     "name": "Command Sector: The Vietnam War",
-    "last_modified": 1798403324,
+    "last_modified": 1798681201,
     "price_change_number": 0
   },
   {
@@ -401102,7 +401114,7 @@
   {
     "appid": 5842940,
     "name": "AFK Throne - Royal Trade License",
-    "last_modified": 1798645527,
+    "last_modified": 1798676136,
     "price_change_number": 42869485
   },
   {
@@ -402038,7 +402050,7 @@
   {
     "appid": 5875110,
     "name": "Touhou Erosion - Marisa's Story",
-    "last_modified": 1798113776,
+    "last_modified": 1798677567,
     "price_change_number": 0
   },
   {
@@ -402122,7 +402134,7 @@
   {
     "appid": 5876660,
     "name": "Dungeon Defenders: Awakened - Act6",
-    "last_modified": 1798668888,
+    "last_modified": 1798669715,
     "price_change_number": 42799697
   },
   {
@@ -402226,6 +402238,12 @@
     "name": "Fire Toast Prototype Collection: Ops It Was Me",
     "last_modified": 1798167613,
     "price_change_number": 42680034
+  },
+  {
+    "appid": 5882360,
+    "name": "Fire Toast Prototype Collection: Cluedo Exprés: La pista del cero",
+    "last_modified": 1798670623,
+    "price_change_number": 42221301
   },
   {
     "appid": 5882900,
@@ -402908,19 +402926,19 @@
   {
     "appid": 5913940,
     "name": "Command Sector: Ukraine",
-    "last_modified": 1798507858,
+    "last_modified": 1798681294,
     "price_change_number": 0
   },
   {
     "appid": 5913950,
     "name": "Command Sector: Syria",
-    "last_modified": 1798508158,
+    "last_modified": 1798681384,
     "price_change_number": 0
   },
   {
     "appid": 5913960,
     "name": "Command Sector: India vs Pakistan",
-    "last_modified": 1798508432,
+    "last_modified": 1798680997,
     "price_change_number": 0
   },
   {
@@ -402928,6 +402946,12 @@
     "name": "HardPunch: Fuck 4Joy Again",
     "last_modified": 1798553771,
     "price_change_number": 0
+  },
+  {
+    "appid": 5914860,
+    "name": "Cambell's Oddity Box - Brinewraith's Big Splash",
+    "last_modified": 1798683284,
+    "price_change_number": 42412827
   },
   {
     "appid": 5915940,
@@ -403282,6 +403306,12 @@
     "name": "Car Flipper - Rims Pack",
     "last_modified": 1798668021,
     "price_change_number": 42884090
+  },
+  {
+    "appid": 5965830,
+    "name": "History Founder - Character Editor",
+    "last_modified": 1798675689,
+    "price_change_number": 42888116
   },
   {
     "appid": 5966100,
