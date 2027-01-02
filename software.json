@@ -5840,7 +5840,7 @@
   {
     "appid": 1544600,
     "name": "JS Page",
-    "last_modified": 1693634086,
+    "last_modified": 1798794464,
     "price_change_number": 42884132
   },
   {
@@ -7544,7 +7544,7 @@
   {
     "appid": 2158670,
     "name": "RPG Architect",
-    "last_modified": 1795125524,
+    "last_modified": 1798829642,
     "price_change_number": 42832500
   },
   {
@@ -8176,6 +8176,12 @@
     "name": "QMotion",
     "last_modified": 1690900703,
     "price_change_number": 26287339
+  },
+  {
+    "appid": 2383330,
+    "name": "Crosshair HUD",
+    "last_modified": 1798857971,
+    "price_change_number": 0
   },
   {
     "appid": 2384500,
@@ -9344,7 +9350,7 @@
   {
     "appid": 2893580,
     "name": "AI-VJ",
-    "last_modified": 1798244028,
+    "last_modified": 1798810275,
     "price_change_number": 41358726
   },
   {
@@ -9710,8 +9716,8 @@
   {
     "appid": 3044080,
     "name": "Guess What!",
-    "last_modified": 1798770427,
-    "price_change_number": 42933050
+    "last_modified": 1798852543,
+    "price_change_number": 42968392
   },
   {
     "appid": 3045210,
@@ -11186,7 +11192,7 @@
   {
     "appid": 3743060,
     "name": "VrmFrontView",
-    "last_modified": 1796811517,
+    "last_modified": 1798804018,
     "price_change_number": 29133712
   },
   {
@@ -11485,9 +11491,9 @@
   },
   {
     "appid": 3853440,
-    "name": "Astra: Your Virtual Assistant",
-    "last_modified": 1798767627,
-    "price_change_number": 42925379
+    "name": "Astra: Desktop Companion",
+    "last_modified": 1798847272,
+    "price_change_number": 42965882
   },
   {
     "appid": 3861360,
@@ -12758,7 +12764,7 @@
   {
     "appid": 4266520,
     "name": "RustForge Sign Painter",
-    "last_modified": 1780176080,
+    "last_modified": 1798856977,
     "price_change_number": 32850906
   },
   {
@@ -12974,7 +12980,7 @@
   {
     "appid": 4318510,
     "name": "HEAT Labs",
-    "last_modified": 1797433197,
+    "last_modified": 1798801983,
     "price_change_number": 40452328
   },
   {
@@ -13455,7 +13461,7 @@
     "appid": 4468700,
     "name": "Basecoat: Mini Painting Studio",
     "last_modified": 1797663306,
-    "price_change_number": 42518146
+    "price_change_number": 42954802
   },
   {
     "appid": 4469370,
@@ -13563,7 +13569,7 @@
     "appid": 4496780,
     "name": "Ling Player",
     "last_modified": 1797663832,
-    "price_change_number": 42431192
+    "price_change_number": 42954886
   },
   {
     "appid": 4500940,
@@ -13862,7 +13868,7 @@
   {
     "appid": 4564980,
     "name": "SlimeStorm",
-    "last_modified": 1788667850,
+    "last_modified": 1798813632,
     "price_change_number": 37914062
   },
   {
@@ -14282,7 +14288,7 @@
   {
     "appid": 4682650,
     "name": "RPG Soundboard",
-    "last_modified": 1798746431,
+    "last_modified": 1798838885,
     "price_change_number": 39626153
   },
   {
@@ -14504,7 +14510,7 @@
   {
     "appid": 4752090,
     "name": "Matrix OS",
-    "last_modified": 1798744609,
+    "last_modified": 1798830907,
     "price_change_number": 42899923
   },
   {
@@ -14678,7 +14684,7 @@
   {
     "appid": 4789000,
     "name": "Proyecto Jacky",
-    "last_modified": 1797540858,
+    "last_modified": 1798848965,
     "price_change_number": 42355172
   },
   {
@@ -14900,8 +14906,8 @@
   {
     "appid": 4845440,
     "name": "Upscale Video Photo Image - Huiyu AI",
-    "last_modified": 1798296294,
-    "price_change_number": 0
+    "last_modified": 1798836818,
+    "price_change_number": 42946429
   },
   {
     "appid": 4846040,
@@ -15038,7 +15044,7 @@
   {
     "appid": 4864680,
     "name": "Desktop Companion",
-    "last_modified": 1795531592,
+    "last_modified": 1798824914,
     "price_change_number": 42355172
   },
   {
@@ -15992,7 +15998,7 @@
   {
     "appid": 5024600,
     "name": "Intend System",
-    "last_modified": 1798513083,
+    "last_modified": 1798849476,
     "price_change_number": 42355172
   },
   {
@@ -16388,13 +16394,13 @@
   {
     "appid": 5104700,
     "name": "Memnon: Give Your Games a Voice",
-    "last_modified": 1798749503,
+    "last_modified": 1798849442,
     "price_change_number": 0
   },
   {
     "appid": 5105090,
     "name": "ECHO",
-    "last_modified": 1798706311,
+    "last_modified": 1798856448,
     "price_change_number": 42355172
   },
   {
@@ -16946,8 +16952,8 @@
   {
     "appid": 5260200,
     "name": "GetupWriter",
-    "last_modified": 1797482242,
-    "price_change_number": 0
+    "last_modified": 1798781743,
+    "price_change_number": 42937282
   },
   {
     "appid": 5264010,
@@ -17294,7 +17300,7 @@
   {
     "appid": 5346030,
     "name": "MoonGrid - Pixel Art Editor",
-    "last_modified": 1798738021,
+    "last_modified": 1798803653,
     "price_change_number": 0
   },
   {
@@ -17342,7 +17348,7 @@
   {
     "appid": 5352660,
     "name": "Arrange & Restore",
-    "last_modified": 1798576093,
+    "last_modified": 1798837988,
     "price_change_number": 42833087
   },
   {
@@ -17432,7 +17438,7 @@
   {
     "appid": 5374880,
     "name": "Shortcut Manager",
-    "last_modified": 1797796046,
+    "last_modified": 1798846538,
     "price_change_number": 42355172
   },
   {
@@ -17594,7 +17600,7 @@
   {
     "appid": 5417520,
     "name": "Miso Editor",
-    "last_modified": 1795809603,
+    "last_modified": 1798817560,
     "price_change_number": 41936927
   },
   {
@@ -18141,7 +18147,7 @@
     "appid": 5548960,
     "name": "Veils",
     "last_modified": 1798246343,
-    "price_change_number": 42385286
+    "price_change_number": 42954891
   },
   {
     "appid": 5548970,
@@ -18225,12 +18231,12 @@
     "appid": 5560840,
     "name": "Vortex DJ",
     "last_modified": 1798246680,
-    "price_change_number": 42385309
+    "price_change_number": 42954824
   },
   {
     "appid": 5563480,
     "name": "Sanpo Overlay",
-    "last_modified": 1796833055,
+    "last_modified": 1798801686,
     "price_change_number": 40594352
   },
   {
@@ -18570,6 +18576,12 @@
     "price_change_number": 0
   },
   {
+    "appid": 5649380,
+    "name": "Gap Cast",
+    "last_modified": 1798842014,
+    "price_change_number": 0
+  },
+  {
     "appid": 5649650,
     "name": "KFCO - Korean Flower Card Oracle",
     "last_modified": 1798475988,
@@ -18608,7 +18620,7 @@
   {
     "appid": 5666330,
     "name": "白欲工坊",
-    "last_modified": 1798117151,
+    "last_modified": 1798818228,
     "price_change_number": 0
   },
   {
@@ -18698,19 +18710,19 @@
   {
     "appid": 5762770,
     "name": "3D Wallpaper Desktop - 3D桌面壁纸 - Huiyu AI",
-    "last_modified": 1798296114,
-    "price_change_number": 42666154
+    "last_modified": 1798836752,
+    "price_change_number": 42954851
   },
   {
     "appid": 5770110,
     "name": "GameClip Lab: Video Tagging Software",
-    "last_modified": 1798484414,
+    "last_modified": 1798777304,
     "price_change_number": 42786872
   },
   {
     "appid": 5771560,
     "name": "3D Photo Image Convert and View - Huiyu AI",
-    "last_modified": 1798296259,
+    "last_modified": 1798836903,
     "price_change_number": 0
   },
   {
@@ -18794,13 +18806,13 @@
   {
     "appid": 5801680,
     "name": "LCD to CRT",
-    "last_modified": 1797581375,
-    "price_change_number": 0
+    "last_modified": 1798788625,
+    "price_change_number": 42939236
   },
   {
     "appid": 5802050,
     "name": "Deskvas",
-    "last_modified": 1798551093,
+    "last_modified": 1798808303,
     "price_change_number": 0
   },
   {
@@ -18830,8 +18842,8 @@
   {
     "appid": 5822700,
     "name": "Cheap MIDI Player",
-    "last_modified": 1798754830,
-    "price_change_number": 0
+    "last_modified": 1798799543,
+    "price_change_number": 42942397
   },
   {
     "appid": 5825950,
@@ -18878,7 +18890,7 @@
   {
     "appid": 5829160,
     "name": "Photo Images AI Manager - Local Recognition Prompt Tags Face Places",
-    "last_modified": 1797768192,
+    "last_modified": 1798836924,
     "price_change_number": 0
   },
   {
@@ -18944,7 +18956,7 @@
   {
     "appid": 5859280,
     "name": "3D AI Mind Map",
-    "last_modified": 1798296370,
+    "last_modified": 1798837046,
     "price_change_number": 0
   },
   {
@@ -18986,7 +18998,7 @@
   {
     "appid": 5893520,
     "name": "switch2pc",
-    "last_modified": 1798754844,
+    "last_modified": 1798831380,
     "price_change_number": 0
   },
   {
@@ -18996,9 +19008,21 @@
     "price_change_number": 0
   },
   {
+    "appid": 5913750,
+    "name": "ToneParse",
+    "last_modified": 1798786824,
+    "price_change_number": 42426503
+  },
+  {
     "appid": 5914920,
     "name": "Bandsaw",
     "last_modified": 1798612256,
+    "price_change_number": 0
+  },
+  {
+    "appid": 5925900,
+    "name": "Turnview: Webcam Head Tracking",
+    "last_modified": 1798841640,
     "price_change_number": 0
   }
 ]
